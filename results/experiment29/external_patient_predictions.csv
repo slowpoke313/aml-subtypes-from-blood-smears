@@ -1,0 +1,1167 @@
+method,patient_id,cohort,apl,p_apl_given_aml,locked_youden_call
+E14_MLL23_Adapted+E7,Patient_00,Discovery,1,0.19989446048853496,0
+E14_MLL23_Adapted+E7,Patient_01,Discovery,0,0.07536754301981022,0
+E14_MLL23_Adapted+E7,Patient_02,Discovery,0,0.03278468828742324,0
+E14_MLL23_Adapted+E7,Patient_03,Discovery,0,0.010480995913164317,0
+E14_MLL23_Adapted+E7,Patient_04,Discovery,0,0.05978263780076654,0
+E14_MLL23_Adapted+E7,Patient_05,Discovery,0,0.09678562559791722,0
+E14_MLL23_Adapted+E7,Patient_06,Discovery,0,0.022843043100228392,0
+E14_MLL23_Adapted+E7,Patient_07,Discovery,0,0.019337434572352968,0
+E14_MLL23_Adapted+E7,Patient_08,Discovery,0,0.0413450307398981,0
+E14_MLL23_Adapted+E7,Patient_09,Discovery,0,0.08992842784216105,0
+E14_MLL23_Adapted+E7,Patient_10,Discovery,0,0.06772116061687977,0
+E14_MLL23_Adapted+E7,Patient_100,Validation,1,0.1590706253173157,0
+E14_MLL23_Adapted+E7,Patient_101,Validation,0,0.09934947189019461,0
+E14_MLL23_Adapted+E7,Patient_102,Validation,1,0.15778496391597574,0
+E14_MLL23_Adapted+E7,Patient_103,Validation,1,0.19229398730261868,0
+E14_MLL23_Adapted+E7,Patient_104,Validation,1,0.05224037226756296,0
+E14_MLL23_Adapted+E7,Patient_105,Validation,1,0.13605243503902006,0
+E14_MLL23_Adapted+E7,Patient_11,Discovery,0,0.04736618389120856,0
+E14_MLL23_Adapted+E7,Patient_12,Discovery,0,0.016975095041283732,0
+E14_MLL23_Adapted+E7,Patient_13,Discovery,0,0.05089081392738286,0
+E14_MLL23_Adapted+E7,Patient_14,Discovery,1,0.5375284326186659,1
+E14_MLL23_Adapted+E7,Patient_15,Discovery,0,0.09660530631101508,0
+E14_MLL23_Adapted+E7,Patient_16,Discovery,0,0.04985406793066668,0
+E14_MLL23_Adapted+E7,Patient_17,Discovery,0,0.02967441900048385,0
+E14_MLL23_Adapted+E7,Patient_18,Discovery,1,0.29485515426692654,1
+E14_MLL23_Adapted+E7,Patient_19,Discovery,1,0.44290299680138634,1
+E14_MLL23_Adapted+E7,Patient_20,Discovery,1,0.34634931442441885,1
+E14_MLL23_Adapted+E7,Patient_21,Discovery,0,0.10243759085663214,0
+E14_MLL23_Adapted+E7,Patient_22,Discovery,1,0.11916798675195663,0
+E14_MLL23_Adapted+E7,Patient_23,Discovery,0,0.07505571681472521,0
+E14_MLL23_Adapted+E7,Patient_24,Discovery,0,0.13422681028163114,0
+E14_MLL23_Adapted+E7,Patient_25,Discovery,0,0.04615747822125399,0
+E14_MLL23_Adapted+E7,Patient_26,Discovery,0,0.05887967028562716,0
+E14_MLL23_Adapted+E7,Patient_27,Discovery,0,0.0487413428689715,0
+E14_MLL23_Adapted+E7,Patient_28,Discovery,0,0.05101435516237472,0
+E14_MLL23_Adapted+E7,Patient_29,Discovery,0,0.0440533286475414,0
+E14_MLL23_Adapted+E7,Patient_30,Discovery,0,0.04764007654575318,0
+E14_MLL23_Adapted+E7,Patient_31,Discovery,0,0.12233115589423983,0
+E14_MLL23_Adapted+E7,Patient_32,Discovery,1,0.17493547646489238,0
+E14_MLL23_Adapted+E7,Patient_33,Discovery,0,0.10297683953968259,0
+E14_MLL23_Adapted+E7,Patient_34,Discovery,0,0.020887834711722723,0
+E14_MLL23_Adapted+E7,Patient_35,Discovery,0,0.07411383400741936,0
+E14_MLL23_Adapted+E7,Patient_36,Discovery,0,0.03812658038206936,0
+E14_MLL23_Adapted+E7,Patient_37,Discovery,0,0.08042905582294003,0
+E14_MLL23_Adapted+E7,Patient_38,Discovery,0,0.10754126739998833,0
+E14_MLL23_Adapted+E7,Patient_39,Discovery,1,0.2134347655974616,0
+E14_MLL23_Adapted+E7,Patient_40,Discovery,1,0.06027277112054942,0
+E14_MLL23_Adapted+E7,Patient_41,Discovery,1,0.5592494096935439,1
+E14_MLL23_Adapted+E7,Patient_42,Discovery,0,0.2348577915382428,1
+E14_MLL23_Adapted+E7,Patient_43,Discovery,0,0.05399525397515345,0
+E14_MLL23_Adapted+E7,Patient_44,Discovery,0,0.023400508320372958,0
+E14_MLL23_Adapted+E7,Patient_45,Discovery,0,0.02345090981269205,0
+E14_MLL23_Adapted+E7,Patient_46,Discovery,0,0.02805789157062505,0
+E14_MLL23_Adapted+E7,Patient_47,Discovery,0,0.10840013640506542,0
+E14_MLL23_Adapted+E7,Patient_48,Discovery,0,0.18515225405198868,0
+E14_MLL23_Adapted+E7,Patient_49,Discovery,1,0.4286562215903797,1
+E14_MLL23_Adapted+E7,Patient_50,Discovery,0,0.09313907622846662,0
+E14_MLL23_Adapted+E7,Patient_51,Discovery,0,0.042515097861498104,0
+E14_MLL23_Adapted+E7,Patient_52,Discovery,0,0.08267990931163666,0
+E14_MLL23_Adapted+E7,Patient_53,Discovery,0,0.053943464167869194,0
+E14_MLL23_Adapted+E7,Patient_54,Discovery,0,0.0195092837934758,0
+E14_MLL23_Adapted+E7,Patient_55,Discovery,0,0.02969648840150547,0
+E14_MLL23_Adapted+E7,Patient_56,Discovery,0,0.04003659219951712,0
+E14_MLL23_Adapted+E7,Patient_57,Discovery,0,0.020854412633213686,0
+E14_MLL23_Adapted+E7,Patient_58,Discovery,0,0.0501673501451427,0
+E14_MLL23_Adapted+E7,Patient_59,Discovery,1,0.20905431532199925,0
+E14_MLL23_Adapted+E7,Patient_60,Discovery,1,0.37178462306301024,1
+E14_MLL23_Adapted+E7,Patient_61,Discovery,1,0.5648249226529422,1
+E14_MLL23_Adapted+E7,Patient_62,Discovery,1,0.6259820528844314,1
+E14_MLL23_Adapted+E7,Patient_63,Discovery,0,0.03272049965985603,0
+E14_MLL23_Adapted+E7,Patient_64,Discovery,0,0.03352250702826921,0
+E14_MLL23_Adapted+E7,Patient_65,Discovery,0,0.04312971821410637,0
+E14_MLL23_Adapted+E7,Patient_66,Discovery,0,0.07038823562938899,0
+E14_MLL23_Adapted+E7,Patient_67,Discovery,0,0.05067946211942142,0
+E14_MLL23_Adapted+E7,Patient_68,Discovery,1,0.337967478827081,1
+E14_MLL23_Adapted+E7,Patient_69,Discovery,1,0.5711633571538126,1
+E14_MLL23_Adapted+E7,Patient_70,Discovery,0,0.02457738549446626,0
+E14_MLL23_Adapted+E7,Patient_71,Discovery,0,0.06885968695320778,0
+E14_MLL23_Adapted+E7,Patient_72,Discovery,0,0.05743100233005924,0
+E14_MLL23_Adapted+E7,Patient_73,Discovery,1,0.17026465461070162,0
+E14_MLL23_Adapted+E7,Patient_74,Discovery,0,0.06145491172915493,0
+E14_MLL23_Adapted+E7,Patient_75,Discovery,1,0.7382566897818342,1
+E14_MLL23_Adapted+E7,Patient_76,Discovery,0,0.05566274121332759,0
+E14_MLL23_Adapted+E7,Patient_77,Discovery,0,0.05671973393466841,0
+E14_MLL23_Adapted+E7,Patient_78,Discovery,0,0.06526492838753403,0
+E14_MLL23_Adapted+E7,Patient_79,Discovery,1,0.2653895608981449,1
+E14_MLL23_Adapted+E7,Patient_80,Discovery,1,0.25418996923271314,1
+E14_MLL23_Adapted+E7,Patient_81,Discovery,1,0.05138483737912673,0
+E14_MLL23_Adapted+E7,Patient_82,Validation,1,0.28212548379814273,1
+E14_MLL23_Adapted+E7,Patient_83,Validation,0,0.08455559458744721,0
+E14_MLL23_Adapted+E7,Patient_84,Validation,1,0.15193588068777214,0
+E14_MLL23_Adapted+E7,Patient_85,Validation,1,0.16348909385490493,0
+E14_MLL23_Adapted+E7,Patient_86,Validation,0,0.04632330373314384,0
+E14_MLL23_Adapted+E7,Patient_87,Validation,0,0.05678741248908538,0
+E14_MLL23_Adapted+E7,Patient_88,Validation,0,0.03088863789782866,0
+E14_MLL23_Adapted+E7,Patient_89,Validation,0,0.07567678673275255,0
+E14_MLL23_Adapted+E7,Patient_90,Validation,0,0.06760338656787973,0
+E14_MLL23_Adapted+E7,Patient_91,Validation,1,0.3041564138335659,1
+E14_MLL23_Adapted+E7,Patient_92,Validation,0,0.06590268117673762,0
+E14_MLL23_Adapted+E7,Patient_93,Validation,1,0.12307939030200063,0
+E14_MLL23_Adapted+E7,Patient_94,Validation,1,0.07960349789652926,0
+E14_MLL23_Adapted+E7,Patient_95,Validation,0,0.07862450305986163,0
+E14_MLL23_Adapted+E7,Patient_96,Validation,0,0.07129236647206431,0
+E14_MLL23_Adapted+E7,Patient_97,Validation,1,0.12441639665502413,0
+E14_MLL23_Adapted+E7,Patient_98,Validation,0,0.0606880307678567,0
+E14_MLL23_Adapted+E7,Patient_99,Validation,0,0.20750039700228845,0
+E14_MLL23_Adapted+SCEMILA,Patient_00,Discovery,1,0.021548959233685057,0
+E14_MLL23_Adapted+SCEMILA,Patient_01,Discovery,0,0.007876008091855824,0
+E14_MLL23_Adapted+SCEMILA,Patient_02,Discovery,0,1.977590048754758e-06,0
+E14_MLL23_Adapted+SCEMILA,Patient_03,Discovery,0,4.429713746411685e-07,0
+E14_MLL23_Adapted+SCEMILA,Patient_04,Discovery,0,8.386956839980915e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_05,Discovery,0,3.6607667247793293e-06,0
+E14_MLL23_Adapted+SCEMILA,Patient_06,Discovery,0,2.113936941281952e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_07,Discovery,0,0.000687840041170633,0
+E14_MLL23_Adapted+SCEMILA,Patient_08,Discovery,0,0.00045297575830840163,0
+E14_MLL23_Adapted+SCEMILA,Patient_09,Discovery,0,0.020945257555893847,0
+E14_MLL23_Adapted+SCEMILA,Patient_10,Discovery,0,0.3274396528795451,1
+E14_MLL23_Adapted+SCEMILA,Patient_100,Validation,1,0.9014352715725176,1
+E14_MLL23_Adapted+SCEMILA,Patient_101,Validation,0,0.5366614461507709,1
+E14_MLL23_Adapted+SCEMILA,Patient_102,Validation,1,0.2826446577957079,1
+E14_MLL23_Adapted+SCEMILA,Patient_103,Validation,1,0.024178349684591226,0
+E14_MLL23_Adapted+SCEMILA,Patient_104,Validation,1,0.046191797110497826,0
+E14_MLL23_Adapted+SCEMILA,Patient_105,Validation,1,0.9609562661432068,1
+E14_MLL23_Adapted+SCEMILA,Patient_11,Discovery,0,0.002364140659853977,0
+E14_MLL23_Adapted+SCEMILA,Patient_12,Discovery,0,2.065998214632925e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_13,Discovery,0,1.9870097676603227e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_14,Discovery,1,0.9990484508088296,1
+E14_MLL23_Adapted+SCEMILA,Patient_15,Discovery,0,0.0408629217578464,0
+E14_MLL23_Adapted+SCEMILA,Patient_16,Discovery,0,0.09244472397400917,0
+E14_MLL23_Adapted+SCEMILA,Patient_17,Discovery,0,1.2295801464537616e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_18,Discovery,1,0.6891234806736928,1
+E14_MLL23_Adapted+SCEMILA,Patient_19,Discovery,1,0.9948065978520458,1
+E14_MLL23_Adapted+SCEMILA,Patient_20,Discovery,1,0.8703874243350663,1
+E14_MLL23_Adapted+SCEMILA,Patient_21,Discovery,0,0.015723027431746292,0
+E14_MLL23_Adapted+SCEMILA,Patient_22,Discovery,1,0.010843118332064913,0
+E14_MLL23_Adapted+SCEMILA,Patient_23,Discovery,0,0.0007026380781733721,0
+E14_MLL23_Adapted+SCEMILA,Patient_24,Discovery,0,0.37453834908798594,1
+E14_MLL23_Adapted+SCEMILA,Patient_25,Discovery,0,0.002235238067407781,0
+E14_MLL23_Adapted+SCEMILA,Patient_26,Discovery,0,0.001751082959546959,0
+E14_MLL23_Adapted+SCEMILA,Patient_27,Discovery,0,0.0009042877126970599,0
+E14_MLL23_Adapted+SCEMILA,Patient_28,Discovery,0,2.1597280975542237e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_29,Discovery,0,0.0030831342484762075,0
+E14_MLL23_Adapted+SCEMILA,Patient_30,Discovery,0,0.0017839135958416595,0
+E14_MLL23_Adapted+SCEMILA,Patient_31,Discovery,0,0.0006430519432085765,0
+E14_MLL23_Adapted+SCEMILA,Patient_32,Discovery,1,0.8945933109608086,1
+E14_MLL23_Adapted+SCEMILA,Patient_33,Discovery,0,8.830190023959048e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_34,Discovery,0,2.801342194800035e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_35,Discovery,0,0.001048325224972337,0
+E14_MLL23_Adapted+SCEMILA,Patient_36,Discovery,0,2.282094279989025e-06,0
+E14_MLL23_Adapted+SCEMILA,Patient_37,Discovery,0,2.8212534164203077e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_38,Discovery,0,6.964214713378928e-06,0
+E14_MLL23_Adapted+SCEMILA,Patient_39,Discovery,1,0.9748132231448818,1
+E14_MLL23_Adapted+SCEMILA,Patient_40,Discovery,1,0.9718856118978393,1
+E14_MLL23_Adapted+SCEMILA,Patient_41,Discovery,1,0.9966764512393639,1
+E14_MLL23_Adapted+SCEMILA,Patient_42,Discovery,0,0.0030507396517153724,0
+E14_MLL23_Adapted+SCEMILA,Patient_43,Discovery,0,0.0021390655830136364,0
+E14_MLL23_Adapted+SCEMILA,Patient_44,Discovery,0,1.7612143079293513e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_45,Discovery,0,0.00014493602274414744,0
+E14_MLL23_Adapted+SCEMILA,Patient_46,Discovery,0,0.0008101441157179054,0
+E14_MLL23_Adapted+SCEMILA,Patient_47,Discovery,0,0.13793870654341503,1
+E14_MLL23_Adapted+SCEMILA,Patient_48,Discovery,0,0.0006151070088136496,0
+E14_MLL23_Adapted+SCEMILA,Patient_49,Discovery,1,0.14097923949295119,1
+E14_MLL23_Adapted+SCEMILA,Patient_50,Discovery,0,0.04634379965675656,0
+E14_MLL23_Adapted+SCEMILA,Patient_51,Discovery,0,0.001032943454165298,0
+E14_MLL23_Adapted+SCEMILA,Patient_52,Discovery,0,0.00030313859990023924,0
+E14_MLL23_Adapted+SCEMILA,Patient_53,Discovery,0,0.00010317812215674977,0
+E14_MLL23_Adapted+SCEMILA,Patient_54,Discovery,0,8.702976367443941e-07,0
+E14_MLL23_Adapted+SCEMILA,Patient_55,Discovery,0,0.00519007004086375,0
+E14_MLL23_Adapted+SCEMILA,Patient_56,Discovery,0,0.001257495352428922,0
+E14_MLL23_Adapted+SCEMILA,Patient_57,Discovery,0,0.0004337906556708508,0
+E14_MLL23_Adapted+SCEMILA,Patient_58,Discovery,0,0.12491169573452823,0
+E14_MLL23_Adapted+SCEMILA,Patient_59,Discovery,1,0.7536726014264502,1
+E14_MLL23_Adapted+SCEMILA,Patient_60,Discovery,1,0.9973632520171875,1
+E14_MLL23_Adapted+SCEMILA,Patient_61,Discovery,1,0.43409448772314635,1
+E14_MLL23_Adapted+SCEMILA,Patient_62,Discovery,1,0.9996035760809197,1
+E14_MLL23_Adapted+SCEMILA,Patient_63,Discovery,0,2.751148128752637e-06,0
+E14_MLL23_Adapted+SCEMILA,Patient_64,Discovery,0,0.00027062740090138805,0
+E14_MLL23_Adapted+SCEMILA,Patient_65,Discovery,0,0.004361493668652586,0
+E14_MLL23_Adapted+SCEMILA,Patient_66,Discovery,0,0.12496153462659522,0
+E14_MLL23_Adapted+SCEMILA,Patient_67,Discovery,0,1.5956262952025837e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_68,Discovery,1,0.9415629659554351,1
+E14_MLL23_Adapted+SCEMILA,Patient_69,Discovery,1,0.628695832752941,1
+E14_MLL23_Adapted+SCEMILA,Patient_70,Discovery,0,2.045610845968204e-06,0
+E14_MLL23_Adapted+SCEMILA,Patient_71,Discovery,0,0.00027283522451699514,0
+E14_MLL23_Adapted+SCEMILA,Patient_72,Discovery,0,0.008367491925255733,0
+E14_MLL23_Adapted+SCEMILA,Patient_73,Discovery,1,0.8040505590825637,1
+E14_MLL23_Adapted+SCEMILA,Patient_74,Discovery,0,0.40905901512958703,1
+E14_MLL23_Adapted+SCEMILA,Patient_75,Discovery,1,0.9175449971690085,1
+E14_MLL23_Adapted+SCEMILA,Patient_76,Discovery,0,0.00013820245560381436,0
+E14_MLL23_Adapted+SCEMILA,Patient_77,Discovery,0,0.021938291064657785,0
+E14_MLL23_Adapted+SCEMILA,Patient_78,Discovery,0,0.008603876724573243,0
+E14_MLL23_Adapted+SCEMILA,Patient_79,Discovery,1,0.25507647745018575,1
+E14_MLL23_Adapted+SCEMILA,Patient_80,Discovery,1,0.994910464739104,1
+E14_MLL23_Adapted+SCEMILA,Patient_81,Discovery,1,0.016954238509125568,0
+E14_MLL23_Adapted+SCEMILA,Patient_82,Validation,1,0.20445105898703456,1
+E14_MLL23_Adapted+SCEMILA,Patient_83,Validation,0,0.0017398402444336835,0
+E14_MLL23_Adapted+SCEMILA,Patient_84,Validation,1,0.8827271282582443,1
+E14_MLL23_Adapted+SCEMILA,Patient_85,Validation,1,0.6175127318808045,1
+E14_MLL23_Adapted+SCEMILA,Patient_86,Validation,0,0.0005266232913749738,0
+E14_MLL23_Adapted+SCEMILA,Patient_87,Validation,0,0.00012067736885418988,0
+E14_MLL23_Adapted+SCEMILA,Patient_88,Validation,0,0.00024863218639992657,0
+E14_MLL23_Adapted+SCEMILA,Patient_89,Validation,0,3.9213133852879287e-05,0
+E14_MLL23_Adapted+SCEMILA,Patient_90,Validation,0,0.07318704956149573,0
+E14_MLL23_Adapted+SCEMILA,Patient_91,Validation,1,0.9795555574331228,1
+E14_MLL23_Adapted+SCEMILA,Patient_92,Validation,0,0.00035698097683834737,0
+E14_MLL23_Adapted+SCEMILA,Patient_93,Validation,1,0.23304559654598178,1
+E14_MLL23_Adapted+SCEMILA,Patient_94,Validation,1,0.5801714587850247,1
+E14_MLL23_Adapted+SCEMILA,Patient_95,Validation,0,0.6503068027751945,1
+E14_MLL23_Adapted+SCEMILA,Patient_96,Validation,0,0.0001490925621744814,0
+E14_MLL23_Adapted+SCEMILA,Patient_97,Validation,1,0.009464205672918528,0
+E14_MLL23_Adapted+SCEMILA,Patient_98,Validation,0,0.232307458804401,1
+E14_MLL23_Adapted+SCEMILA,Patient_99,Validation,0,0.026017735381203083,0
+E14_MLL23_Adapted+ABMIL,Patient_00,Discovery,1,0.3792447017746228,1
+E14_MLL23_Adapted+ABMIL,Patient_01,Discovery,0,0.016939457996162602,0
+E14_MLL23_Adapted+ABMIL,Patient_02,Discovery,0,0.00022009557626907848,0
+E14_MLL23_Adapted+ABMIL,Patient_03,Discovery,0,0.00027674060169538767,0
+E14_MLL23_Adapted+ABMIL,Patient_04,Discovery,0,0.0784147511366181,0
+E14_MLL23_Adapted+ABMIL,Patient_05,Discovery,0,0.0012780857568301556,0
+E14_MLL23_Adapted+ABMIL,Patient_06,Discovery,0,0.003500535640844369,0
+E14_MLL23_Adapted+ABMIL,Patient_07,Discovery,0,0.00014495244198063607,0
+E14_MLL23_Adapted+ABMIL,Patient_08,Discovery,0,0.011389595029766959,0
+E14_MLL23_Adapted+ABMIL,Patient_09,Discovery,0,0.054324533178563755,0
+E14_MLL23_Adapted+ABMIL,Patient_10,Discovery,0,0.051469305817789385,0
+E14_MLL23_Adapted+ABMIL,Patient_100,Validation,1,0.7573581085770176,1
+E14_MLL23_Adapted+ABMIL,Patient_101,Validation,0,0.4004853453927958,1
+E14_MLL23_Adapted+ABMIL,Patient_102,Validation,1,0.6583761245728713,1
+E14_MLL23_Adapted+ABMIL,Patient_103,Validation,1,0.07533560428632383,0
+E14_MLL23_Adapted+ABMIL,Patient_104,Validation,1,0.24472875593365612,1
+E14_MLL23_Adapted+ABMIL,Patient_105,Validation,1,0.7567961261193215,1
+E14_MLL23_Adapted+ABMIL,Patient_11,Discovery,0,0.005751008684500897,0
+E14_MLL23_Adapted+ABMIL,Patient_12,Discovery,0,0.008164127327104158,0
+E14_MLL23_Adapted+ABMIL,Patient_13,Discovery,0,0.036803755601676404,0
+E14_MLL23_Adapted+ABMIL,Patient_14,Discovery,1,0.9609277975842002,1
+E14_MLL23_Adapted+ABMIL,Patient_15,Discovery,0,0.1064248242571433,0
+E14_MLL23_Adapted+ABMIL,Patient_16,Discovery,0,0.08000135309760366,0
+E14_MLL23_Adapted+ABMIL,Patient_17,Discovery,0,0.0017616246606250868,0
+E14_MLL23_Adapted+ABMIL,Patient_18,Discovery,1,0.52883320228589,1
+E14_MLL23_Adapted+ABMIL,Patient_19,Discovery,1,0.8919316884284221,1
+E14_MLL23_Adapted+ABMIL,Patient_20,Discovery,1,0.6449708662647802,1
+E14_MLL23_Adapted+ABMIL,Patient_21,Discovery,0,0.04072715899826029,0
+E14_MLL23_Adapted+ABMIL,Patient_22,Discovery,1,0.07387144849040984,0
+E14_MLL23_Adapted+ABMIL,Patient_23,Discovery,0,0.01664974792498785,0
+E14_MLL23_Adapted+ABMIL,Patient_24,Discovery,0,0.19178621169674642,0
+E14_MLL23_Adapted+ABMIL,Patient_25,Discovery,0,0.005496647140300153,0
+E14_MLL23_Adapted+ABMIL,Patient_26,Discovery,0,0.027053062664842333,0
+E14_MLL23_Adapted+ABMIL,Patient_27,Discovery,0,0.016822763732840782,0
+E14_MLL23_Adapted+ABMIL,Patient_28,Discovery,0,0.021051141457641604,0
+E14_MLL23_Adapted+ABMIL,Patient_29,Discovery,0,0.040344851384831806,0
+E14_MLL23_Adapted+ABMIL,Patient_30,Discovery,0,0.0064538876207878605,0
+E14_MLL23_Adapted+ABMIL,Patient_31,Discovery,0,0.02895708813517464,0
+E14_MLL23_Adapted+ABMIL,Patient_32,Discovery,1,0.721883282787178,1
+E14_MLL23_Adapted+ABMIL,Patient_33,Discovery,0,0.03881703746903025,0
+E14_MLL23_Adapted+ABMIL,Patient_34,Discovery,0,0.0009761702867165665,0
+E14_MLL23_Adapted+ABMIL,Patient_35,Discovery,0,0.02173862719152668,0
+E14_MLL23_Adapted+ABMIL,Patient_36,Discovery,0,0.0003346612483949989,0
+E14_MLL23_Adapted+ABMIL,Patient_37,Discovery,0,0.006693078943778128,0
+E14_MLL23_Adapted+ABMIL,Patient_38,Discovery,0,0.001248120131885717,0
+E14_MLL23_Adapted+ABMIL,Patient_39,Discovery,1,0.6804927905560595,1
+E14_MLL23_Adapted+ABMIL,Patient_40,Discovery,1,0.5138477476597351,1
+E14_MLL23_Adapted+ABMIL,Patient_41,Discovery,1,0.9756434093064336,1
+E14_MLL23_Adapted+ABMIL,Patient_42,Discovery,0,0.03405745804203084,0
+E14_MLL23_Adapted+ABMIL,Patient_43,Discovery,0,0.01626509823150937,0
+E14_MLL23_Adapted+ABMIL,Patient_44,Discovery,0,0.03470826546532427,0
+E14_MLL23_Adapted+ABMIL,Patient_45,Discovery,0,0.0038901733469447505,0
+E14_MLL23_Adapted+ABMIL,Patient_46,Discovery,0,0.004201119621420694,0
+E14_MLL23_Adapted+ABMIL,Patient_47,Discovery,0,0.05705466580245193,0
+E14_MLL23_Adapted+ABMIL,Patient_48,Discovery,0,0.044230023868297164,0
+E14_MLL23_Adapted+ABMIL,Patient_49,Discovery,1,0.10104976709368832,0
+E14_MLL23_Adapted+ABMIL,Patient_50,Discovery,0,0.2882767882888597,1
+E14_MLL23_Adapted+ABMIL,Patient_51,Discovery,0,0.04146085200227651,0
+E14_MLL23_Adapted+ABMIL,Patient_52,Discovery,0,0.06020230542375763,0
+E14_MLL23_Adapted+ABMIL,Patient_53,Discovery,0,0.0020983728481487594,0
+E14_MLL23_Adapted+ABMIL,Patient_54,Discovery,0,0.0005474456171155305,0
+E14_MLL23_Adapted+ABMIL,Patient_55,Discovery,0,0.025738476244582757,0
+E14_MLL23_Adapted+ABMIL,Patient_56,Discovery,0,0.0034236419547958434,0
+E14_MLL23_Adapted+ABMIL,Patient_57,Discovery,0,0.009893753087477994,0
+E14_MLL23_Adapted+ABMIL,Patient_58,Discovery,0,0.08961004242657036,0
+E14_MLL23_Adapted+ABMIL,Patient_59,Discovery,1,0.1044089533471274,0
+E14_MLL23_Adapted+ABMIL,Patient_60,Discovery,1,0.7996237320318192,1
+E14_MLL23_Adapted+ABMIL,Patient_61,Discovery,1,0.7153892553159377,1
+E14_MLL23_Adapted+ABMIL,Patient_62,Discovery,1,0.9762791616453504,1
+E14_MLL23_Adapted+ABMIL,Patient_63,Discovery,0,0.016727912947200087,0
+E14_MLL23_Adapted+ABMIL,Patient_64,Discovery,0,0.003111294013262339,0
+E14_MLL23_Adapted+ABMIL,Patient_65,Discovery,0,0.023105050906210515,0
+E14_MLL23_Adapted+ABMIL,Patient_66,Discovery,0,0.012379997202685723,0
+E14_MLL23_Adapted+ABMIL,Patient_67,Discovery,0,0.014809999155458244,0
+E14_MLL23_Adapted+ABMIL,Patient_68,Discovery,1,0.9850778728620129,1
+E14_MLL23_Adapted+ABMIL,Patient_69,Discovery,1,0.7536617367997164,1
+E14_MLL23_Adapted+ABMIL,Patient_70,Discovery,0,0.0008546457429451993,0
+E14_MLL23_Adapted+ABMIL,Patient_71,Discovery,0,0.01556967509489337,0
+E14_MLL23_Adapted+ABMIL,Patient_72,Discovery,0,0.036824756262863016,0
+E14_MLL23_Adapted+ABMIL,Patient_73,Discovery,1,0.691604211317091,1
+E14_MLL23_Adapted+ABMIL,Patient_74,Discovery,0,0.13243061584913055,0
+E14_MLL23_Adapted+ABMIL,Patient_75,Discovery,1,0.9098969768044252,1
+E14_MLL23_Adapted+ABMIL,Patient_76,Discovery,0,0.004805950036903367,0
+E14_MLL23_Adapted+ABMIL,Patient_77,Discovery,0,0.03970013385074078,0
+E14_MLL23_Adapted+ABMIL,Patient_78,Discovery,0,0.034275686649625076,0
+E14_MLL23_Adapted+ABMIL,Patient_79,Discovery,1,0.811687891286327,1
+E14_MLL23_Adapted+ABMIL,Patient_80,Discovery,1,0.6678043078331427,1
+E14_MLL23_Adapted+ABMIL,Patient_81,Discovery,1,0.1376044157107058,0
+E14_MLL23_Adapted+ABMIL,Patient_82,Validation,1,0.5670774203553481,1
+E14_MLL23_Adapted+ABMIL,Patient_83,Validation,0,0.020013510696443484,0
+E14_MLL23_Adapted+ABMIL,Patient_84,Validation,1,0.5417419183010558,1
+E14_MLL23_Adapted+ABMIL,Patient_85,Validation,1,0.6206154269778802,1
+E14_MLL23_Adapted+ABMIL,Patient_86,Validation,0,0.017898357006798104,0
+E14_MLL23_Adapted+ABMIL,Patient_87,Validation,0,0.02707455001956733,0
+E14_MLL23_Adapted+ABMIL,Patient_88,Validation,0,0.04964294109201996,0
+E14_MLL23_Adapted+ABMIL,Patient_89,Validation,0,0.017216254970312664,0
+E14_MLL23_Adapted+ABMIL,Patient_90,Validation,0,0.015072332538790704,0
+E14_MLL23_Adapted+ABMIL,Patient_91,Validation,1,0.8961270090121088,1
+E14_MLL23_Adapted+ABMIL,Patient_92,Validation,0,0.040448620371579855,0
+E14_MLL23_Adapted+ABMIL,Patient_93,Validation,1,0.14842049334460583,0
+E14_MLL23_Adapted+ABMIL,Patient_94,Validation,1,0.5297702392915429,1
+E14_MLL23_Adapted+ABMIL,Patient_95,Validation,0,0.8208214836675047,1
+E14_MLL23_Adapted+ABMIL,Patient_96,Validation,0,0.02016491207443196,0
+E14_MLL23_Adapted+ABMIL,Patient_97,Validation,1,0.05872225660015484,0
+E14_MLL23_Adapted+ABMIL,Patient_98,Validation,0,0.14201026700375183,0
+E14_MLL23_Adapted+ABMIL,Patient_99,Validation,0,0.1580884879790987,0
+GenBloom_V+LRpaper [matched],Patient_00,Discovery,1,1.5317743286641104e-06,0
+GenBloom_V+LRpaper [matched],Patient_01,Discovery,0,0.00013836277158444548,0
+GenBloom_V+LRpaper [matched],Patient_02,Discovery,0,1.6871055100592608e-05,0
+GenBloom_V+LRpaper [matched],Patient_03,Discovery,0,0.00021837065093911103,0
+GenBloom_V+LRpaper [matched],Patient_04,Discovery,0,5.8586869907985155e-05,0
+GenBloom_V+LRpaper [matched],Patient_05,Discovery,0,4.723436207429683e-06,0
+GenBloom_V+LRpaper [matched],Patient_06,Discovery,0,8.369274283887778e-07,0
+GenBloom_V+LRpaper [matched],Patient_07,Discovery,0,6.369891449777916e-05,0
+GenBloom_V+LRpaper [matched],Patient_08,Discovery,0,0.0007805519775136436,0
+GenBloom_V+LRpaper [matched],Patient_09,Discovery,0,1.2062469348121096e-06,0
+GenBloom_V+LRpaper [matched],Patient_10,Discovery,0,0.37231716186898445,0
+GenBloom_V+LRpaper [matched],Patient_100,Validation,1,9.485924751794605e-05,0
+GenBloom_V+LRpaper [matched],Patient_101,Validation,0,0.00021131380098236995,0
+GenBloom_V+LRpaper [matched],Patient_102,Validation,1,0.000628411167063237,0
+GenBloom_V+LRpaper [matched],Patient_103,Validation,1,0.23219244701723737,0
+GenBloom_V+LRpaper [matched],Patient_104,Validation,1,0.0035643595125626724,0
+GenBloom_V+LRpaper [matched],Patient_105,Validation,1,0.16058118690850817,0
+GenBloom_V+LRpaper [matched],Patient_11,Discovery,0,0.0010900140107936729,0
+GenBloom_V+LRpaper [matched],Patient_12,Discovery,0,2.5531224371570667e-06,0
+GenBloom_V+LRpaper [matched],Patient_13,Discovery,0,2.1557028626862424e-09,0
+GenBloom_V+LRpaper [matched],Patient_14,Discovery,1,0.3232261592701456,0
+GenBloom_V+LRpaper [matched],Patient_15,Discovery,0,0.005488340362861941,0
+GenBloom_V+LRpaper [matched],Patient_16,Discovery,0,1.735122729368497e-05,0
+GenBloom_V+LRpaper [matched],Patient_17,Discovery,0,5.718001641165218e-06,0
+GenBloom_V+LRpaper [matched],Patient_18,Discovery,1,0.00026420188411127994,0
+GenBloom_V+LRpaper [matched],Patient_19,Discovery,1,0.00020537847308401606,0
+GenBloom_V+LRpaper [matched],Patient_20,Discovery,1,5.83915252495152e-05,0
+GenBloom_V+LRpaper [matched],Patient_21,Discovery,0,7.43085022883803e-05,0
+GenBloom_V+LRpaper [matched],Patient_22,Discovery,1,2.633303256380276e-06,0
+GenBloom_V+LRpaper [matched],Patient_23,Discovery,0,1.39531956651641e-06,0
+GenBloom_V+LRpaper [matched],Patient_24,Discovery,0,0.43825705136417137,1
+GenBloom_V+LRpaper [matched],Patient_25,Discovery,0,6.638108548551004e-05,0
+GenBloom_V+LRpaper [matched],Patient_26,Discovery,0,0.05166024845727342,0
+GenBloom_V+LRpaper [matched],Patient_27,Discovery,0,0.00011641606610543684,0
+GenBloom_V+LRpaper [matched],Patient_28,Discovery,0,0.007120136903743872,0
+GenBloom_V+LRpaper [matched],Patient_29,Discovery,0,2.3669327875685672e-06,0
+GenBloom_V+LRpaper [matched],Patient_30,Discovery,0,0.0014968790889483376,0
+GenBloom_V+LRpaper [matched],Patient_31,Discovery,0,3.315068273647862e-07,0
+GenBloom_V+LRpaper [matched],Patient_32,Discovery,1,0.0025046020688636846,0
+GenBloom_V+LRpaper [matched],Patient_33,Discovery,0,8.392332647773008e-05,0
+GenBloom_V+LRpaper [matched],Patient_34,Discovery,0,0.00026678060165542263,0
+GenBloom_V+LRpaper [matched],Patient_35,Discovery,0,7.8754035821214e-06,0
+GenBloom_V+LRpaper [matched],Patient_36,Discovery,0,0.015172609374958035,0
+GenBloom_V+LRpaper [matched],Patient_37,Discovery,0,4.8232806710787365e-05,0
+GenBloom_V+LRpaper [matched],Patient_38,Discovery,0,0.00039625654253295313,0
+GenBloom_V+LRpaper [matched],Patient_39,Discovery,1,0.022270693858094052,0
+GenBloom_V+LRpaper [matched],Patient_40,Discovery,1,9.67942622665306e-07,0
+GenBloom_V+LRpaper [matched],Patient_41,Discovery,1,3.6739227663656964e-05,0
+GenBloom_V+LRpaper [matched],Patient_42,Discovery,0,0.00010282967947901282,0
+GenBloom_V+LRpaper [matched],Patient_43,Discovery,0,8.26092628192273e-06,0
+GenBloom_V+LRpaper [matched],Patient_44,Discovery,0,1.3163081069863624e-07,0
+GenBloom_V+LRpaper [matched],Patient_45,Discovery,0,6.462828545455319e-05,0
+GenBloom_V+LRpaper [matched],Patient_46,Discovery,0,0.00024090620193296578,0
+GenBloom_V+LRpaper [matched],Patient_47,Discovery,0,0.002006132958245302,0
+GenBloom_V+LRpaper [matched],Patient_48,Discovery,0,2.88633568449653e-05,0
+GenBloom_V+LRpaper [matched],Patient_49,Discovery,1,0.0007586339089597403,0
+GenBloom_V+LRpaper [matched],Patient_50,Discovery,0,7.088102328250738e-06,0
+GenBloom_V+LRpaper [matched],Patient_51,Discovery,0,0.00020264757960077596,0
+GenBloom_V+LRpaper [matched],Patient_52,Discovery,0,0.011028759919889228,0
+GenBloom_V+LRpaper [matched],Patient_53,Discovery,0,4.631405635837469e-06,0
+GenBloom_V+LRpaper [matched],Patient_54,Discovery,0,8.647222751919075e-08,0
+GenBloom_V+LRpaper [matched],Patient_55,Discovery,0,1.2159118083010647e-06,0
+GenBloom_V+LRpaper [matched],Patient_56,Discovery,0,3.886619474426462e-05,0
+GenBloom_V+LRpaper [matched],Patient_57,Discovery,0,6.876509935975707e-06,0
+GenBloom_V+LRpaper [matched],Patient_58,Discovery,0,0.0024800102816629277,0
+GenBloom_V+LRpaper [matched],Patient_59,Discovery,1,0.8063765796872547,1
+GenBloom_V+LRpaper [matched],Patient_60,Discovery,1,5.435792054820719e-05,0
+GenBloom_V+LRpaper [matched],Patient_61,Discovery,1,1.6586242085682026e-05,0
+GenBloom_V+LRpaper [matched],Patient_62,Discovery,1,0.006099011817712805,0
+GenBloom_V+LRpaper [matched],Patient_63,Discovery,0,3.4987905934405656e-07,0
+GenBloom_V+LRpaper [matched],Patient_64,Discovery,0,2.315714436816609e-05,0
+GenBloom_V+LRpaper [matched],Patient_65,Discovery,0,3.122674799359152e-06,0
+GenBloom_V+LRpaper [matched],Patient_66,Discovery,0,0.0073822500637809735,0
+GenBloom_V+LRpaper [matched],Patient_67,Discovery,0,5.350112362198951e-07,0
+GenBloom_V+LRpaper [matched],Patient_68,Discovery,1,0.0004792826939190799,0
+GenBloom_V+LRpaper [matched],Patient_69,Discovery,1,0.0011972625205746816,0
+GenBloom_V+LRpaper [matched],Patient_70,Discovery,0,0.0002781566118141619,0
+GenBloom_V+LRpaper [matched],Patient_71,Discovery,0,1.8934143421706736e-06,0
+GenBloom_V+LRpaper [matched],Patient_72,Discovery,0,3.1514131380475067e-06,0
+GenBloom_V+LRpaper [matched],Patient_73,Discovery,1,6.619566119239157e-05,0
+GenBloom_V+LRpaper [matched],Patient_74,Discovery,0,0.0006967075187930083,0
+GenBloom_V+LRpaper [matched],Patient_75,Discovery,1,0.00022087540857127736,0
+GenBloom_V+LRpaper [matched],Patient_76,Discovery,0,1.5558759817394755e-05,0
+GenBloom_V+LRpaper [matched],Patient_77,Discovery,0,0.000423240434536539,0
+GenBloom_V+LRpaper [matched],Patient_78,Discovery,0,2.324741511754871e-05,0
+GenBloom_V+LRpaper [matched],Patient_79,Discovery,1,0.0014092262687480015,0
+GenBloom_V+LRpaper [matched],Patient_80,Discovery,1,0.11086702376975138,0
+GenBloom_V+LRpaper [matched],Patient_81,Discovery,1,1.5586293429607172e-06,0
+GenBloom_V+LRpaper [matched],Patient_82,Validation,1,2.5359061059707953e-07,0
+GenBloom_V+LRpaper [matched],Patient_83,Validation,0,0.013339674884148235,0
+GenBloom_V+LRpaper [matched],Patient_84,Validation,1,0.0007274897916551989,0
+GenBloom_V+LRpaper [matched],Patient_85,Validation,1,9.117279851918455e-05,0
+GenBloom_V+LRpaper [matched],Patient_86,Validation,0,2.4867551675864804e-07,0
+GenBloom_V+LRpaper [matched],Patient_87,Validation,0,4.737003529738244e-07,0
+GenBloom_V+LRpaper [matched],Patient_88,Validation,0,8.205701424574453e-07,0
+GenBloom_V+LRpaper [matched],Patient_89,Validation,0,0.0069941387578107235,0
+GenBloom_V+LRpaper [matched],Patient_90,Validation,0,0.000124809283293608,0
+GenBloom_V+LRpaper [matched],Patient_91,Validation,1,0.0006470428077153261,0
+GenBloom_V+LRpaper [matched],Patient_92,Validation,0,1.0553649717799796e-05,0
+GenBloom_V+LRpaper [matched],Patient_93,Validation,1,0.757104116684577,1
+GenBloom_V+LRpaper [matched],Patient_94,Validation,1,0.00035052500018511003,0
+GenBloom_V+LRpaper [matched],Patient_95,Validation,0,0.33104435034836815,0
+GenBloom_V+LRpaper [matched],Patient_96,Validation,0,0.003333798133406199,0
+GenBloom_V+LRpaper [matched],Patient_97,Validation,1,0.004090363835087628,0
+GenBloom_V+LRpaper [matched],Patient_98,Validation,0,0.0043211685069325,0
+GenBloom_V+LRpaper [matched],Patient_99,Validation,0,0.009777892366332983,0
+GenBloom_V+LRtuned [matched],Patient_00,Discovery,1,0.0026675792894709813,0
+GenBloom_V+LRtuned [matched],Patient_01,Discovery,0,0.018391237885713382,0
+GenBloom_V+LRtuned [matched],Patient_02,Discovery,0,0.005725214627304327,0
+GenBloom_V+LRtuned [matched],Patient_03,Discovery,0,0.009340335259180689,0
+GenBloom_V+LRtuned [matched],Patient_04,Discovery,0,0.07157112730860139,0
+GenBloom_V+LRtuned [matched],Patient_05,Discovery,0,0.007091276070118578,0
+GenBloom_V+LRtuned [matched],Patient_06,Discovery,0,0.003216458929009161,0
+GenBloom_V+LRtuned [matched],Patient_07,Discovery,0,0.0055659826038259265,0
+GenBloom_V+LRtuned [matched],Patient_08,Discovery,0,0.04519116278068239,0
+GenBloom_V+LRtuned [matched],Patient_09,Discovery,0,0.006709750440075638,0
+GenBloom_V+LRtuned [matched],Patient_10,Discovery,0,0.6269918583657104,1
+GenBloom_V+LRtuned [matched],Patient_100,Validation,1,0.03832662618598204,0
+GenBloom_V+LRtuned [matched],Patient_101,Validation,0,0.06986387859055422,0
+GenBloom_V+LRtuned [matched],Patient_102,Validation,1,0.041771256015462555,0
+GenBloom_V+LRtuned [matched],Patient_103,Validation,1,0.555894321900035,1
+GenBloom_V+LRtuned [matched],Patient_104,Validation,1,0.19492394292001952,0
+GenBloom_V+LRtuned [matched],Patient_105,Validation,1,0.39552821797721244,1
+GenBloom_V+LRtuned [matched],Patient_11,Discovery,0,0.15125119372300352,0
+GenBloom_V+LRtuned [matched],Patient_12,Discovery,0,0.0030776802698879928,0
+GenBloom_V+LRtuned [matched],Patient_13,Discovery,0,0.00042378895613924664,0
+GenBloom_V+LRtuned [matched],Patient_14,Discovery,1,0.6196060522428491,1
+GenBloom_V+LRtuned [matched],Patient_15,Discovery,0,0.13180774515801297,0
+GenBloom_V+LRtuned [matched],Patient_16,Discovery,0,0.01401431098352057,0
+GenBloom_V+LRtuned [matched],Patient_17,Discovery,0,0.013735962855001659,0
+GenBloom_V+LRtuned [matched],Patient_18,Discovery,1,0.04075760613958598,0
+GenBloom_V+LRtuned [matched],Patient_19,Discovery,1,0.05153821452332343,0
+GenBloom_V+LRtuned [matched],Patient_20,Discovery,1,0.04370725981375442,0
+GenBloom_V+LRtuned [matched],Patient_21,Discovery,0,0.005368729506183824,0
+GenBloom_V+LRtuned [matched],Patient_22,Discovery,1,0.010810837845311038,0
+GenBloom_V+LRtuned [matched],Patient_23,Discovery,0,0.006295839511837039,0
+GenBloom_V+LRtuned [matched],Patient_24,Discovery,0,0.6923695674873785,1
+GenBloom_V+LRtuned [matched],Patient_25,Discovery,0,0.016239143130869504,0
+GenBloom_V+LRtuned [matched],Patient_26,Discovery,0,0.22966364107387513,0
+GenBloom_V+LRtuned [matched],Patient_27,Discovery,0,0.033349029969102585,0
+GenBloom_V+LRtuned [matched],Patient_28,Discovery,0,0.17126704691670677,0
+GenBloom_V+LRtuned [matched],Patient_29,Discovery,0,0.0039438678837411785,0
+GenBloom_V+LRtuned [matched],Patient_30,Discovery,0,0.08371849496752422,0
+GenBloom_V+LRtuned [matched],Patient_31,Discovery,0,0.004169113393210956,0
+GenBloom_V+LRtuned [matched],Patient_32,Discovery,1,0.26953886062091204,1
+GenBloom_V+LRtuned [matched],Patient_33,Discovery,0,0.024362076721359177,0
+GenBloom_V+LRtuned [matched],Patient_34,Discovery,0,0.01991828838898513,0
+GenBloom_V+LRtuned [matched],Patient_35,Discovery,0,0.005141161944265953,0
+GenBloom_V+LRtuned [matched],Patient_36,Discovery,0,0.1813384597737046,0
+GenBloom_V+LRtuned [matched],Patient_37,Discovery,0,0.03941437869534108,0
+GenBloom_V+LRtuned [matched],Patient_38,Discovery,0,0.06826542539268007,0
+GenBloom_V+LRtuned [matched],Patient_39,Discovery,1,0.32700938360968734,1
+GenBloom_V+LRtuned [matched],Patient_40,Discovery,1,0.0042553636011203,0
+GenBloom_V+LRtuned [matched],Patient_41,Discovery,1,0.020588277583422406,0
+GenBloom_V+LRtuned [matched],Patient_42,Discovery,0,0.02483680050679321,0
+GenBloom_V+LRtuned [matched],Patient_43,Discovery,0,0.012004512236485314,0
+GenBloom_V+LRtuned [matched],Patient_44,Discovery,0,0.0035611387048492546,0
+GenBloom_V+LRtuned [matched],Patient_45,Discovery,0,0.023020217096764804,0
+GenBloom_V+LRtuned [matched],Patient_46,Discovery,0,0.040546165994791,0
+GenBloom_V+LRtuned [matched],Patient_47,Discovery,0,0.10138752052803135,0
+GenBloom_V+LRtuned [matched],Patient_48,Discovery,0,0.005746798813163746,0
+GenBloom_V+LRtuned [matched],Patient_49,Discovery,1,0.0756069129403356,0
+GenBloom_V+LRtuned [matched],Patient_50,Discovery,0,0.010337044716865505,0
+GenBloom_V+LRtuned [matched],Patient_51,Discovery,0,0.03212084197500198,0
+GenBloom_V+LRtuned [matched],Patient_52,Discovery,0,0.21791968444892545,0
+GenBloom_V+LRtuned [matched],Patient_53,Discovery,0,0.015684071731378185,0
+GenBloom_V+LRtuned [matched],Patient_54,Discovery,0,0.0015136157383003124,0
+GenBloom_V+LRtuned [matched],Patient_55,Discovery,0,0.003926244081715477,0
+GenBloom_V+LRtuned [matched],Patient_56,Discovery,0,0.02237914849163916,0
+GenBloom_V+LRtuned [matched],Patient_57,Discovery,0,0.0025433633832572197,0
+GenBloom_V+LRtuned [matched],Patient_58,Discovery,0,0.06870354594344212,0
+GenBloom_V+LRtuned [matched],Patient_59,Discovery,1,0.6237594273910072,1
+GenBloom_V+LRtuned [matched],Patient_60,Discovery,1,0.01795114996617911,0
+GenBloom_V+LRtuned [matched],Patient_61,Discovery,1,0.022354062807253328,0
+GenBloom_V+LRtuned [matched],Patient_62,Discovery,1,0.13265035103604342,0
+GenBloom_V+LRtuned [matched],Patient_63,Discovery,0,0.0035641172963096425,0
+GenBloom_V+LRtuned [matched],Patient_64,Discovery,0,0.018496522123444478,0
+GenBloom_V+LRtuned [matched],Patient_65,Discovery,0,0.0036617529557134774,0
+GenBloom_V+LRtuned [matched],Patient_66,Discovery,0,0.1934183115773821,0
+GenBloom_V+LRtuned [matched],Patient_67,Discovery,0,0.0063424625757377544,0
+GenBloom_V+LRtuned [matched],Patient_68,Discovery,1,0.09000151622615574,0
+GenBloom_V+LRtuned [matched],Patient_69,Discovery,1,0.10393137332546484,0
+GenBloom_V+LRtuned [matched],Patient_70,Discovery,0,0.04309871303939132,0
+GenBloom_V+LRtuned [matched],Patient_71,Discovery,0,0.0020418025052277413,0
+GenBloom_V+LRtuned [matched],Patient_72,Discovery,0,0.004378993958908744,0
+GenBloom_V+LRtuned [matched],Patient_73,Discovery,1,0.04913695046199841,0
+GenBloom_V+LRtuned [matched],Patient_74,Discovery,0,0.04860234196238314,0
+GenBloom_V+LRtuned [matched],Patient_75,Discovery,1,0.12131316122727993,0
+GenBloom_V+LRtuned [matched],Patient_76,Discovery,0,0.011912648901231958,0
+GenBloom_V+LRtuned [matched],Patient_77,Discovery,0,0.03708901140779121,0
+GenBloom_V+LRtuned [matched],Patient_78,Discovery,0,0.006480399606835454,0
+GenBloom_V+LRtuned [matched],Patient_79,Discovery,1,0.04819456009398413,0
+GenBloom_V+LRtuned [matched],Patient_80,Discovery,1,0.5319833595002953,1
+GenBloom_V+LRtuned [matched],Patient_81,Discovery,1,0.00431328651223152,0
+GenBloom_V+LRtuned [matched],Patient_82,Validation,1,0.002273578838393726,0
+GenBloom_V+LRtuned [matched],Patient_83,Validation,0,0.16482323970105886,0
+GenBloom_V+LRtuned [matched],Patient_84,Validation,1,0.10155536148967113,0
+GenBloom_V+LRtuned [matched],Patient_85,Validation,1,0.02256640384487179,0
+GenBloom_V+LRtuned [matched],Patient_86,Validation,0,0.0009809271703930574,0
+GenBloom_V+LRtuned [matched],Patient_87,Validation,0,0.0020923456540400905,0
+GenBloom_V+LRtuned [matched],Patient_88,Validation,0,0.004976003280017972,0
+GenBloom_V+LRtuned [matched],Patient_89,Validation,0,0.12285204347095088,0
+GenBloom_V+LRtuned [matched],Patient_90,Validation,0,0.011662656723716113,0
+GenBloom_V+LRtuned [matched],Patient_91,Validation,1,0.16075051659936085,0
+GenBloom_V+LRtuned [matched],Patient_92,Validation,0,0.009359768208140062,0
+GenBloom_V+LRtuned [matched],Patient_93,Validation,1,0.6356158150668526,1
+GenBloom_V+LRtuned [matched],Patient_94,Validation,1,0.04398561624265458,0
+GenBloom_V+LRtuned [matched],Patient_95,Validation,0,0.45641965724406464,1
+GenBloom_V+LRtuned [matched],Patient_96,Validation,0,0.11756858903445554,0
+GenBloom_V+LRtuned [matched],Patient_97,Validation,1,0.16018317780230226,0
+GenBloom_V+LRtuned [matched],Patient_98,Validation,0,0.2640841445049076,1
+GenBloom_V+LRtuned [matched],Patient_99,Validation,0,0.08230165717935288,0
+GenBloom_G+LRpaper [matched],Patient_00,Discovery,1,0.002905579530325886,0
+GenBloom_G+LRpaper [matched],Patient_01,Discovery,0,0.003861460726496519,0
+GenBloom_G+LRpaper [matched],Patient_02,Discovery,0,0.0002855127836358717,0
+GenBloom_G+LRpaper [matched],Patient_03,Discovery,0,8.574285677623887e-05,0
+GenBloom_G+LRpaper [matched],Patient_04,Discovery,0,0.008176654684749042,0
+GenBloom_G+LRpaper [matched],Patient_05,Discovery,0,0.0024405023670033875,0
+GenBloom_G+LRpaper [matched],Patient_06,Discovery,0,0.0003690871774667958,0
+GenBloom_G+LRpaper [matched],Patient_07,Discovery,0,0.0006268721981762378,0
+GenBloom_G+LRpaper [matched],Patient_08,Discovery,0,0.0016698762631214305,0
+GenBloom_G+LRpaper [matched],Patient_09,Discovery,0,0.0014493577438335656,0
+GenBloom_G+LRpaper [matched],Patient_10,Discovery,0,0.02650160928648078,0
+GenBloom_G+LRpaper [matched],Patient_100,Validation,1,0.01927306020299785,0
+GenBloom_G+LRpaper [matched],Patient_101,Validation,0,0.004119334970694082,0
+GenBloom_G+LRpaper [matched],Patient_102,Validation,1,0.018707080984952534,0
+GenBloom_G+LRpaper [matched],Patient_103,Validation,1,0.16449758849592616,0
+GenBloom_G+LRpaper [matched],Patient_104,Validation,1,0.15818237675728541,0
+GenBloom_G+LRpaper [matched],Patient_105,Validation,1,0.3428374373236193,0
+GenBloom_G+LRpaper [matched],Patient_11,Discovery,0,0.08042980743974486,0
+GenBloom_G+LRpaper [matched],Patient_12,Discovery,0,0.0007374727436049832,0
+GenBloom_G+LRpaper [matched],Patient_13,Discovery,0,0.0002005939401326489,0
+GenBloom_G+LRpaper [matched],Patient_14,Discovery,1,0.16283675224054084,0
+GenBloom_G+LRpaper [matched],Patient_15,Discovery,0,0.006374408677826321,0
+GenBloom_G+LRpaper [matched],Patient_16,Discovery,0,0.004841815070612914,0
+GenBloom_G+LRpaper [matched],Patient_17,Discovery,0,0.0006785980412798613,0
+GenBloom_G+LRpaper [matched],Patient_18,Discovery,1,0.008956673732725816,0
+GenBloom_G+LRpaper [matched],Patient_19,Discovery,1,0.09757828128860553,0
+GenBloom_G+LRpaper [matched],Patient_20,Discovery,1,0.1568038172742483,0
+GenBloom_G+LRpaper [matched],Patient_21,Discovery,0,0.0003876299782785144,0
+GenBloom_G+LRpaper [matched],Patient_22,Discovery,1,0.006246019674005294,0
+GenBloom_G+LRpaper [matched],Patient_23,Discovery,0,0.0013920747817651484,0
+GenBloom_G+LRpaper [matched],Patient_24,Discovery,0,0.14826893864767654,0
+GenBloom_G+LRpaper [matched],Patient_25,Discovery,0,0.0016778126693871907,0
+GenBloom_G+LRpaper [matched],Patient_26,Discovery,0,0.017562316150346487,0
+GenBloom_G+LRpaper [matched],Patient_27,Discovery,0,0.0004850253319024174,0
+GenBloom_G+LRpaper [matched],Patient_28,Discovery,0,0.011383551712837066,0
+GenBloom_G+LRpaper [matched],Patient_29,Discovery,0,0.002381716436164264,0
+GenBloom_G+LRpaper [matched],Patient_30,Discovery,0,0.029174522682357994,0
+GenBloom_G+LRpaper [matched],Patient_31,Discovery,0,0.0010821931881279342,0
+GenBloom_G+LRpaper [matched],Patient_32,Discovery,1,0.13294924731917077,0
+GenBloom_G+LRpaper [matched],Patient_33,Discovery,0,0.0026212035534166566,0
+GenBloom_G+LRpaper [matched],Patient_34,Discovery,0,0.003136104096673576,0
+GenBloom_G+LRpaper [matched],Patient_35,Discovery,0,0.002135951391730849,0
+GenBloom_G+LRpaper [matched],Patient_36,Discovery,0,0.003622756821429056,0
+GenBloom_G+LRpaper [matched],Patient_37,Discovery,0,0.0010991624659173929,0
+GenBloom_G+LRpaper [matched],Patient_38,Discovery,0,0.001156979181301934,0
+GenBloom_G+LRpaper [matched],Patient_39,Discovery,1,0.038880868643286465,0
+GenBloom_G+LRpaper [matched],Patient_40,Discovery,1,0.03502168873945874,0
+GenBloom_G+LRpaper [matched],Patient_41,Discovery,1,0.0062087772872906795,0
+GenBloom_G+LRpaper [matched],Patient_42,Discovery,0,0.0010872821381146616,0
+GenBloom_G+LRpaper [matched],Patient_43,Discovery,0,0.0006527134152508793,0
+GenBloom_G+LRpaper [matched],Patient_44,Discovery,0,0.0012610276089294848,0
+GenBloom_G+LRpaper [matched],Patient_45,Discovery,0,0.0007785614460211405,0
+GenBloom_G+LRpaper [matched],Patient_46,Discovery,0,0.0007221104188029863,0
+GenBloom_G+LRpaper [matched],Patient_47,Discovery,0,0.002121740456049807,0
+GenBloom_G+LRpaper [matched],Patient_48,Discovery,0,0.0015663160897969517,0
+GenBloom_G+LRpaper [matched],Patient_49,Discovery,1,0.008658587142353286,0
+GenBloom_G+LRpaper [matched],Patient_50,Discovery,0,0.009731026152674656,0
+GenBloom_G+LRpaper [matched],Patient_51,Discovery,0,0.0021350445817812746,0
+GenBloom_G+LRpaper [matched],Patient_52,Discovery,0,0.024987882983480914,0
+GenBloom_G+LRpaper [matched],Patient_53,Discovery,0,0.0005604624155357812,0
+GenBloom_G+LRpaper [matched],Patient_54,Discovery,0,0.0005924625203615555,0
+GenBloom_G+LRpaper [matched],Patient_55,Discovery,0,0.0009338610089742245,0
+GenBloom_G+LRpaper [matched],Patient_56,Discovery,0,0.0025878608232232855,0
+GenBloom_G+LRpaper [matched],Patient_57,Discovery,0,0.002067385663543432,0
+GenBloom_G+LRpaper [matched],Patient_58,Discovery,0,0.0022438585559218507,0
+GenBloom_G+LRpaper [matched],Patient_59,Discovery,1,0.781646592315528,1
+GenBloom_G+LRpaper [matched],Patient_60,Discovery,1,0.021999102112521512,0
+GenBloom_G+LRpaper [matched],Patient_61,Discovery,1,0.013911125786945151,0
+GenBloom_G+LRpaper [matched],Patient_62,Discovery,1,0.08846405020216963,0
+GenBloom_G+LRpaper [matched],Patient_63,Discovery,0,0.0002669051776691641,0
+GenBloom_G+LRpaper [matched],Patient_64,Discovery,0,0.0021620121459843657,0
+GenBloom_G+LRpaper [matched],Patient_65,Discovery,0,0.0007553490162662118,0
+GenBloom_G+LRpaper [matched],Patient_66,Discovery,0,0.025669205565278644,0
+GenBloom_G+LRpaper [matched],Patient_67,Discovery,0,0.002860420448019198,0
+GenBloom_G+LRpaper [matched],Patient_68,Discovery,1,0.05760604175510975,0
+GenBloom_G+LRpaper [matched],Patient_69,Discovery,1,0.014020618822972388,0
+GenBloom_G+LRpaper [matched],Patient_70,Discovery,0,0.00021851840448149087,0
+GenBloom_G+LRpaper [matched],Patient_71,Discovery,0,0.00027970032055433614,0
+GenBloom_G+LRpaper [matched],Patient_72,Discovery,0,0.0005402925375623323,0
+GenBloom_G+LRpaper [matched],Patient_73,Discovery,1,0.008065667785005127,0
+GenBloom_G+LRpaper [matched],Patient_74,Discovery,0,0.005202386988349648,0
+GenBloom_G+LRpaper [matched],Patient_75,Discovery,1,0.025166750117898578,0
+GenBloom_G+LRpaper [matched],Patient_76,Discovery,0,0.00012206353785602007,0
+GenBloom_G+LRpaper [matched],Patient_77,Discovery,0,0.0012315609969551686,0
+GenBloom_G+LRpaper [matched],Patient_78,Discovery,0,0.0022591046037738955,0
+GenBloom_G+LRpaper [matched],Patient_79,Discovery,1,0.04451969317331644,0
+GenBloom_G+LRpaper [matched],Patient_80,Discovery,1,0.33679159651987545,0
+GenBloom_G+LRpaper [matched],Patient_81,Discovery,1,0.0006011183666483318,0
+GenBloom_G+LRpaper [matched],Patient_82,Validation,1,0.016908534279363417,0
+GenBloom_G+LRpaper [matched],Patient_83,Validation,0,0.059990321845013156,0
+GenBloom_G+LRpaper [matched],Patient_84,Validation,1,0.014567622187238106,0
+GenBloom_G+LRpaper [matched],Patient_85,Validation,1,0.005007400638677086,0
+GenBloom_G+LRpaper [matched],Patient_86,Validation,0,0.0002872111549661404,0
+GenBloom_G+LRpaper [matched],Patient_87,Validation,0,0.0006687015697435535,0
+GenBloom_G+LRpaper [matched],Patient_88,Validation,0,0.0007189112555438066,0
+GenBloom_G+LRpaper [matched],Patient_89,Validation,0,0.01967064849191961,0
+GenBloom_G+LRpaper [matched],Patient_90,Validation,0,0.0014874706844975082,0
+GenBloom_G+LRpaper [matched],Patient_91,Validation,1,0.029630090693690363,0
+GenBloom_G+LRpaper [matched],Patient_92,Validation,0,0.008518585313393985,0
+GenBloom_G+LRpaper [matched],Patient_93,Validation,1,0.33454226270440107,0
+GenBloom_G+LRpaper [matched],Patient_94,Validation,1,0.03042027046033025,0
+GenBloom_G+LRpaper [matched],Patient_95,Validation,0,0.08609646290367,0
+GenBloom_G+LRpaper [matched],Patient_96,Validation,0,0.022831660653118653,0
+GenBloom_G+LRpaper [matched],Patient_97,Validation,1,0.07931390369442651,0
+GenBloom_G+LRpaper [matched],Patient_98,Validation,0,0.008731026015670898,0
+GenBloom_G+LRpaper [matched],Patient_99,Validation,0,0.01400139749520783,0
+GenBloom_G+LRtuned [matched],Patient_00,Discovery,1,0.019161583966226872,0
+GenBloom_G+LRtuned [matched],Patient_01,Discovery,0,0.022820990775852375,0
+GenBloom_G+LRtuned [matched],Patient_02,Discovery,0,0.013276774488915117,0
+GenBloom_G+LRtuned [matched],Patient_03,Discovery,0,0.01250270086973888,0
+GenBloom_G+LRtuned [matched],Patient_04,Discovery,0,0.013286829939212385,0
+GenBloom_G+LRtuned [matched],Patient_05,Discovery,0,0.013489653029022265,0
+GenBloom_G+LRtuned [matched],Patient_06,Discovery,0,0.003827673705684175,0
+GenBloom_G+LRtuned [matched],Patient_07,Discovery,0,0.02122048278307384,0
+GenBloom_G+LRtuned [matched],Patient_08,Discovery,0,0.017386760771268987,0
+GenBloom_G+LRtuned [matched],Patient_09,Discovery,0,0.019247431158113892,0
+GenBloom_G+LRtuned [matched],Patient_10,Discovery,0,0.07705337201533853,0
+GenBloom_G+LRtuned [matched],Patient_100,Validation,1,0.06489893440725461,0
+GenBloom_G+LRtuned [matched],Patient_101,Validation,0,0.025776511970401615,0
+GenBloom_G+LRtuned [matched],Patient_102,Validation,1,0.03470113460727927,0
+GenBloom_G+LRtuned [matched],Patient_103,Validation,1,0.21058074624563564,0
+GenBloom_G+LRtuned [matched],Patient_104,Validation,1,0.15987769839337768,0
+GenBloom_G+LRtuned [matched],Patient_105,Validation,1,0.22717218522495958,0
+GenBloom_G+LRtuned [matched],Patient_11,Discovery,0,0.10015794217956465,0
+GenBloom_G+LRtuned [matched],Patient_12,Discovery,0,0.01117230008649694,0
+GenBloom_G+LRtuned [matched],Patient_13,Discovery,0,0.004079771108198354,0
+GenBloom_G+LRtuned [matched],Patient_14,Discovery,1,0.1923866451362255,0
+GenBloom_G+LRtuned [matched],Patient_15,Discovery,0,0.03400752842520043,0
+GenBloom_G+LRtuned [matched],Patient_16,Discovery,0,0.034465664423201876,0
+GenBloom_G+LRtuned [matched],Patient_17,Discovery,0,0.006751953241599241,0
+GenBloom_G+LRtuned [matched],Patient_18,Discovery,1,0.04334505670042583,0
+GenBloom_G+LRtuned [matched],Patient_19,Discovery,1,0.1350818496306594,0
+GenBloom_G+LRtuned [matched],Patient_20,Discovery,1,0.19099423546362929,0
+GenBloom_G+LRtuned [matched],Patient_21,Discovery,0,0.007685086918743691,0
+GenBloom_G+LRtuned [matched],Patient_22,Discovery,1,0.026573864058051316,0
+GenBloom_G+LRtuned [matched],Patient_23,Discovery,0,0.007559856359681121,0
+GenBloom_G+LRtuned [matched],Patient_24,Discovery,0,0.14705039898177932,0
+GenBloom_G+LRtuned [matched],Patient_25,Discovery,0,0.02046308827233728,0
+GenBloom_G+LRtuned [matched],Patient_26,Discovery,0,0.05781737963005503,0
+GenBloom_G+LRtuned [matched],Patient_27,Discovery,0,0.007189578471764847,0
+GenBloom_G+LRtuned [matched],Patient_28,Discovery,0,0.04404495889887443,0
+GenBloom_G+LRtuned [matched],Patient_29,Discovery,0,0.023219736788260423,0
+GenBloom_G+LRtuned [matched],Patient_30,Discovery,0,0.06726778438368904,0
+GenBloom_G+LRtuned [matched],Patient_31,Discovery,0,0.008531362540997872,0
+GenBloom_G+LRtuned [matched],Patient_32,Discovery,1,0.13388239939078792,0
+GenBloom_G+LRtuned [matched],Patient_33,Discovery,0,0.024496234557643607,0
+GenBloom_G+LRtuned [matched],Patient_34,Discovery,0,0.014056007428410672,0
+GenBloom_G+LRtuned [matched],Patient_35,Discovery,0,0.022291933043438055,0
+GenBloom_G+LRtuned [matched],Patient_36,Discovery,0,0.045944914106861946,0
+GenBloom_G+LRtuned [matched],Patient_37,Discovery,0,0.007708425598140217,0
+GenBloom_G+LRtuned [matched],Patient_38,Discovery,0,0.021454861533901946,0
+GenBloom_G+LRtuned [matched],Patient_39,Discovery,1,0.09125847764599805,0
+GenBloom_G+LRtuned [matched],Patient_40,Discovery,1,0.0820421931822174,0
+GenBloom_G+LRtuned [matched],Patient_41,Discovery,1,0.035953772548919245,0
+GenBloom_G+LRtuned [matched],Patient_42,Discovery,0,0.008549900649500368,0
+GenBloom_G+LRtuned [matched],Patient_43,Discovery,0,0.007462389946565846,0
+GenBloom_G+LRtuned [matched],Patient_44,Discovery,0,0.003673785423431629,0
+GenBloom_G+LRtuned [matched],Patient_45,Discovery,0,0.008944710314753811,0
+GenBloom_G+LRtuned [matched],Patient_46,Discovery,0,0.02072556404376754,0
+GenBloom_G+LRtuned [matched],Patient_47,Discovery,0,0.015939728361440468,0
+GenBloom_G+LRtuned [matched],Patient_48,Discovery,0,0.01832428546277026,0
+GenBloom_G+LRtuned [matched],Patient_49,Discovery,1,0.029989549604900023,0
+GenBloom_G+LRtuned [matched],Patient_50,Discovery,0,0.023228284508474157,0
+GenBloom_G+LRtuned [matched],Patient_51,Discovery,0,0.02534852917245367,0
+GenBloom_G+LRtuned [matched],Patient_52,Discovery,0,0.05021161772211794,0
+GenBloom_G+LRtuned [matched],Patient_53,Discovery,0,0.007752456493721374,0
+GenBloom_G+LRtuned [matched],Patient_54,Discovery,0,0.009247605077554634,0
+GenBloom_G+LRtuned [matched],Patient_55,Discovery,0,0.00902595497859245,0
+GenBloom_G+LRtuned [matched],Patient_56,Discovery,0,0.016881835112417826,0
+GenBloom_G+LRtuned [matched],Patient_57,Discovery,0,0.014245111849338748,0
+GenBloom_G+LRtuned [matched],Patient_58,Discovery,0,0.02013946556993768,0
+GenBloom_G+LRtuned [matched],Patient_59,Discovery,1,0.5680628970391691,0
+GenBloom_G+LRtuned [matched],Patient_60,Discovery,1,0.062181772839541904,0
+GenBloom_G+LRtuned [matched],Patient_61,Discovery,1,0.04003803617376811,0
+GenBloom_G+LRtuned [matched],Patient_62,Discovery,1,0.13288046377668455,0
+GenBloom_G+LRtuned [matched],Patient_63,Discovery,0,0.00455290554133161,0
+GenBloom_G+LRtuned [matched],Patient_64,Discovery,0,0.011232657533418466,0
+GenBloom_G+LRtuned [matched],Patient_65,Discovery,0,0.012626001737582425,0
+GenBloom_G+LRtuned [matched],Patient_66,Discovery,0,0.07105102736883455,0
+GenBloom_G+LRtuned [matched],Patient_67,Discovery,0,0.010476734324008787,0
+GenBloom_G+LRtuned [matched],Patient_68,Discovery,1,0.06517594714049602,0
+GenBloom_G+LRtuned [matched],Patient_69,Discovery,1,0.02982081320685188,0
+GenBloom_G+LRtuned [matched],Patient_70,Discovery,0,0.011075075882714678,0
+GenBloom_G+LRtuned [matched],Patient_71,Discovery,0,0.007664852219785299,0
+GenBloom_G+LRtuned [matched],Patient_72,Discovery,0,0.007037662379839371,0
+GenBloom_G+LRtuned [matched],Patient_73,Discovery,1,0.036023146408770274,0
+GenBloom_G+LRtuned [matched],Patient_74,Discovery,0,0.028789185237042946,0
+GenBloom_G+LRtuned [matched],Patient_75,Discovery,1,0.0730569263000631,0
+GenBloom_G+LRtuned [matched],Patient_76,Discovery,0,0.01033989514164862,0
+GenBloom_G+LRtuned [matched],Patient_77,Discovery,0,0.005124780271095859,0
+GenBloom_G+LRtuned [matched],Patient_78,Discovery,0,0.012828249805714615,0
+GenBloom_G+LRtuned [matched],Patient_79,Discovery,1,0.044070573376742805,0
+GenBloom_G+LRtuned [matched],Patient_80,Discovery,1,0.2917873940043591,0
+GenBloom_G+LRtuned [matched],Patient_81,Discovery,1,0.00810888239162613,0
+GenBloom_G+LRtuned [matched],Patient_82,Validation,1,0.03438794417264031,0
+GenBloom_G+LRtuned [matched],Patient_83,Validation,0,0.0901709972551389,0
+GenBloom_G+LRtuned [matched],Patient_84,Validation,1,0.04562186485690562,0
+GenBloom_G+LRtuned [matched],Patient_85,Validation,1,0.02923530898235904,0
+GenBloom_G+LRtuned [matched],Patient_86,Validation,0,0.010310489940856595,0
+GenBloom_G+LRtuned [matched],Patient_87,Validation,0,0.013036795437532969,0
+GenBloom_G+LRtuned [matched],Patient_88,Validation,0,0.012595730241470201,0
+GenBloom_G+LRtuned [matched],Patient_89,Validation,0,0.04395888402048363,0
+GenBloom_G+LRtuned [matched],Patient_90,Validation,0,0.024329652400688965,0
+GenBloom_G+LRtuned [matched],Patient_91,Validation,1,0.052794908243095504,0
+GenBloom_G+LRtuned [matched],Patient_92,Validation,0,0.019348331228201017,0
+GenBloom_G+LRtuned [matched],Patient_93,Validation,1,0.3379172762017336,0
+GenBloom_G+LRtuned [matched],Patient_94,Validation,1,0.04346944215795879,0
+GenBloom_G+LRtuned [matched],Patient_95,Validation,0,0.12427098805154987,0
+GenBloom_G+LRtuned [matched],Patient_96,Validation,0,0.04966206317983174,0
+GenBloom_G+LRtuned [matched],Patient_97,Validation,1,0.08144526549407202,0
+GenBloom_G+LRtuned [matched],Patient_98,Validation,0,0.037524255924938986,0
+GenBloom_G+LRtuned [matched],Patient_99,Validation,0,0.03805904832073891,0
+GenBloom_V+LRpaper [released],Patient_00,Discovery,1,8.990372843379971e-05,
+GenBloom_V+LRpaper [released],Patient_01,Discovery,0,0.001555927248745723,
+GenBloom_V+LRpaper [released],Patient_02,Discovery,0,5.366274991080467e-06,
+GenBloom_V+LRpaper [released],Patient_03,Discovery,0,0.0004092978926431659,
+GenBloom_V+LRpaper [released],Patient_04,Discovery,0,3.218596615951744e-05,
+GenBloom_V+LRpaper [released],Patient_05,Discovery,0,4.295164324464841e-06,
+GenBloom_V+LRpaper [released],Patient_06,Discovery,0,1.0702235954616803e-06,
+GenBloom_V+LRpaper [released],Patient_07,Discovery,0,4.991535468679466e-05,
+GenBloom_V+LRpaper [released],Patient_08,Discovery,0,0.00011440297163807331,
+GenBloom_V+LRpaper [released],Patient_09,Discovery,0,8.357785690813359e-07,
+GenBloom_V+LRpaper [released],Patient_10,Discovery,0,0.15328251235931142,
+GenBloom_V+LRpaper [released],Patient_100,Validation,1,0.0001922979625298774,
+GenBloom_V+LRpaper [released],Patient_101,Validation,0,2.3996302188308853e-05,
+GenBloom_V+LRpaper [released],Patient_102,Validation,1,0.0009360681929294199,
+GenBloom_V+LRpaper [released],Patient_103,Validation,1,0.42284567581171745,
+GenBloom_V+LRpaper [released],Patient_104,Validation,1,0.0007626184127742539,
+GenBloom_V+LRpaper [released],Patient_105,Validation,1,0.02454292850293394,
+GenBloom_V+LRpaper [released],Patient_11,Discovery,0,0.00018008597502281633,
+GenBloom_V+LRpaper [released],Patient_12,Discovery,0,8.470364338151127e-06,
+GenBloom_V+LRpaper [released],Patient_13,Discovery,0,1.8304359692422953e-08,
+GenBloom_V+LRpaper [released],Patient_14,Discovery,1,0.08379049272516459,
+GenBloom_V+LRpaper [released],Patient_15,Discovery,0,0.013894541314074485,
+GenBloom_V+LRpaper [released],Patient_16,Discovery,0,1.7463921255397003e-05,
+GenBloom_V+LRpaper [released],Patient_17,Discovery,0,3.064856671715639e-06,
+GenBloom_V+LRpaper [released],Patient_18,Discovery,1,0.00022704624919620128,
+GenBloom_V+LRpaper [released],Patient_19,Discovery,1,8.531654094820467e-05,
+GenBloom_V+LRpaper [released],Patient_20,Discovery,1,3.7214006474441514e-05,
+GenBloom_V+LRpaper [released],Patient_21,Discovery,0,6.526301451696069e-05,
+GenBloom_V+LRpaper [released],Patient_22,Discovery,1,1.8981050043650786e-06,
+GenBloom_V+LRpaper [released],Patient_23,Discovery,0,4.6808642837989837e-07,
+GenBloom_V+LRpaper [released],Patient_24,Discovery,0,0.23366018657103751,
+GenBloom_V+LRpaper [released],Patient_25,Discovery,0,9.148555088111743e-06,
+GenBloom_V+LRpaper [released],Patient_26,Discovery,0,0.015195272138082524,
+GenBloom_V+LRpaper [released],Patient_27,Discovery,0,3.145565131434827e-05,
+GenBloom_V+LRpaper [released],Patient_28,Discovery,0,0.0028114250850702596,
+GenBloom_V+LRpaper [released],Patient_29,Discovery,0,7.686085890130768e-06,
+GenBloom_V+LRpaper [released],Patient_30,Discovery,0,0.0007807848950961987,
+GenBloom_V+LRpaper [released],Patient_31,Discovery,0,5.5339845709528e-07,
+GenBloom_V+LRpaper [released],Patient_32,Discovery,1,0.0015873291189286768,
+GenBloom_V+LRpaper [released],Patient_33,Discovery,0,0.0001658029342795524,
+GenBloom_V+LRpaper [released],Patient_34,Discovery,0,2.0225102018140037e-05,
+GenBloom_V+LRpaper [released],Patient_35,Discovery,0,6.999631558766719e-05,
+GenBloom_V+LRpaper [released],Patient_36,Discovery,0,0.0008355416869287068,
+GenBloom_V+LRpaper [released],Patient_37,Discovery,0,1.3158917095372419e-05,
+GenBloom_V+LRpaper [released],Patient_38,Discovery,0,7.717268413074137e-05,
+GenBloom_V+LRpaper [released],Patient_39,Discovery,1,0.024362377070654362,
+GenBloom_V+LRpaper [released],Patient_40,Discovery,1,2.4135692593307244e-07,
+GenBloom_V+LRpaper [released],Patient_41,Discovery,1,6.672967590850567e-05,
+GenBloom_V+LRpaper [released],Patient_42,Discovery,0,7.918569800174631e-05,
+GenBloom_V+LRpaper [released],Patient_43,Discovery,0,4.455644972744862e-06,
+GenBloom_V+LRpaper [released],Patient_44,Discovery,0,3.1147692435007015e-08,
+GenBloom_V+LRpaper [released],Patient_45,Discovery,0,7.4475916614162885e-06,
+GenBloom_V+LRpaper [released],Patient_46,Discovery,0,0.0006086492073691026,
+GenBloom_V+LRpaper [released],Patient_47,Discovery,0,0.002977655430050604,
+GenBloom_V+LRpaper [released],Patient_48,Discovery,0,9.47376596475886e-05,
+GenBloom_V+LRpaper [released],Patient_49,Discovery,1,0.0009466002136609491,
+GenBloom_V+LRpaper [released],Patient_50,Discovery,0,1.2270804282699491e-05,
+GenBloom_V+LRpaper [released],Patient_51,Discovery,0,0.0007351074028491145,
+GenBloom_V+LRpaper [released],Patient_52,Discovery,0,0.0032347256594427664,
+GenBloom_V+LRpaper [released],Patient_53,Discovery,0,1.1780757869259032e-05,
+GenBloom_V+LRpaper [released],Patient_54,Discovery,0,6.801038501217899e-07,
+GenBloom_V+LRpaper [released],Patient_55,Discovery,0,3.7740305687580126e-07,
+GenBloom_V+LRpaper [released],Patient_56,Discovery,0,8.613146272346425e-06,
+GenBloom_V+LRpaper [released],Patient_57,Discovery,0,4.59681503325181e-05,
+GenBloom_V+LRpaper [released],Patient_58,Discovery,0,0.00018405928470244224,
+GenBloom_V+LRpaper [released],Patient_59,Discovery,1,0.2759104663226593,
+GenBloom_V+LRpaper [released],Patient_60,Discovery,1,0.00010610950255239373,
+GenBloom_V+LRpaper [released],Patient_61,Discovery,1,8.294374265524005e-05,
+GenBloom_V+LRpaper [released],Patient_62,Discovery,1,0.009944202353669338,
+GenBloom_V+LRpaper [released],Patient_63,Discovery,0,8.780878787375548e-07,
+GenBloom_V+LRpaper [released],Patient_64,Discovery,0,1.010377229597331e-05,
+GenBloom_V+LRpaper [released],Patient_65,Discovery,0,9.118190184729623e-06,
+GenBloom_V+LRpaper [released],Patient_66,Discovery,0,0.001530753654964682,
+GenBloom_V+LRpaper [released],Patient_67,Discovery,0,6.638953013979018e-07,
+GenBloom_V+LRpaper [released],Patient_68,Discovery,1,0.0002703829523681035,
+GenBloom_V+LRpaper [released],Patient_69,Discovery,1,4.118355343118659e-05,
+GenBloom_V+LRpaper [released],Patient_70,Discovery,0,0.0002297305262558343,
+GenBloom_V+LRpaper [released],Patient_71,Discovery,0,2.0614226076975503e-05,
+GenBloom_V+LRpaper [released],Patient_72,Discovery,0,2.9672578162520603e-06,
+GenBloom_V+LRpaper [released],Patient_73,Discovery,1,0.00021843830114146915,
+GenBloom_V+LRpaper [released],Patient_74,Discovery,0,0.0003549283141221072,
+GenBloom_V+LRpaper [released],Patient_75,Discovery,1,8.033141935298222e-05,
+GenBloom_V+LRpaper [released],Patient_76,Discovery,0,2.1785549508859045e-05,
+GenBloom_V+LRpaper [released],Patient_77,Discovery,0,0.0006051760277051087,
+GenBloom_V+LRpaper [released],Patient_78,Discovery,0,0.00011966690345978343,
+GenBloom_V+LRpaper [released],Patient_79,Discovery,1,0.0016129813174865385,
+GenBloom_V+LRpaper [released],Patient_80,Discovery,1,0.01637469764447391,
+GenBloom_V+LRpaper [released],Patient_81,Discovery,1,2.5876739852965338e-05,
+GenBloom_V+LRpaper [released],Patient_82,Validation,1,1.9567887372656774e-07,
+GenBloom_V+LRpaper [released],Patient_83,Validation,0,0.01229284665818258,
+GenBloom_V+LRpaper [released],Patient_84,Validation,1,0.00021436161210438103,
+GenBloom_V+LRpaper [released],Patient_85,Validation,1,0.00011212804609064991,
+GenBloom_V+LRpaper [released],Patient_86,Validation,0,2.418035017256602e-06,
+GenBloom_V+LRpaper [released],Patient_87,Validation,0,9.723181090195982e-06,
+GenBloom_V+LRpaper [released],Patient_88,Validation,0,3.1561655317998556e-08,
+GenBloom_V+LRpaper [released],Patient_89,Validation,0,0.0073300483624088395,
+GenBloom_V+LRpaper [released],Patient_90,Validation,0,3.745598674505519e-05,
+GenBloom_V+LRpaper [released],Patient_91,Validation,1,0.0008655178951546428,
+GenBloom_V+LRpaper [released],Patient_92,Validation,0,2.0060403973495095e-05,
+GenBloom_V+LRpaper [released],Patient_93,Validation,1,0.7185551851004158,
+GenBloom_V+LRpaper [released],Patient_94,Validation,1,0.00021185581881174475,
+GenBloom_V+LRpaper [released],Patient_95,Validation,0,0.11554011611792452,
+GenBloom_V+LRpaper [released],Patient_96,Validation,0,0.004689709573720017,
+GenBloom_V+LRpaper [released],Patient_97,Validation,1,0.00017065473061992942,
+GenBloom_V+LRpaper [released],Patient_98,Validation,0,0.0007555652190302578,
+GenBloom_V+LRpaper [released],Patient_99,Validation,0,0.009399792113393814,
+GenBloom_V+LRtuned [released],Patient_00,Discovery,1,0.014439503959548133,
+GenBloom_V+LRtuned [released],Patient_01,Discovery,0,0.034061106275943435,
+GenBloom_V+LRtuned [released],Patient_02,Discovery,0,0.002144910329261618,
+GenBloom_V+LRtuned [released],Patient_03,Discovery,0,0.009056225891185184,
+GenBloom_V+LRtuned [released],Patient_04,Discovery,0,0.032077936013829,
+GenBloom_V+LRtuned [released],Patient_05,Discovery,0,0.008223932111478092,
+GenBloom_V+LRtuned [released],Patient_06,Discovery,0,0.003038352021736996,
+GenBloom_V+LRtuned [released],Patient_07,Discovery,0,0.0046372945439387215,
+GenBloom_V+LRtuned [released],Patient_08,Discovery,0,0.016874537308503742,
+GenBloom_V+LRtuned [released],Patient_09,Discovery,0,0.004905321310851595,
+GenBloom_V+LRtuned [released],Patient_10,Discovery,0,0.4220773186039517,
+GenBloom_V+LRtuned [released],Patient_100,Validation,1,0.03374332318508323,
+GenBloom_V+LRtuned [released],Patient_101,Validation,0,0.018336244573776077,
+GenBloom_V+LRtuned [released],Patient_102,Validation,1,0.03365652212766648,
+GenBloom_V+LRtuned [released],Patient_103,Validation,1,0.474906047764163,
+GenBloom_V+LRtuned [released],Patient_104,Validation,1,0.10289126551431547,
+GenBloom_V+LRtuned [released],Patient_105,Validation,1,0.1704330755641642,
+GenBloom_V+LRtuned [released],Patient_11,Discovery,0,0.045886075973370584,
+GenBloom_V+LRtuned [released],Patient_12,Discovery,0,0.004344434101267247,
+GenBloom_V+LRtuned [released],Patient_13,Discovery,0,0.0008781290112576478,
+GenBloom_V+LRtuned [released],Patient_14,Discovery,1,0.4949436254247315,
+GenBloom_V+LRtuned [released],Patient_15,Discovery,0,0.1380523229402737,
+GenBloom_V+LRtuned [released],Patient_16,Discovery,0,0.0085455752647379,
+GenBloom_V+LRtuned [released],Patient_17,Discovery,0,0.006291584896235707,
+GenBloom_V+LRtuned [released],Patient_18,Discovery,1,0.04479879954750602,
+GenBloom_V+LRtuned [released],Patient_19,Discovery,1,0.0318053063362651,
+GenBloom_V+LRtuned [released],Patient_20,Discovery,1,0.036709624574533174,
+GenBloom_V+LRtuned [released],Patient_21,Discovery,0,0.005758238338270681,
+GenBloom_V+LRtuned [released],Patient_22,Discovery,1,0.005515359025051786,
+GenBloom_V+LRtuned [released],Patient_23,Discovery,0,0.005313662128389321,
+GenBloom_V+LRtuned [released],Patient_24,Discovery,0,0.4848952213139764,
+GenBloom_V+LRtuned [released],Patient_25,Discovery,0,0.007687869058250646,
+GenBloom_V+LRtuned [released],Patient_26,Discovery,0,0.10898031745890635,
+GenBloom_V+LRtuned [released],Patient_27,Discovery,0,0.016746141373180708,
+GenBloom_V+LRtuned [released],Patient_28,Discovery,0,0.06597426928468317,
+GenBloom_V+LRtuned [released],Patient_29,Discovery,0,0.009640662693613305,
+GenBloom_V+LRtuned [released],Patient_30,Discovery,0,0.056892853735138374,
+GenBloom_V+LRtuned [released],Patient_31,Discovery,0,0.004188502846260116,
+GenBloom_V+LRtuned [released],Patient_32,Discovery,1,0.19003552411668512,
+GenBloom_V+LRtuned [released],Patient_33,Discovery,0,0.02268844607333208,
+GenBloom_V+LRtuned [released],Patient_34,Discovery,0,0.013417270622546332,
+GenBloom_V+LRtuned [released],Patient_35,Discovery,0,0.01064431355191264,
+GenBloom_V+LRtuned [released],Patient_36,Discovery,0,0.04620422469582144,
+GenBloom_V+LRtuned [released],Patient_37,Discovery,0,0.013122403334908932,
+GenBloom_V+LRtuned [released],Patient_38,Discovery,0,0.02647158310262896,
+GenBloom_V+LRtuned [released],Patient_39,Discovery,1,0.2607945345353354,
+GenBloom_V+LRtuned [released],Patient_40,Discovery,1,0.0027524693909429486,
+GenBloom_V+LRtuned [released],Patient_41,Discovery,1,0.022783909919648224,
+GenBloom_V+LRtuned [released],Patient_42,Discovery,0,0.02415948549911245,
+GenBloom_V+LRtuned [released],Patient_43,Discovery,0,0.007807546039921457,
+GenBloom_V+LRtuned [released],Patient_44,Discovery,0,0.001595276887337185,
+GenBloom_V+LRtuned [released],Patient_45,Discovery,0,0.007095322558954568,
+GenBloom_V+LRtuned [released],Patient_46,Discovery,0,0.045555146549063105,
+GenBloom_V+LRtuned [released],Patient_47,Discovery,0,0.09256097377468078,
+GenBloom_V+LRtuned [released],Patient_48,Discovery,0,0.012870859159002166,
+GenBloom_V+LRtuned [released],Patient_49,Discovery,1,0.08454268295196415,
+GenBloom_V+LRtuned [released],Patient_50,Discovery,0,0.009049251902845544,
+GenBloom_V+LRtuned [released],Patient_51,Discovery,0,0.02758470135068383,
+GenBloom_V+LRtuned [released],Patient_52,Discovery,0,0.11979039485394458,
+GenBloom_V+LRtuned [released],Patient_53,Discovery,0,0.011618927624882053,
+GenBloom_V+LRtuned [released],Patient_54,Discovery,0,0.0018814110257658785,
+GenBloom_V+LRtuned [released],Patient_55,Discovery,0,0.0031543520149264702,
+GenBloom_V+LRtuned [released],Patient_56,Discovery,0,0.009342192276285249,
+GenBloom_V+LRtuned [released],Patient_57,Discovery,0,0.004198852973342524,
+GenBloom_V+LRtuned [released],Patient_58,Discovery,0,0.02412484776442039,
+GenBloom_V+LRtuned [released],Patient_59,Discovery,1,0.2746225472186308,
+GenBloom_V+LRtuned [released],Patient_60,Discovery,1,0.025339521857583557,
+GenBloom_V+LRtuned [released],Patient_61,Discovery,1,0.03057402844688188,
+GenBloom_V+LRtuned [released],Patient_62,Discovery,1,0.07440576263248352,
+GenBloom_V+LRtuned [released],Patient_63,Discovery,0,0.0033798982965804717,
+GenBloom_V+LRtuned [released],Patient_64,Discovery,0,0.010600747743443703,
+GenBloom_V+LRtuned [released],Patient_65,Discovery,0,0.004745464936442417,
+GenBloom_V+LRtuned [released],Patient_66,Discovery,0,0.061727476820161116,
+GenBloom_V+LRtuned [released],Patient_67,Discovery,0,0.004802713332922561,
+GenBloom_V+LRtuned [released],Patient_68,Discovery,1,0.05827091997240436,
+GenBloom_V+LRtuned [released],Patient_69,Discovery,1,0.02164578116416548,
+GenBloom_V+LRtuned [released],Patient_70,Discovery,0,0.02076916772323973,
+GenBloom_V+LRtuned [released],Patient_71,Discovery,0,0.003907813580937777,
+GenBloom_V+LRtuned [released],Patient_72,Discovery,0,0.004219873563423029,
+GenBloom_V+LRtuned [released],Patient_73,Discovery,1,0.058868892813253304,
+GenBloom_V+LRtuned [released],Patient_74,Discovery,0,0.02611482025960636,
+GenBloom_V+LRtuned [released],Patient_75,Discovery,1,0.04247896445437989,
+GenBloom_V+LRtuned [released],Patient_76,Discovery,0,0.009429174153323052,
+GenBloom_V+LRtuned [released],Patient_77,Discovery,0,0.03222149106174593,
+GenBloom_V+LRtuned [released],Patient_78,Discovery,0,0.00883382642375291,
+GenBloom_V+LRtuned [released],Patient_79,Discovery,1,0.05499192800155797,
+GenBloom_V+LRtuned [released],Patient_80,Discovery,1,0.23426364921093742,
+GenBloom_V+LRtuned [released],Patient_81,Discovery,1,0.009829458159574209,
+GenBloom_V+LRtuned [released],Patient_82,Validation,1,0.0020779685791801126,
+GenBloom_V+LRtuned [released],Patient_83,Validation,0,0.14342627853029855,
+GenBloom_V+LRtuned [released],Patient_84,Validation,1,0.04665574884838009,
+GenBloom_V+LRtuned [released],Patient_85,Validation,1,0.01936404142724778,
+GenBloom_V+LRtuned [released],Patient_86,Validation,0,0.0023418792957312657,
+GenBloom_V+LRtuned [released],Patient_87,Validation,0,0.0054692589281196006,
+GenBloom_V+LRtuned [released],Patient_88,Validation,0,0.0010778164392644747,
+GenBloom_V+LRtuned [released],Patient_89,Validation,0,0.05708108450155073,
+GenBloom_V+LRtuned [released],Patient_90,Validation,0,0.004795200183531512,
+GenBloom_V+LRtuned [released],Patient_91,Validation,1,0.11776941919142586,
+GenBloom_V+LRtuned [released],Patient_92,Validation,0,0.007867798079755897,
+GenBloom_V+LRtuned [released],Patient_93,Validation,1,0.4458134029906769,
+GenBloom_V+LRtuned [released],Patient_94,Validation,1,0.04720219385028175,
+GenBloom_V+LRtuned [released],Patient_95,Validation,0,0.32739179885808417,
+GenBloom_V+LRtuned [released],Patient_96,Validation,0,0.07378320221077274,
+GenBloom_V+LRtuned [released],Patient_97,Validation,1,0.04942283668852717,
+GenBloom_V+LRtuned [released],Patient_98,Validation,0,0.08618808166726794,
+GenBloom_V+LRtuned [released],Patient_99,Validation,0,0.05464643945023271,
+GenBloom_G+LRpaper [released],Patient_00,Discovery,1,0.011500738675751031,
+GenBloom_G+LRpaper [released],Patient_01,Discovery,0,0.005875598300792576,
+GenBloom_G+LRpaper [released],Patient_02,Discovery,0,7.044400411564162e-05,
+GenBloom_G+LRpaper [released],Patient_03,Discovery,0,0.0001327231786727791,
+GenBloom_G+LRpaper [released],Patient_04,Discovery,0,0.0035594092054695887,
+GenBloom_G+LRpaper [released],Patient_05,Discovery,0,0.0013952022467502265,
+GenBloom_G+LRpaper [released],Patient_06,Discovery,0,0.00027327371774612673,
+GenBloom_G+LRpaper [released],Patient_07,Discovery,0,0.0004423128574978333,
+GenBloom_G+LRpaper [released],Patient_08,Discovery,0,0.0026004553802053427,
+GenBloom_G+LRpaper [released],Patient_09,Discovery,0,0.0008942294103446642,
+GenBloom_G+LRpaper [released],Patient_10,Discovery,0,0.015322602017771577,
+GenBloom_G+LRpaper [released],Patient_100,Validation,1,0.054612581218040086,
+GenBloom_G+LRpaper [released],Patient_101,Validation,0,0.0034487576868667074,
+GenBloom_G+LRpaper [released],Patient_102,Validation,1,0.017324920121150587,
+GenBloom_G+LRpaper [released],Patient_103,Validation,1,0.1835828778949969,
+GenBloom_G+LRpaper [released],Patient_104,Validation,1,0.05758398438638606,
+GenBloom_G+LRpaper [released],Patient_105,Validation,1,0.16399937724947133,
+GenBloom_G+LRpaper [released],Patient_11,Discovery,0,0.026746827670367162,
+GenBloom_G+LRpaper [released],Patient_12,Discovery,0,0.0004880071629976325,
+GenBloom_G+LRpaper [released],Patient_13,Discovery,0,0.00034268646399287177,
+GenBloom_G+LRpaper [released],Patient_14,Discovery,1,0.15857621222860435,
+GenBloom_G+LRpaper [released],Patient_15,Discovery,0,0.010801925121815468,
+GenBloom_G+LRpaper [released],Patient_16,Discovery,0,0.004923817168979644,
+GenBloom_G+LRpaper [released],Patient_17,Discovery,0,0.0004978840940167361,
+GenBloom_G+LRpaper [released],Patient_18,Discovery,1,0.017355619351555454,
+GenBloom_G+LRpaper [released],Patient_19,Discovery,1,0.054977396140179616,
+GenBloom_G+LRpaper [released],Patient_20,Discovery,1,0.055039445896165676,
+GenBloom_G+LRpaper [released],Patient_21,Discovery,0,0.0004778397708527332,
+GenBloom_G+LRpaper [released],Patient_22,Discovery,1,0.0034762728274449397,
+GenBloom_G+LRpaper [released],Patient_23,Discovery,0,0.0030956113385837204,
+GenBloom_G+LRpaper [released],Patient_24,Discovery,0,0.019591685442383613,
+GenBloom_G+LRpaper [released],Patient_25,Discovery,0,0.00037811699277456526,
+GenBloom_G+LRpaper [released],Patient_26,Discovery,0,0.004895732204815744,
+GenBloom_G+LRpaper [released],Patient_27,Discovery,0,0.0009155360824080188,
+GenBloom_G+LRpaper [released],Patient_28,Discovery,0,0.004395721679487523,
+GenBloom_G+LRpaper [released],Patient_29,Discovery,0,0.011971680992912993,
+GenBloom_G+LRpaper [released],Patient_30,Discovery,0,0.005390839841781951,
+GenBloom_G+LRpaper [released],Patient_31,Discovery,0,0.0015048879670526804,
+GenBloom_G+LRpaper [released],Patient_32,Discovery,1,0.06843436525440673,
+GenBloom_G+LRpaper [released],Patient_33,Discovery,0,0.0035506662587913083,
+GenBloom_G+LRpaper [released],Patient_34,Discovery,0,0.0020039551380280902,
+GenBloom_G+LRpaper [released],Patient_35,Discovery,0,0.004602826186789258,
+GenBloom_G+LRpaper [released],Patient_36,Discovery,0,0.0010556312409121527,
+GenBloom_G+LRpaper [released],Patient_37,Discovery,0,0.0008763030915629473,
+GenBloom_G+LRpaper [released],Patient_38,Discovery,0,0.00042766079691901337,
+GenBloom_G+LRpaper [released],Patient_39,Discovery,1,0.045092282956298614,
+GenBloom_G+LRpaper [released],Patient_40,Discovery,1,0.0018365302094824633,
+GenBloom_G+LRpaper [released],Patient_41,Discovery,1,0.008723652934165547,
+GenBloom_G+LRpaper [released],Patient_42,Discovery,0,0.0008322439685756045,
+GenBloom_G+LRpaper [released],Patient_43,Discovery,0,0.000576795755943432,
+GenBloom_G+LRpaper [released],Patient_44,Discovery,0,0.0006813629808652016,
+GenBloom_G+LRpaper [released],Patient_45,Discovery,0,0.0005825764494182128,
+GenBloom_G+LRpaper [released],Patient_46,Discovery,0,0.0008572757026533135,
+GenBloom_G+LRpaper [released],Patient_47,Discovery,0,0.008405580062083093,
+GenBloom_G+LRpaper [released],Patient_48,Discovery,0,0.004991345133813876,
+GenBloom_G+LRpaper [released],Patient_49,Discovery,1,0.01647679725366949,
+GenBloom_G+LRpaper [released],Patient_50,Discovery,0,0.006231956067035563,
+GenBloom_G+LRpaper [released],Patient_51,Discovery,0,0.0006351301256668272,
+GenBloom_G+LRpaper [released],Patient_52,Discovery,0,0.014205903087675343,
+GenBloom_G+LRpaper [released],Patient_53,Discovery,0,0.000792718287139636,
+GenBloom_G+LRpaper [released],Patient_54,Discovery,0,0.000484119753246372,
+GenBloom_G+LRpaper [released],Patient_55,Discovery,0,0.0008090452613414085,
+GenBloom_G+LRpaper [released],Patient_56,Discovery,0,0.0008565063745682215,
+GenBloom_G+LRpaper [released],Patient_57,Discovery,0,0.0009725617827841878,
+GenBloom_G+LRpaper [released],Patient_58,Discovery,0,0.0030848047277569975,
+GenBloom_G+LRpaper [released],Patient_59,Discovery,1,0.640728357079429,
+GenBloom_G+LRpaper [released],Patient_60,Discovery,1,0.010977529094915043,
+GenBloom_G+LRpaper [released],Patient_61,Discovery,1,0.023929491900504776,
+GenBloom_G+LRpaper [released],Patient_62,Discovery,1,0.06800663003118264,
+GenBloom_G+LRpaper [released],Patient_63,Discovery,0,0.0003443309803192838,
+GenBloom_G+LRpaper [released],Patient_64,Discovery,0,0.00108833582732791,
+GenBloom_G+LRpaper [released],Patient_65,Discovery,0,0.0009258614328495118,
+GenBloom_G+LRpaper [released],Patient_66,Discovery,0,0.006260102550486288,
+GenBloom_G+LRpaper [released],Patient_67,Discovery,0,0.001923658376447225,
+GenBloom_G+LRpaper [released],Patient_68,Discovery,1,0.018493645470040947,
+GenBloom_G+LRpaper [released],Patient_69,Discovery,1,0.010926790811508377,
+GenBloom_G+LRpaper [released],Patient_70,Discovery,0,8.536168386888746e-05,
+GenBloom_G+LRpaper [released],Patient_71,Discovery,0,0.0004107237226332329,
+GenBloom_G+LRpaper [released],Patient_72,Discovery,0,0.001091711217640442,
+GenBloom_G+LRpaper [released],Patient_73,Discovery,1,0.026847595956951045,
+GenBloom_G+LRpaper [released],Patient_74,Discovery,0,0.0019422217524456369,
+GenBloom_G+LRpaper [released],Patient_75,Discovery,1,0.005405102091743933,
+GenBloom_G+LRpaper [released],Patient_76,Discovery,0,5.0408601641327154e-05,
+GenBloom_G+LRpaper [released],Patient_77,Discovery,0,0.0019466877113182236,
+GenBloom_G+LRpaper [released],Patient_78,Discovery,0,0.0033087728264511386,
+GenBloom_G+LRpaper [released],Patient_79,Discovery,1,0.026704067144682878,
+GenBloom_G+LRpaper [released],Patient_80,Discovery,1,0.16331874380787864,
+GenBloom_G+LRpaper [released],Patient_81,Discovery,1,0.0016778632070688984,
+GenBloom_G+LRpaper [released],Patient_82,Validation,1,0.01559634804118315,
+GenBloom_G+LRpaper [released],Patient_83,Validation,0,0.04054489053884739,
+GenBloom_G+LRpaper [released],Patient_84,Validation,1,0.010689481249567296,
+GenBloom_G+LRpaper [released],Patient_85,Validation,1,0.003491356339425592,
+GenBloom_G+LRpaper [released],Patient_86,Validation,0,0.000659162593937114,
+GenBloom_G+LRpaper [released],Patient_87,Validation,0,0.0011241088028885414,
+GenBloom_G+LRpaper [released],Patient_88,Validation,0,0.000221741572338536,
+GenBloom_G+LRpaper [released],Patient_89,Validation,0,0.010162628989893983,
+GenBloom_G+LRpaper [released],Patient_90,Validation,0,0.0012259571118642609,
+GenBloom_G+LRpaper [released],Patient_91,Validation,1,0.026871128015433315,
+GenBloom_G+LRpaper [released],Patient_92,Validation,0,0.005691703952932822,
+GenBloom_G+LRpaper [released],Patient_93,Validation,1,0.1848661912691911,
+GenBloom_G+LRpaper [released],Patient_94,Validation,1,0.06401611858156209,
+GenBloom_G+LRpaper [released],Patient_95,Validation,0,0.050246935241194404,
+GenBloom_G+LRpaper [released],Patient_96,Validation,0,0.012136434296877002,
+GenBloom_G+LRpaper [released],Patient_97,Validation,1,0.02315361887463944,
+GenBloom_G+LRpaper [released],Patient_98,Validation,0,0.002040548305555366,
+GenBloom_G+LRpaper [released],Patient_99,Validation,0,0.005595004318885653,
+GenBloom_G+LRtuned [released],Patient_00,Discovery,1,0.04167617417058136,
+GenBloom_G+LRtuned [released],Patient_01,Discovery,0,0.029826783590963205,
+GenBloom_G+LRtuned [released],Patient_02,Discovery,0,0.008905832768575251,
+GenBloom_G+LRtuned [released],Patient_03,Discovery,0,0.015575334438215776,
+GenBloom_G+LRtuned [released],Patient_04,Discovery,0,0.011861353514943754,
+GenBloom_G+LRtuned [released],Patient_05,Discovery,0,0.01314558290406127,
+GenBloom_G+LRtuned [released],Patient_06,Discovery,0,0.003959628585324941,
+GenBloom_G+LRtuned [released],Patient_07,Discovery,0,0.019103913579720425,
+GenBloom_G+LRtuned [released],Patient_08,Discovery,0,0.01498677986179795,
+GenBloom_G+LRtuned [released],Patient_09,Discovery,0,0.01948060448642454,
+GenBloom_G+LRtuned [released],Patient_10,Discovery,0,0.06854600301673022,
+GenBloom_G+LRtuned [released],Patient_100,Validation,1,0.13098396352102598,
+GenBloom_G+LRtuned [released],Patient_101,Validation,0,0.0336986725227424,
+GenBloom_G+LRtuned [released],Patient_102,Validation,1,0.04236340205540214,
+GenBloom_G+LRtuned [released],Patient_103,Validation,1,0.2289222224994085,
+GenBloom_G+LRtuned [released],Patient_104,Validation,1,0.11311618703569094,
+GenBloom_G+LRtuned [released],Patient_105,Validation,1,0.16873984198743863,
+GenBloom_G+LRtuned [released],Patient_11,Discovery,0,0.06391507370905623,
+GenBloom_G+LRtuned [released],Patient_12,Discovery,0,0.01150638229447183,
+GenBloom_G+LRtuned [released],Patient_13,Discovery,0,0.006982227391838368,
+GenBloom_G+LRtuned [released],Patient_14,Discovery,1,0.21411598338581317,
+GenBloom_G+LRtuned [released],Patient_15,Discovery,0,0.039283920140641214,
+GenBloom_G+LRtuned [released],Patient_16,Discovery,0,0.04326417978839721,
+GenBloom_G+LRtuned [released],Patient_17,Discovery,0,0.009376184012095428,
+GenBloom_G+LRtuned [released],Patient_18,Discovery,1,0.06723950181589194,
+GenBloom_G+LRtuned [released],Patient_19,Discovery,1,0.1177951663977414,
+GenBloom_G+LRtuned [released],Patient_20,Discovery,1,0.12279175925869273,
+GenBloom_G+LRtuned [released],Patient_21,Discovery,0,0.009783525789769156,
+GenBloom_G+LRtuned [released],Patient_22,Discovery,1,0.025064799550993618,
+GenBloom_G+LRtuned [released],Patient_23,Discovery,0,0.013965041061006973,
+GenBloom_G+LRtuned [released],Patient_24,Discovery,0,0.0757932103517417,
+GenBloom_G+LRtuned [released],Patient_25,Discovery,0,0.0132754452038539,
+GenBloom_G+LRtuned [released],Patient_26,Discovery,0,0.03191359022473832,
+GenBloom_G+LRtuned [released],Patient_27,Discovery,0,0.010069215710243596,
+GenBloom_G+LRtuned [released],Patient_28,Discovery,0,0.02458825908860476,
+GenBloom_G+LRtuned [released],Patient_29,Discovery,0,0.056762538242112776,
+GenBloom_G+LRtuned [released],Patient_30,Discovery,0,0.047049727912682325,
+GenBloom_G+LRtuned [released],Patient_31,Discovery,0,0.010915110471515494,
+GenBloom_G+LRtuned [released],Patient_32,Discovery,1,0.11532227138095129,
+GenBloom_G+LRtuned [released],Patient_33,Discovery,0,0.0325888537874614,
+GenBloom_G+LRtuned [released],Patient_34,Discovery,0,0.016783680452466934,
+GenBloom_G+LRtuned [released],Patient_35,Discovery,0,0.03387938096739847,
+GenBloom_G+LRtuned [released],Patient_36,Discovery,0,0.0278775830185533,
+GenBloom_G+LRtuned [released],Patient_37,Discovery,0,0.008645933888798366,
+GenBloom_G+LRtuned [released],Patient_38,Discovery,0,0.012741132427973817,
+GenBloom_G+LRtuned [released],Patient_39,Discovery,1,0.11786299510795047,
+GenBloom_G+LRtuned [released],Patient_40,Discovery,1,0.027533897093444892,
+GenBloom_G+LRtuned [released],Patient_41,Discovery,1,0.05839931943857006,
+GenBloom_G+LRtuned [released],Patient_42,Discovery,0,0.008260328869446108,
+GenBloom_G+LRtuned [released],Patient_43,Discovery,0,0.009839304330703253,
+GenBloom_G+LRtuned [released],Patient_44,Discovery,0,0.004041709035285349,
+GenBloom_G+LRtuned [released],Patient_45,Discovery,0,0.009160618577514719,
+GenBloom_G+LRtuned [released],Patient_46,Discovery,0,0.022744454154854193,
+GenBloom_G+LRtuned [released],Patient_47,Discovery,0,0.03761287478070435,
+GenBloom_G+LRtuned [released],Patient_48,Discovery,0,0.033090290649066156,
+GenBloom_G+LRtuned [released],Patient_49,Discovery,1,0.048391989667279554,
+GenBloom_G+LRtuned [released],Patient_50,Discovery,0,0.02432844019592761,
+GenBloom_G+LRtuned [released],Patient_51,Discovery,0,0.023531005846466276,
+GenBloom_G+LRtuned [released],Patient_52,Discovery,0,0.05100733620233954,
+GenBloom_G+LRtuned [released],Patient_53,Discovery,0,0.014198203515997631,
+GenBloom_G+LRtuned [released],Patient_54,Discovery,0,0.011158903764866647,
+GenBloom_G+LRtuned [released],Patient_55,Discovery,0,0.009744665022254505,
+GenBloom_G+LRtuned [released],Patient_56,Discovery,0,0.0173111413574841,
+GenBloom_G+LRtuned [released],Patient_57,Discovery,0,0.014891405491658315,
+GenBloom_G+LRtuned [released],Patient_58,Discovery,0,0.029238020041410354,
+GenBloom_G+LRtuned [released],Patient_59,Discovery,1,0.4256798658212437,
+GenBloom_G+LRtuned [released],Patient_60,Discovery,1,0.051425212834505823,
+GenBloom_G+LRtuned [released],Patient_61,Discovery,1,0.057065809639628796,
+GenBloom_G+LRtuned [released],Patient_62,Discovery,1,0.13239734179056972,
+GenBloom_G+LRtuned [released],Patient_63,Discovery,0,0.008235305616166312,
+GenBloom_G+LRtuned [released],Patient_64,Discovery,0,0.008691815506119988,
+GenBloom_G+LRtuned [released],Patient_65,Discovery,0,0.01765593553380737,
+GenBloom_G+LRtuned [released],Patient_66,Discovery,0,0.055177143559063266,
+GenBloom_G+LRtuned [released],Patient_67,Discovery,0,0.013529645790183233,
+GenBloom_G+LRtuned [released],Patient_68,Discovery,1,0.05143409311545769,
+GenBloom_G+LRtuned [released],Patient_69,Discovery,1,0.029605994746362496,
+GenBloom_G+LRtuned [released],Patient_70,Discovery,0,0.009339413744601802,
+GenBloom_G+LRtuned [released],Patient_71,Discovery,0,0.008403190268946006,
+GenBloom_G+LRtuned [released],Patient_72,Discovery,0,0.012389936726501618,
+GenBloom_G+LRtuned [released],Patient_73,Discovery,1,0.0751500391317967,
+GenBloom_G+LRtuned [released],Patient_74,Discovery,0,0.024222234516088036,
+GenBloom_G+LRtuned [released],Patient_75,Discovery,1,0.04696681846352165,
+GenBloom_G+LRtuned [released],Patient_76,Discovery,0,0.008295389892918375,
+GenBloom_G+LRtuned [released],Patient_77,Discovery,0,0.009233745582960477,
+GenBloom_G+LRtuned [released],Patient_78,Discovery,0,0.018884921198076172,
+GenBloom_G+LRtuned [released],Patient_79,Discovery,1,0.049482931276202805,
+GenBloom_G+LRtuned [released],Patient_80,Discovery,1,0.20935443455320477,
+GenBloom_G+LRtuned [released],Patient_81,Discovery,1,0.01627356056200178,
+GenBloom_G+LRtuned [released],Patient_82,Validation,1,0.040705274716627965,
+GenBloom_G+LRtuned [released],Patient_83,Validation,0,0.0960642759470476,
+GenBloom_G+LRtuned [released],Patient_84,Validation,1,0.049891638769069505,
+GenBloom_G+LRtuned [released],Patient_85,Validation,1,0.026433281534652867,
+GenBloom_G+LRtuned [released],Patient_86,Validation,0,0.014935697888134572,
+GenBloom_G+LRtuned [released],Patient_87,Validation,0,0.018616503433198765,
+GenBloom_G+LRtuned [released],Patient_88,Validation,0,0.01459640250124422,
+GenBloom_G+LRtuned [released],Patient_89,Validation,0,0.038759754835433216,
+GenBloom_G+LRtuned [released],Patient_90,Validation,0,0.027552219291315447,
+GenBloom_G+LRtuned [released],Patient_91,Validation,1,0.07135092918190358,
+GenBloom_G+LRtuned [released],Patient_92,Validation,0,0.0241113668448213,
+GenBloom_G+LRtuned [released],Patient_93,Validation,1,0.27181167937740136,
+GenBloom_G+LRtuned [released],Patient_94,Validation,1,0.0729644488461784,
+GenBloom_G+LRtuned [released],Patient_95,Validation,0,0.10171157827635652,
+GenBloom_G+LRtuned [released],Patient_96,Validation,0,0.03600481015465972,
+GenBloom_G+LRtuned [released],Patient_97,Validation,1,0.058154723865871144,
+GenBloom_G+LRtuned [released],Patient_98,Validation,0,0.027192986934245496,
+GenBloom_G+LRtuned [released],Patient_99,Validation,0,0.028571032722742157,

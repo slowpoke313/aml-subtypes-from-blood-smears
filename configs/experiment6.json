@@ -1,0 +1,91 @@
+{
+  "script": "experiments/experiment6.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--data-dir",
+      "default": "archive/aml_data"
+    },
+    {
+      "option": "--e3-dir",
+      "default": "experiment3_output"
+    },
+    {
+      "option": "--e5-dir",
+      "default": "experiment5_output"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment6_output"
+    },
+    {
+      "option": "--encoders",
+      "default": [
+        "facebook/dinov2-base",
+        "facebook/dinov2-with-registers-base"
+      ],
+      "choices": [
+        "facebook/dinov2-base",
+        "facebook/dinov2-with-registers-base"
+      ]
+    },
+    {
+      "option": "--feature-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--num-workers",
+      "default": 8
+    },
+    {
+      "option": "--mode",
+      "default": "all",
+      "choices": [
+        "all",
+        "extract",
+        "evaluate"
+      ]
+    }
+  ],
+  "constants": {
+    "CLASS_NAMES": [
+      "CBFB_MYH11",
+      "NPM1",
+      "control",
+      "PML_RARA",
+      "RUNX1_RUNX1T1"
+    ],
+    "CLASS_TO_LABEL": {
+      "CBFB_MYH11": 0,
+      "NPM1": 1,
+      "control": 2,
+      "PML_RARA": 3,
+      "RUNX1_RUNX1T1": 4
+    },
+    "NUM_CLASSES": 5,
+    "RANDOM_SEED": 42,
+    "N_FOLDS": 5,
+    "DEFAULT_DATA_DIR": "archive/aml_data",
+    "DEFAULT_E3_DIR": "experiment3_output",
+    "DEFAULT_E5_DIR": "experiment5_output",
+    "DEFAULT_OUTPUT_DIR": "experiment6_output",
+    "DEFAULT_ENCODERS": [
+      "facebook/dinov2-base",
+      "facebook/dinov2-with-registers-base"
+    ],
+    "IMAGE_RESIZE": 256,
+    "IMAGE_SIZE": 224,
+    "C_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "NUM_PROTOTYPES": 32,
+    "KMEANS_MAX_TRAIN_CELLS": 30000,
+    "KMEANS_BATCH_SIZE": 4096,
+    "KMEANS_MAX_ITER": 200
+  }
+}

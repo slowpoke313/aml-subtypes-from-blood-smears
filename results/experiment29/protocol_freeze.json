@@ -1,0 +1,46 @@
+{
+  "frozen_at": "2026-10-17 02:07:02",
+  "script_sha256": "c708b487fd79c863c5e82a41b1bced6ea494dc080a1fe38df16ed5a69431834b",
+  "config": {
+    "base_seed": 290229,
+    "prep": "resize224",
+    "max_cells": 500,
+    "probes": [
+      "LRpaper",
+      "LRtuned"
+    ],
+    "primary": [
+      "GenBloom_G+LRpaper",
+      "matched",
+      "E14_MLL23_Adapted+E7"
+    ],
+    "published_bacc": [
+      0.83,
+      0.03
+    ],
+    "replication_tolerance": 0.05,
+    "e28_repeats": 5,
+    "checkpoint_sha256": {
+      "GenBloom_V": "a84c8d32b6b7453ec94d667fd15864ebf5dcb07d5ab043b4e3b5616af59267ea",
+      "GenBloom_G0": "d439c325fdc6c921ef349c3c18e93bed0132727c4593535815f90b2c8d2a7c7d",
+      "GenBloom_G1": "f8bddb44fb8be309ad33942c6f5bf3ff9fd513d5436fe9afd1476b28bfca19d9",
+      "GenBloom_G2": "313fcedc0255796a85b7b1e055b64c7ef767a1414a365535c9ccd172da02bcf1",
+      "GenBloom_G3": "cc8d11c24e22eccdd3a2f3e322997935dcf891ed50b244c2d1e24e7a37495e76",
+      "GenBloom_G4": "c3510887d851cfdccc38b1c96e161bc19fa270fab2433a354d84f90ca1125d5a"
+    },
+    "bootstrap": 2000,
+    "c_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "mil_overrides": [
+      null,
+      null
+    ]
+  },
+  "locked_protocol_sha256": "0c7b2913040ef0cfe458105294cb3b4199594c0860bf3506b121681b85d17434",
+  "internal_results_sha256": "f48b50670db3437bc432b7fd6d877893b83190f444f04184c1ce89757ceba178"
+}

@@ -1,0 +1,412 @@
+{
+  "script": "experiments/experiment23.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--aml-dir",
+      "default": "archive/aml_data"
+    },
+    {
+      "option": "--jhh-root",
+      "default": "external/DeepAPL/Data"
+    },
+    {
+      "option": "--e6-features",
+      "default": "experiment6_output/features/facebook_dinov2-base"
+    },
+    {
+      "option": "--e14-features",
+      "default": "experiment14_output/features/facebook_dinov2-base_mll23-adapted"
+    },
+    {
+      "option": "--e14-backbone",
+      "default": "experiment14_output/mll23_adaptation/best_backbone.pt"
+    },
+    {
+      "option": "--e22-dir",
+      "default": "experiment22_output",
+      "help": "E22 output (DinoBloom AML caches, internal reference)"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment23_output"
+    },
+    {
+      "option": "--mode",
+      "default": "all",
+      "choices": [
+        "all",
+        "calibrate",
+        "extract",
+        "predict"
+      ]
+    },
+    {
+      "option": "--encoders",
+      "default": [
+        "DINOv2_Base",
+        "E14_MLL23_Adapted",
+        "DinoBloom_S",
+        "DinoBloom_B",
+        "DinoBloom_L",
+        "DinoBloom_G"
+      ],
+      "choices": [
+        "DINOv2_Base",
+        "E14_MLL23_Adapted",
+        "DinoBloom_S",
+        "DinoBloom_B",
+        "DinoBloom_L",
+        "DinoBloom_G"
+      ]
+    },
+    {
+      "option": "--aggregators",
+      "default": [
+        "E7",
+        "SCEMILA",
+        "ABMIL"
+      ],
+      "choices": [
+        "E7",
+        "SCEMILA",
+        "ABMIL"
+      ]
+    },
+    {
+      "option": "--final-seeds",
+      "default": 5
+    },
+    {
+      "option": "--probe-repeats",
+      "default": 5
+    },
+    {
+      "option": "--skip-in-domain",
+      "default": false
+    },
+    {
+      "option": "--crop-px",
+      "default": null
+    },
+    {
+      "option": "--recalibrate",
+      "default": false
+    },
+    {
+      "option": "--allow-reextract",
+      "default": false,
+      "help": "re-extract AML-Hehr features for E14 too if the parity check fails (default: stop)"
+    },
+    {
+      "option": "--dinobloom-source",
+      "default": "hf",
+      "choices": [
+        "hf",
+        "zenodo"
+      ]
+    },
+    {
+      "option": "--dinobloom-dir",
+      "default": null
+    },
+    {
+      "option": "--feature-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--num-workers",
+      "default": 8
+    },
+    {
+      "option": "--n-jobs",
+      "default": 5,
+      "help": "parallel LR fits"
+    },
+    {
+      "option": "--mil-max-epochs",
+      "default": null
+    },
+    {
+      "option": "--mil-patience",
+      "default": null
+    },
+    {
+      "option": "--device",
+      "default": null
+    },
+    {
+      "option": "--smoke-test",
+      "default": false
+    }
+  ],
+  "constants": {
+    "CLASS_NAMES": [
+      "CBFB_MYH11",
+      "NPM1",
+      "control",
+      "PML_RARA",
+      "RUNX1_RUNX1T1"
+    ],
+    "CLASS_TO_LABEL": {
+      "CBFB_MYH11": 0,
+      "NPM1": 1,
+      "control": 2,
+      "PML_RARA": 3,
+      "RUNX1_RUNX1T1": 4
+    },
+    "NUM_CLASSES": 5,
+    "PML_INDEX": 3,
+    "CONTROL_INDEX": 2,
+    "AML_INDICES": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "OTHER_AML_INDICES": [
+      0,
+      1,
+      4
+    ],
+    "ROOT": ".",
+    "DEFAULT_AML_DIR": "archive/aml_data",
+    "DEFAULT_JHH_ROOT": "external/DeepAPL/Data",
+    "DEFAULT_E6_FEATURES": "experiment6_output/features/facebook_dinov2-base",
+    "DEFAULT_E14_FEATURES": "experiment14_output/features/facebook_dinov2-base_mll23-adapted",
+    "DEFAULT_E14_BACKBONE": "experiment14_output/mll23_adaptation/best_backbone.pt",
+    "DEFAULT_E22_DIR": "experiment22_output",
+    "DEFAULT_OUTPUT_DIR": "experiment23_output",
+    "BASE_SEED": 230323,
+    "CV_SEED": 230324,
+    "FINAL_SEED": 230325,
+    "CALIBRATION_SEED": 230326,
+    "PROBE_SEED": 230327,
+    "PROBE_REPEAT_PRIME": 86028121,
+    "SEED_STRIDE": 7919,
+    "CV_FOLDS": 5,
+    "DEFAULT_FINAL_SEEDS": 5,
+    "DEFAULT_PROBE_REPEATS": 5,
+    "CELLS_PER_FIT_PATIENT": 80,
+    "C_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "DINO_MODEL_NAME": "facebook/dinov2-base",
+    "ENCODERS": {
+      "DINOv2_Base": {
+        "kind": "hf",
+        "cache_arg": "e6_features",
+        "cache_name": "facebook_dinov2-base",
+        "ssl_exposed_to_aml_hehr": false
+      },
+      "E14_MLL23_Adapted": {
+        "kind": "e14",
+        "cache_arg": "e14_features",
+        "cache_name": "facebook_dinov2-base_mll23-adapted",
+        "ssl_exposed_to_aml_hehr": false
+      },
+      "DinoBloom_S": {
+        "kind": "dinobloom",
+        "cache_name": "dinobloom-s",
+        "timm": "1aurent/vit_small_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vits14",
+          "S"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_B": {
+        "kind": "dinobloom",
+        "cache_name": "dinobloom-b",
+        "timm": "1aurent/vit_base_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitb14",
+          "B"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_L": {
+        "kind": "dinobloom",
+        "cache_name": "dinobloom-l",
+        "timm": "1aurent/vit_large_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitl14",
+          "L"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_G": {
+        "kind": "dinobloom",
+        "cache_name": "dinobloom-g",
+        "timm": "1aurent/vit_giant_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitg14",
+          "G"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      }
+    },
+    "AGGREGATORS": [
+      "E7",
+      "SCEMILA",
+      "ABMIL"
+    ],
+    "REFERENCE_ENCODER": "E14_MLL23_Adapted",
+    "PRIMARY_METHOD": "E14_MLL23_Adapted+E7",
+    "MIL_HP": {
+      "ABMIL": {
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "max_epochs": 100,
+        "patience": 15,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      },
+      "SCEMILA": {
+        "lr": 5e-05,
+        "wd": 0.0,
+        "max_epochs": 150,
+        "patience": 20,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      }
+    },
+    "EXTRACTED_VARIANTS": {
+      "primary": {
+        "crop": "crop_px",
+        "color": true,
+        "cells": "signed+unsigned"
+      },
+      "no_color_norm": {
+        "crop": "crop_px",
+        "color": false,
+        "cells": "signed"
+      },
+      "naive_resize": {
+        "crop": null,
+        "color": false,
+        "cells": "signed"
+      },
+      "nominal_scale": {
+        "crop": "nominal_crop_px",
+        "color": true,
+        "cells": "signed"
+      }
+    },
+    "VARIANTS": [
+      "primary",
+      "no_color_norm",
+      "naive_resize",
+      "nominal_scale",
+      "all_unique_cells",
+      "feature_centered"
+    ],
+    "PRIMARY_VARIANT": "primary",
+    "VARIANT_NOTES": {
+      "primary": "scale crop + Reinhard colour transfer; signed cells",
+      "no_color_norm": "scale crop only; signed cells",
+      "naive_resize": "no harmonisation (raw CellaVision crop); signed cells",
+      "nominal_scale": "primary, but the crop assumes a 7.5 um JHH red cell and AML-Hehr's nominal 24.9 um field (scale sensitivity); signed cells",
+      "all_unique_cells": "primary + unique unsigned cells",
+      "feature_centered": "primary, JHH feature mean shifted onto AML-Hehr mean (label-free)"
+    },
+    "HARMONISATION_CONTRASTS": [
+      [
+        "colour_transfer",
+        "primary",
+        "no_color_norm"
+      ],
+      [
+        "scale_matching",
+        "no_color_norm",
+        "naive_resize"
+      ],
+      [
+        "scale_estimate",
+        "primary",
+        "nominal_scale"
+      ],
+      [
+        "unsigned_cells_added",
+        "all_unique_cells",
+        "primary"
+      ],
+      [
+        "feature_centering",
+        "feature_centered",
+        "primary"
+      ]
+    ],
+    "EXCLUDED_CELL_TYPES": [
+      "Arifact",
+      "Giant thrombocyte",
+      "Thrombocyte aggregation",
+      "Unidentified"
+    ],
+    "FILTER_NUMERATOR_TYPES": [
+      "Blast, no lineage spec",
+      "Myelocyte",
+      "Promyelocyte"
+    ],
+    "DIFFERENTIAL_EXCLUDED_TYPES": [
+      "Arifact",
+      "Erythroblast",
+      "Giant thrombocyte",
+      "Smudge cells",
+      "Thrombocyte aggregation",
+      "Unidentified",
+      "unclassified"
+    ],
+    "FILTER_THRESHOLD": 0.2,
+    "FILTER_SUBSETS": [
+      "filter_pass",
+      "filter_fail"
+    ],
+    "MAX_CELL_SIDE": 600,
+    "CALIBRATION_IMAGES": 300,
+    "MIN_CIRCLES": 200,
+    "RBC_PURPLE_MAX": 0.05,
+    "RBC_DARKER_THAN_BG": 8,
+    "RBC_MIN_VISIBLE": 0.6,
+    "RBC_WORKING_DIAMETER": 40.0,
+    "DETECTOR_VERSION": "v2 2026-10-12: colour-agnostic (AML-Hehr red cells are grey), partially visible red cells fitted, pass 2 at a common pixel scale",
+    "AML_HEHR_FOV_UM": 24.9,
+    "ASSUMED_RBC_UM": 7.5,
+    "FALLBACK_CROP_PX": 241,
+    "PARITY_PATIENTS_PER_CLASS": 2,
+    "PARITY_IMAGES_PER_PATIENT": 10,
+    "PARITY_MIN_COSINE": 0.99,
+    "ALPHA": 0.05,
+    "IMAGE_EXTENSIONS": [
+      ".bmp",
+      ".jpeg",
+      ".jpg",
+      ".png",
+      ".tif",
+      ".tiff"
+    ],
+    "IMAGENET_MEAN": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "IMAGENET_STD": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "SELECTION_KEYS": [
+      "f1_macro",
+      "balanced_accuracy",
+      "f1_weighted",
+      "accuracy"
+    ],
+    "DEEPAPL_CONTEXT": "Sidhom et al. 2021 trained DeepAPL on JHH itself (in-domain). Their cell-based classifier reached AUC 0.890 in the Discovery cohort (Monte-Carlo CV) and 0.743 in the Validation cohort (24 patients); the paper does not state whether these AUCs are patient-level. Use as context, not as a head-to-head comparison."
+  }
+}

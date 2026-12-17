@@ -1,0 +1,64 @@
+{
+  "aml_images_measured": 300,
+  "jhh_images_measured": 300,
+  "aml_circles": 366,
+  "jhh_circles": 1727,
+  "aml_median_diameter_px": 40.0,
+  "jhh_median_diameter_px": 72.84864111267088,
+  "aml_iqr_diameter_px": [
+    37.119998931884766,
+    43.06000232696533
+  ],
+  "jhh_iqr_diameter_px": [
+    66.5788800250244,
+    79.11840220031735
+  ],
+  "aml_image_px": 144.0,
+  "aml_fov_um": 24.9,
+  "jhh_image_px_median": 360.0,
+  "min_circles_required": 200,
+  "detector_version": "v2 2026-10-12: colour-agnostic (AML-Hehr red cells are grey), partially visible red cells fitted, pass 2 at a common pixel scale",
+  "detector": "two-pass Hough (pass 2: diameters 0.7-1.3x pass-1 median); circles kept if >= 60% of the disc is in the image, < 5% nucleus-coloured pixels, and darker than background by >= 8 grey levels",
+  "aml_pass1": {
+    "pass1_circles": 511,
+    "pass1_median_diameter_px": 40.0,
+    "pass2_resize_factor": 1.0
+  },
+  "jhh_pass1": {
+    "pass1_circles": 2543,
+    "pass1_median_diameter_px": 74.63999938964844,
+    "pass2_resize_factor": 0.5359056849824608
+  },
+  "jhh_px_per_um_assuming_7.5um_rbc": 9.713152148356118,
+  "nominal_crop_px": 242,
+  "implied_aml_rbc_diameter_um": 6.916666666666667,
+  "diameter_ratio_jhh_over_aml": 1.821216027816772,
+  "crop_method": "red_cell_ratio",
+  "crop_px": 262,
+  "jhh_field_um_after_crop": 24.87577858678092,
+  "color": {
+    "aml_mean": [
+      201.12459796167695,
+      140.57430443029835,
+      115.38646910365226
+    ],
+    "aml_std": [
+      55.525568144129274,
+      14.29090031666639,
+      17.45389149341393
+    ],
+    "jhh_mean": [
+      181.75908023036732,
+      143.26691480682945,
+      127.54868451721927
+    ],
+    "jhh_std": [
+      54.64561951503888,
+      13.270357730244518,
+      19.088438601847248
+    ],
+    "space": "OpenCV 8-bit Lab",
+    "aml_source": "AML-Hehr full images",
+    "jhh_source": "JHH signed cells after the scale crop"
+  }
+}

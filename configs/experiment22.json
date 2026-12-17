@@ -1,0 +1,307 @@
+{
+  "script": "experiments/experiment22.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--aml-dir",
+      "default": "archive/aml_data"
+    },
+    {
+      "option": "--e6-features",
+      "default": "experiment6_output/features/facebook_dinov2-base"
+    },
+    {
+      "option": "--e14-features",
+      "default": "experiment14_output/features/facebook_dinov2-base_mll23-adapted"
+    },
+    {
+      "option": "--e21-persistence",
+      "default": "experiment21_output/patient_error_persistence.csv"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment22_output"
+    },
+    {
+      "option": "--mode",
+      "default": "all",
+      "choices": [
+        "all",
+        "extract",
+        "evaluate",
+        "summarize"
+      ]
+    },
+    {
+      "option": "--encoders",
+      "default": [
+        "DINOv2_Base",
+        "E14_MLL23_Adapted",
+        "DinoBloom_S",
+        "DinoBloom_B",
+        "DinoBloom_L",
+        "DinoBloom_G"
+      ],
+      "choices": [
+        "DINOv2_Base",
+        "E14_MLL23_Adapted",
+        "DinoBloom_S",
+        "DinoBloom_B",
+        "DinoBloom_L",
+        "DinoBloom_G"
+      ]
+    },
+    {
+      "option": "--aggregators",
+      "default": [
+        "E7",
+        "ABMIL",
+        "SCEMILA"
+      ],
+      "choices": [
+        "E7",
+        "ABMIL",
+        "SCEMILA"
+      ]
+    },
+    {
+      "option": "--reference",
+      "default": "E14_MLL23_Adapted+E7"
+    },
+    {
+      "option": "--repeats",
+      "default": 5
+    },
+    {
+      "option": "--dinobloom-source",
+      "default": "hf",
+      "choices": [
+        "hf",
+        "zenodo"
+      ]
+    },
+    {
+      "option": "--dinobloom-dir",
+      "default": null
+    },
+    {
+      "option": "--feature-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--num-workers",
+      "default": 8
+    },
+    {
+      "option": "--n-jobs",
+      "default": 5,
+      "help": "parallel LR fits over the C grid"
+    },
+    {
+      "option": "--mil-max-epochs",
+      "default": null
+    },
+    {
+      "option": "--mil-patience",
+      "default": null
+    },
+    {
+      "option": "--bootstrap",
+      "default": 2000
+    },
+    {
+      "option": "--device",
+      "default": null
+    },
+    {
+      "option": "--smoke-test",
+      "default": false
+    }
+  ],
+  "constants": {
+    "CLASS_NAMES": [
+      "CBFB_MYH11",
+      "NPM1",
+      "control",
+      "PML_RARA",
+      "RUNX1_RUNX1T1"
+    ],
+    "CLASS_TO_LABEL": {
+      "CBFB_MYH11": 0,
+      "NPM1": 1,
+      "control": 2,
+      "PML_RARA": 3,
+      "RUNX1_RUNX1T1": 4
+    },
+    "NUM_CLASSES": 5,
+    "ROOT": ".",
+    "DEFAULT_AML_DIR": "archive/aml_data",
+    "DEFAULT_E6_FEATURES": "experiment6_output/features/facebook_dinov2-base",
+    "DEFAULT_E14_FEATURES": "experiment14_output/features/facebook_dinov2-base_mll23-adapted",
+    "DEFAULT_E21_PERSISTENCE": "experiment21_output/patient_error_persistence.csv",
+    "DEFAULT_OUTPUT_DIR": "experiment22_output",
+    "BASE_SEED": 220222,
+    "REPEAT_PRIME": 49979687,
+    "OUTER_FOLDS": 5,
+    "DEFAULT_REPEATS": 5,
+    "CELLS_PER_FIT_PATIENT": 80,
+    "C_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "ENCODERS": {
+      "DINOv2_Base": {
+        "source": "cache",
+        "feature_arg": "e6_features",
+        "ssl_exposed_to_aml_hehr": false
+      },
+      "E14_MLL23_Adapted": {
+        "source": "cache",
+        "feature_arg": "e14_features",
+        "ssl_exposed_to_aml_hehr": false
+      },
+      "DinoBloom_S": {
+        "source": "dinobloom",
+        "cache_name": "dinobloom-s",
+        "timm": "1aurent/vit_small_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vits14",
+          "S"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_B": {
+        "source": "dinobloom",
+        "cache_name": "dinobloom-b",
+        "timm": "1aurent/vit_base_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitb14",
+          "B"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_L": {
+        "source": "dinobloom",
+        "cache_name": "dinobloom-l",
+        "timm": "1aurent/vit_large_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitl14",
+          "L"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_G": {
+        "source": "dinobloom",
+        "cache_name": "dinobloom-g",
+        "timm": "1aurent/vit_giant_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitg14",
+          "G"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      }
+    },
+    "AGGREGATORS": [
+      "E7",
+      "ABMIL",
+      "SCEMILA"
+    ],
+    "REFERENCE_METHOD": "E14_MLL23_Adapted+E7",
+    "MIL_HP": {
+      "ABMIL": {
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "max_epochs": 100,
+        "patience": 15,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      },
+      "SCEMILA": {
+        "lr": 5e-05,
+        "wd": 0.0,
+        "max_epochs": 150,
+        "patience": 20,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      }
+    },
+    "PUBLISHED_DINOBLOOM_ABMIL": {
+      "DinoBloom_S": [
+        93.0,
+        3.0,
+        92.3,
+        3.4
+      ],
+      "DinoBloom_B": [
+        92.7,
+        2.9,
+        91.9,
+        3.1
+      ],
+      "DinoBloom_L": [
+        91.7,
+        2.4,
+        91.0,
+        2.7
+      ],
+      "DinoBloom_G": [
+        93.1,
+        2.5,
+        92.4,
+        2.8
+      ],
+      "DINOv2_Base": [
+        49.6,
+        17.3,
+        52.2,
+        14.3
+      ]
+    },
+    "SANITY_GATES": {
+      "E14_MLL23_Adapted+E7": [
+        0.83,
+        0.87,
+        "84.9-85.3% (E14 / E15 / E20)"
+      ],
+      "DINOv2_Base+E7": [
+        0.785,
+        0.84,
+        "80.0-82.4% (E11-E14)"
+      ]
+    },
+    "SWITCH_MIN_DELTA_PP": 2.0,
+    "SWITCH_MAX_HOLM_P": 0.05,
+    "SWITCH_MIN_WINS": 4,
+    "PERSISTENT_FRACTION": 0.8,
+    "BOOTSTRAP_RESAMPLES": 2000,
+    "IMAGE_EXTENSIONS": [
+      ".bmp",
+      ".jpeg",
+      ".jpg",
+      ".png",
+      ".tif",
+      ".tiff"
+    ],
+    "IMAGENET_MEAN": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "IMAGENET_STD": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "METRICS": [
+      "accuracy",
+      "balanced_accuracy",
+      "f1_weighted",
+      "f1_macro"
+    ]
+  }
+}

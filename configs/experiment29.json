@@ -1,0 +1,190 @@
+{
+  "script": "experiments/experiment29.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--aml-dir",
+      "default": "archive/aml_data"
+    },
+    {
+      "option": "--jhh-root",
+      "default": "external/DeepAPL/Data"
+    },
+    {
+      "option": "--e23-dir",
+      "default": "experiment23_output"
+    },
+    {
+      "option": "--e28-dir",
+      "default": "experiment28_output"
+    },
+    {
+      "option": "--genbloom-repo",
+      "default": "external/GenBloom"
+    },
+    {
+      "option": "--genbloom-checkpoints",
+      "default": null
+    },
+    {
+      "option": "--genbloom-splits",
+      "default": null
+    },
+    {
+      "option": "--released-dir",
+      "default": "external/genbloom_embeddings",
+      "help": "GenBloom's released DinoBloom-B embeddings (optional)"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment29_output"
+    },
+    {
+      "option": "--prep",
+      "default": "auto",
+      "choices": [
+        "auto",
+        "resize224",
+        "e23"
+      ]
+    },
+    {
+      "option": "--mode",
+      "default": "all",
+      "choices": [
+        "all",
+        "extract"
+      ]
+    },
+    {
+      "option": "--dinobloom-source",
+      "default": "hf",
+      "choices": [
+        "hf",
+        "zenodo"
+      ]
+    },
+    {
+      "option": "--dinobloom-dir",
+      "default": null
+    },
+    {
+      "option": "--feature-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--num-workers",
+      "default": 8
+    },
+    {
+      "option": "--units-per-batch",
+      "default": 64
+    },
+    {
+      "option": "--n-jobs",
+      "default": 5
+    },
+    {
+      "option": "--mil-max-epochs",
+      "default": null
+    },
+    {
+      "option": "--mil-patience",
+      "default": null
+    },
+    {
+      "option": "--bootstrap",
+      "default": 2000
+    },
+    {
+      "option": "--device",
+      "default": null
+    },
+    {
+      "option": "--smoke-test",
+      "default": false
+    },
+    {
+      "option": "--smoke-fixture",
+      "default": null
+    }
+  ],
+  "constants": {
+    "ROOT": ".",
+    "SCRIPT_STEM": "experiment29",
+    "DEFAULT_OUTPUT_DIR": "experiment29_output",
+    "DEFAULT_E28_DIR": "experiment28_output",
+    "DEFAULT_GENBLOOM_REPO": "external/GenBloom",
+    "DEFAULT_RELEASED_DIR": "external/genbloom_embeddings",
+    "CLASS_NAMES": [
+      "CBFB_MYH11",
+      "NPM1",
+      "control",
+      "PML_RARA",
+      "RUNX1_RUNX1T1"
+    ],
+    "NUM_CLASSES": 5,
+    "PML_INDEX": 3,
+    "CONTROL_INDEX": 2,
+    "AML_INDICES": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "BASE_SEED": 290229,
+    "E14": "E14_MLL23_Adapted",
+    "E14_METHODS": [
+      "E14_MLL23_Adapted+E7",
+      "E14_MLL23_Adapted+SCEMILA",
+      "E14_MLL23_Adapted+ABMIL"
+    ],
+    "PRIMARY_E14": "E14_MLL23_Adapted+E7",
+    "GB_V": "GenBloom_V",
+    "GB_G": "GenBloom_G",
+    "PROBES": [
+      "LRpaper",
+      "LRtuned"
+    ],
+    "PRIMARY_GB": "GenBloom_G+LRpaper",
+    "G_FOLDS": 5,
+    "SHORT": {
+      "E14_MLL23_Adapted+E7": "E14 + E7",
+      "E14_MLL23_Adapted+SCEMILA": "E14 + class-wise head",
+      "E14_MLL23_Adapted+ABMIL": "E14 + ABMIL",
+      "HandCrafted+LR": "hand-crafted"
+    },
+    "GB_LABELS": {
+      "0": "CBFB_MYH11",
+      "1": "NPM1",
+      "2": "PML_RARA",
+      "3": "RUNX1_RUNX1T1",
+      "4": "control"
+    },
+    "MAX_CELLS": 500,
+    "EMBED_DIM": 768,
+    "GB_ARCH": {
+      "embed_dim": 768,
+      "feature_dim": 768,
+      "depth": 6,
+      "num_heads": 12
+    },
+    "PUBLISHED_BACC": [
+      0.83,
+      0.03
+    ],
+    "REPLICATION_TOLERANCE": 0.05,
+    "PARITY_MIN_COSINE": 0.99,
+    "PARITY_PATIENTS_PER_CLASS": 2,
+    "DEFAULT_BOOTSTRAP": 2000,
+    "PREPS": [
+      "resize224",
+      "e23"
+    ],
+    "EXPOSURE": {
+      "E14_MLL23_Adapted": "never saw AML-Hehr or JHH (supervised MLL23 adaptation, 2021-2024)",
+      "GenBloom_V": "DinoBloom-B cells (self-supervised on ~80% of AML-Hehr) + self-supervised on 1,634 in-house MLL patients (overlap with AML-Hehr not stated)",
+      "GenBloom_G": "GenBloom-V + aligned with the genetic profiles of the 146 non-test AML-Hehr patients (43-patient test set held out)"
+    }
+  }
+}

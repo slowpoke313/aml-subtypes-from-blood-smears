@@ -1,0 +1,55 @@
+{
+  "version": "v1 2026-10-14: E23 Hough detector (pass 2 at the cohort's E23 resize factor) on uncropped images; smear scale = median red-cell diameter in um of the 24.9-um field; zoom = AML-Hehr reference / smear, clipped 0.75-1.33 (zoom 1 if < 30 circles); size-free zoom = AML-Hehr median equivalent cell diameter / the cell's, clipped 0.5-2.0, about the mask centroid",
+  "aml_reference_rbc_diameter_um": 6.916666666666666,
+  "aml_reference_smears": 188,
+  "sizefree_target_eqd_um": 13.553561769108494,
+  "rbc_min_circles": 30,
+  "rbc_zoom_clip": [
+    0.75,
+    1.33
+  ],
+  "sizefree_zoom_clip": [
+    0.5,
+    2.0
+  ],
+  "resize_factor": {
+    "aml": 1.0,
+    "jhh": 0.5359056849824608
+  },
+  "field_px": {
+    "aml": 144.0,
+    "jhh": 262.0
+  },
+  "aml": {
+    "smears": 189,
+    "circles_median": 331.0,
+    "smears_below_min_circles": 1,
+    "rbc_diameter_um_median": 6.916666666666666,
+    "rbc_diameter_um_iqr": [
+      6.833666745821635,
+      7.186416904131571
+    ],
+    "zoom_rbc_range": [
+      0.9124087559483912,
+      1.084598667069513
+    ],
+    "zoom_rbc_clipped": 0
+  },
+  "jhh": {
+    "smears": 106,
+    "circles_median": 748.0,
+    "smears_below_min_circles": 0,
+    "rbc_diameter_um_median": 7.008525423239205,
+    "rbc_diameter_um_iqr": [
+      6.753153851924051,
+      7.0936487969551365
+    ],
+    "zoom_rbc_range": [
+      0.8636409483126514,
+      1.1080119821285843
+    ],
+    "zoom_rbc_clipped": 0
+  },
+  "fingerprint_rbc": "010f8751a24ad89f3951ad79eed4560998140ccd589fce392737e2408aeb5657",
+  "fingerprint_cell": "dc13e8079d4e6ce43c4a8ee70f79fe6fe79606fdb61d50d0ca057549ecafe7df"
+}

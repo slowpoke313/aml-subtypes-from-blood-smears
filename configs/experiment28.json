@@ -1,0 +1,193 @@
+{
+  "script": "experiments/experiment28.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--aml-dir",
+      "default": "archive/aml_data"
+    },
+    {
+      "option": "--jhh-root",
+      "default": "external/DeepAPL/Data"
+    },
+    {
+      "option": "--e23-dir",
+      "default": "experiment23_output"
+    },
+    {
+      "option": "--e24-dir",
+      "default": "experiment24_output"
+    },
+    {
+      "option": "--e25-dir",
+      "default": "experiment25_output"
+    },
+    {
+      "option": "--e27-dir",
+      "default": "experiment27_output"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment28_output"
+    },
+    {
+      "option": "--aml-metadata",
+      "default": null,
+      "help": "optional CSV with AML-Hehr patient id, age, sex"
+    },
+    {
+      "option": "--mode",
+      "default": "all",
+      "choices": [
+        "all",
+        "internal",
+        "summarize"
+      ]
+    },
+    {
+      "option": "--repeats",
+      "default": 5
+    },
+    {
+      "option": "--n-jobs",
+      "default": 5
+    },
+    {
+      "option": "--mil-max-epochs",
+      "default": null
+    },
+    {
+      "option": "--mil-patience",
+      "default": null
+    },
+    {
+      "option": "--device",
+      "default": null
+    },
+    {
+      "option": "--smoke-test",
+      "default": false
+    },
+    {
+      "option": "--smoke-fixture",
+      "default": null
+    }
+  ],
+  "constants": {
+    "ROOT": ".",
+    "SCRIPT_STEM": "experiment28",
+    "DEFAULT_OUTPUT_DIR": "experiment28_output",
+    "DEFAULT_E25_DIR": "experiment25_output",
+    "DEFAULT_E27_DIR": "experiment27_output",
+    "CLASS_NAMES": [
+      "CBFB_MYH11",
+      "NPM1",
+      "control",
+      "PML_RARA",
+      "RUNX1_RUNX1T1"
+    ],
+    "NUM_CLASSES": 5,
+    "PML_INDEX": 3,
+    "CONTROL_INDEX": 2,
+    "AML_INDICES": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "BASE_SEED": 280228,
+    "REPEAT_PRIME": 49979687,
+    "OUTER_FOLDS": 5,
+    "DEFAULT_REPEATS": 5,
+    "TEST_OVER_TRAIN": 0.25,
+    "ENCODER": "E14_MLL23_Adapted",
+    "REFERENCE": "E14_MLL23_Adapted+E7",
+    "CANDIDATE": "E14_MLL23_Adapted+SCEMILA",
+    "SECONDARY": "E14_MLL23_Adapted+ABMIL",
+    "HANDCRAFTED": "HandCrafted+LR",
+    "DEEP_METHODS": [
+      "E14_MLL23_Adapted+E7",
+      "E14_MLL23_Adapted+SCEMILA",
+      "E14_MLL23_Adapted+ABMIL"
+    ],
+    "METHODS": [
+      "E14_MLL23_Adapted+E7",
+      "E14_MLL23_Adapted+SCEMILA",
+      "E14_MLL23_Adapted+ABMIL",
+      "HandCrafted+LR"
+    ],
+    "SHORT": {
+      "E14_MLL23_Adapted+E7": "E7",
+      "E14_MLL23_Adapted+SCEMILA": "class-wise head",
+      "E14_MLL23_Adapted+ABMIL": "ABMIL",
+      "HandCrafted+LR": "hand-crafted"
+    },
+    "NI_MARGIN_MACRO_F1": 0.02,
+    "C_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "METRICS": [
+      "accuracy",
+      "balanced_accuracy",
+      "f1_weighted",
+      "f1_macro"
+    ],
+    "PROB_METRICS": [
+      "nll",
+      "brier",
+      "ece"
+    ],
+    "ECE_BINS": 15,
+    "AGE_CUT": 60,
+    "SANITY_E7_ACCURACY": [
+      0.82,
+      0.88
+    ],
+    "HC_CELL_FEATURES": [
+      "area_um2",
+      "extent_um",
+      "rel_L",
+      "rel_a",
+      "rel_b"
+    ],
+    "HC_STATS": [
+      "mean",
+      "sd",
+      "q10",
+      "q50",
+      "q90"
+    ],
+    "HC_FEATURES": [
+      "area_um2_mean",
+      "area_um2_sd",
+      "area_um2_q10",
+      "area_um2_q50",
+      "area_um2_q90",
+      "extent_um_mean",
+      "extent_um_sd",
+      "extent_um_q10",
+      "extent_um_q50",
+      "extent_um_q90",
+      "rel_L_mean",
+      "rel_L_sd",
+      "rel_L_q10",
+      "rel_L_q50",
+      "rel_L_q90",
+      "rel_a_mean",
+      "rel_a_sd",
+      "rel_a_q10",
+      "rel_a_q50",
+      "rel_a_q90",
+      "rel_b_mean",
+      "rel_b_sd",
+      "rel_b_q10",
+      "rel_b_q50",
+      "rel_b_q90",
+      "fallback_fraction"
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "frozen_at": "2026-10-12 16:25:43",
+  "script_sha256": "191f6da281a81cc8ab2d30e8a1ea8d6e0f8d9f50035d331ad42985061d6a1deb",
+  "config": {
+    "encoders": [
+      "DINOv2_Base",
+      "E14_MLL23_Adapted",
+      "DinoBloom_S",
+      "DinoBloom_B",
+      "DinoBloom_L",
+      "DinoBloom_G"
+    ],
+    "aggregators": [
+      "E7",
+      "SCEMILA",
+      "ABMIL"
+    ],
+    "primary_method": "E14_MLL23_Adapted+E7",
+    "primary_variant": "primary",
+    "variants": [
+      "primary",
+      "no_color_norm",
+      "naive_resize",
+      "nominal_scale",
+      "all_unique_cells",
+      "feature_centered"
+    ],
+    "variant_notes": {
+      "primary": "scale crop + Reinhard colour transfer; signed cells",
+      "no_color_norm": "scale crop only; signed cells",
+      "naive_resize": "no harmonisation (raw CellaVision crop); signed cells",
+      "nominal_scale": "primary, but the crop assumes a 7.5 um JHH red cell and AML-Hehr's nominal 24.9 um field (scale sensitivity); signed cells",
+      "all_unique_cells": "primary + unique unsigned cells",
+      "feature_centered": "primary, JHH feature mean shifted onto AML-Hehr mean (label-free)"
+    },
+    "excluded_cell_types": [
+      "Arifact",
+      "Giant thrombocyte",
+      "Thrombocyte aggregation",
+      "Unidentified"
+    ],
+    "max_cell_side_px": 600,
+    "smear_rule": "DeepAPL first smear; signed cells; md5 de-duplication",
+    "score": "P(PML_RARA) / (1 - P(control)), seed-averaged",
+    "decision": "argmax over AML classes == PML_RARA",
+    "cells_per_fit_patient": 80,
+    "C_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "cv_folds": 5,
+    "final_seeds": [
+      230325,
+      238244,
+      246163,
+      254082,
+      262001
+    ],
+    "mil_hyperparameters": {
+      "ABMIL": {
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "max_epochs": 100,
+        "patience": 15,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      },
+      "SCEMILA": {
+        "lr": 5e-05,
+        "wd": 0.0,
+        "max_epochs": 150,
+        "patience": 20,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      }
+    },
+    "mil_overrides": {
+      "max_epochs": null,
+      "patience": null
+    },
+    "seeds": {
+      "base": 230323,
+      "cv": 230324,
+      "final": 230325,
+      "calibration": 230326,
+      "probe": 230327
+    },
+    "probe_repeats": 5,
+    "in_domain_probe": true,
+    "aml_hehr_filter_subgroups": ">= 20% of ['Blast, no lineage spec', 'Myelocyte', 'Promyelocyte'] among signed white cells (excluding ['Arifact', 'Erythroblast', 'Giant thrombocyte', 'Smudge cells', 'Thrombocyte aggregation', 'Unidentified', 'unclassified']); primary variant only; descriptive",
+    "parity_min_cosine": 0.99,
+    "alpha": 0.05
+  },
+  "calibration_sha256": "1938f3a9064cf562f1a72d4cc5abe0b71a6b43458036228cc2e02fb3d174dfbe",
+  "crop_px": 262,
+  "crop_method": "red_cell_ratio",
+  "nominal_crop_px": 242,
+  "final_hyperparameters": {
+    "DINOv2_Base+ABMIL": 11,
+    "DINOv2_Base+E7": 1.0,
+    "DINOv2_Base+SCEMILA": 21,
+    "DinoBloom_B+ABMIL": 8,
+    "DinoBloom_B+E7": 1.0,
+    "DinoBloom_B+SCEMILA": 18,
+    "DinoBloom_G+ABMIL": 9,
+    "DinoBloom_G+E7": 0.1,
+    "DinoBloom_G+SCEMILA": 32,
+    "DinoBloom_L+ABMIL": 8,
+    "DinoBloom_L+E7": 0.1,
+    "DinoBloom_L+SCEMILA": 15,
+    "DinoBloom_S+ABMIL": 9,
+    "DinoBloom_S+E7": 10.0,
+    "DinoBloom_S+SCEMILA": 28,
+    "E14_MLL23_Adapted+ABMIL": 10,
+    "E14_MLL23_Adapted+E7": 10.0,
+    "E14_MLL23_Adapted+SCEMILA": 33
+  },
+  "predictions_sha256": "6067bc79625d152c7b35e71957c162d75c45d0b2413dbb4a9c07e93b19945a7b",
+  "prediction_files": 108
+}

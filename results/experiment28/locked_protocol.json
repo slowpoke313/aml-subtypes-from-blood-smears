@@ -1,0 +1,99 @@
+{
+  "primary_model": "E14_MLL23_Adapted+E7",
+  "selection": {
+    "rule": "PRIMARY = E14_MLL23_Adapted+SCEMILA if the lower 95% bound of d macro-F1 (head - E7) > -2 pp AND the upper 95% bound of d NLL < 0 (Nadeau-Bengio, 25 paired folds); otherwise E14_MLL23_Adapted+E7",
+    "d_macro_f1": 0.038502520101157886,
+    "d_macro_f1_ci": [
+      -0.02888140968682565,
+      0.10588644988914142
+    ],
+    "d_nll": -0.3286518488314709,
+    "d_nll_ci": [
+      -0.46669072552001056,
+      -0.19061297214293127
+    ],
+    "macro_f1_non_inferior": false,
+    "better_calibrated": true,
+    "primary_model": "E14_MLL23_Adapted+E7",
+    "outcome": "PRIMARY = E7 (E14_MLL23_Adapted+E7)"
+  },
+  "thresholds": {
+    "E14_MLL23_Adapted+E7": {
+      "youden": 0.22003747059984405,
+      "sens90": 0.2675214017079311,
+      "youden_by_repeat": [
+        0.2628868041546729,
+        0.22003747059984405,
+        0.27350454352833625,
+        0.21844520479113133,
+        0.19926954479963535
+      ],
+      "sens90_by_repeat": [
+        0.3008169026307518,
+        0.2675214017079311,
+        0.2965623820808028,
+        0.2319609302376832,
+        0.20205171341100853
+      ]
+    },
+    "E14_MLL23_Adapted+SCEMILA": {
+      "youden": 0.13626066548031374,
+      "sens90": 0.28762542012217707,
+      "youden_by_repeat": [
+        0.13626066548031374,
+        0.11963801595688453,
+        0.10711937980325612,
+        0.2694898736587025,
+        0.27959883244572575
+      ],
+      "sens90_by_repeat": [
+        0.23130569043415458,
+        0.30564765940708805,
+        0.2807906331106802,
+        0.2946509338133157,
+        0.28762542012217707
+      ]
+    },
+    "E14_MLL23_Adapted+ABMIL": {
+      "youden": 0.2012815683997327,
+      "sens90": 0.20564048450160977,
+      "youden_by_repeat": [
+        0.2012815683997327,
+        0.2021907696972862,
+        0.2955183048544303,
+        0.022172179639266043,
+        0.19699217359559107
+      ],
+      "sens90_by_repeat": [
+        0.20350558692296267,
+        0.33203530292302313,
+        0.3408390854904567,
+        0.07277748616553502,
+        0.20564048450160977
+      ]
+    },
+    "HandCrafted+LR": {
+      "youden": 0.38201291235220125,
+      "sens90": 0.0017028916622852251,
+      "youden_by_repeat": [
+        0.3558402051580785,
+        0.5754843015127857,
+        0.45483471735479153,
+        0.38201291235220125,
+        0.2642960717551881
+      ],
+      "sens90_by_repeat": [
+        0.0015488502856983168,
+        0.00922000149992811,
+        0.0009276194559454934,
+        0.0017028916622852251,
+        0.11860744833535568
+      ]
+    }
+  },
+  "external_models": {
+    "E14_MLL23_Adapted+E7": "experiment23_output/predictions/primary/E14_MLL23_Adapted+E7.npz",
+    "E14_MLL23_Adapted+SCEMILA": "experiment23_output/predictions/primary/E14_MLL23_Adapted+SCEMILA.npz",
+    "E14_MLL23_Adapted+ABMIL": "experiment23_output/predictions/primary/E14_MLL23_Adapted+ABMIL.npz"
+  }
+}

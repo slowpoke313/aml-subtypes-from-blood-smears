@@ -1,0 +1,423 @@
+{
+  "script": "experiments/experiment30.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--aml-dir",
+      "default": "archive/aml_data",
+      "help": "AML-Hehr images (encoder part only)"
+    },
+    {
+      "option": "--mll23-dir",
+      "default": "archive/mll23",
+      "help": "MLL23 images (encoder part only)"
+    },
+    {
+      "option": "--jhh-root",
+      "default": "external/DeepAPL/Data",
+      "help": "DeepAPL Data folder (master.csv, All/)"
+    },
+    {
+      "option": "--e6-features",
+      "default": "experiment6_output/features/facebook_dinov2-base",
+      "help": "E6 feature cache of the generic DINOv2-B"
+    },
+    {
+      "option": "--e14-dir",
+      "default": "experiment14_output"
+    },
+    {
+      "option": "--e14-features",
+      "default": "experiment14_output/features/facebook_dinov2-base_mll23-adapted",
+      "help": "E14 feature cache (primary encoder)"
+    },
+    {
+      "option": "--e14-backbone",
+      "default": "experiment14_output/mll23_adaptation/best_backbone.pt",
+      "help": "E14 adapted backbone weights"
+    },
+    {
+      "option": "--e22-dir",
+      "default": "experiment22_output",
+      "help": "E22 output (parity check of the primary arm)"
+    },
+    {
+      "option": "--e23-dir",
+      "default": "experiment23_output",
+      "help": "E23 output (JHH caches, cell inventory, calibration, parity check)"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment30_output"
+    },
+    {
+      "option": "--part",
+      "default": "all",
+      "choices": [
+        "all",
+        "aggregation",
+        "encoder",
+        "summary"
+      ],
+      "help": "aggregation: CPU ablations of the read-out and of the linear rule; encoder: GPU ablations of the MLL23 adaptation; summary: only rebuild the tables from finished results"
+    },
+    {
+      "option": "--arms",
+      "default": null,
+      "help": "comma-separated arm ids, group names or wildcards (e.g. 'pooling,enc_blocks_*'); default: all arms"
+    },
+    {
+      "option": "--stages",
+      "default": "train,extract,fit",
+      "help": "encoder part: any of train (MLL23 adaptation), extract (AML-Hehr + JHH features), fit (linear rule, cross-validation, JHH)"
+    },
+    {
+      "option": "--skip-external",
+      "default": false,
+      "help": "do not run the JHH external-validation fits"
+    },
+    {
+      "option": "--ignore-parity",
+      "default": false,
+      "help": "continue even if the primary arm does not reproduce E22 / E23 (results then NOT comparable)"
+    },
+    {
+      "option": "--repeats",
+      "default": 5,
+      "help": "repeats of the 5-fold protocol (E22 used 5)"
+    },
+    {
+      "option": "--n-jobs",
+      "default": 8,
+      "help": "CPU worker processes for the linear-rule fits"
+    },
+    {
+      "option": "--bootstrap",
+      "default": 2000,
+      "help": "patient bootstrap resamples for the CIs"
+    },
+    {
+      "option": "--test-cells",
+      "default": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        40,
+        80,
+        160,
+        320
+      ],
+      "help": "cells read per test patient"
+    },
+    {
+      "option": "--test-cell-draws",
+      "default": 20,
+      "help": "random cell subsets per patient and fold"
+    },
+    {
+      "option": "--train-cells",
+      "default": [
+        5,
+        10,
+        20,
+        40,
+        160,
+        320
+      ],
+      "help": "cells per training patient (primary: 80)"
+    },
+    {
+      "option": "--patient-fractions",
+      "default": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "help": "fractions of the training patients"
+    },
+    {
+      "option": "--external-draws",
+      "default": 3,
+      "help": "random patient subsets for the JHH fits of the training-patient-fraction arms"
+    },
+    {
+      "option": "--block-grid",
+      "default": [
+        0,
+        1,
+        2,
+        4,
+        12
+      ],
+      "help": "numbers of adapted transformer blocks (0 = final layer norm only)"
+    },
+    {
+      "option": "--data-fractions",
+      "default": [
+        0.1,
+        0.25,
+        0.5
+      ],
+      "help": "fractions of the MLL23 training images"
+    },
+    {
+      "option": "--seed-replicates",
+      "default": 2,
+      "help": "extra adaptation runs with other random seeds"
+    },
+    {
+      "option": "--device",
+      "default": "auto",
+      "help": "auto, cuda, cuda:1 or cpu"
+    },
+    {
+      "option": "--allow-cpu",
+      "default": false,
+      "help": "permit the GPU part on a CPU (extremely slow)"
+    },
+    {
+      "option": "--train-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--feature-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--num-workers",
+      "default": 8
+    },
+    {
+      "option": "--max-adapt-epochs",
+      "default": 20
+    },
+    {
+      "option": "--adapt-patience",
+      "default": 5
+    },
+    {
+      "option": "--smoke-test",
+      "default": false,
+      "help": "run the whole program on tiny synthetic data (a few minutes, no GPU or real data needed)"
+    },
+    {
+      "option": "--keep-smoke-files",
+      "default": false,
+      "help": "keep the synthetic data of --smoke-test"
+    },
+    {
+      "option": "--smoke-backbone-seed",
+      "default": 0
+    },
+    {
+      "option": "--smoke-root",
+      "default": null
+    }
+  ],
+  "constants": {
+    "CLASS_NAMES": [
+      "CBFB_MYH11",
+      "NPM1",
+      "control",
+      "PML_RARA",
+      "RUNX1_RUNX1T1"
+    ],
+    "CLASS_TO_LABEL": {
+      "CBFB_MYH11": 0,
+      "NPM1": 1,
+      "control": 2,
+      "PML_RARA": 3,
+      "RUNX1_RUNX1T1": 4
+    },
+    "NUM_CLASSES": 5,
+    "PML_INDEX": 3,
+    "CONTROL_INDEX": 2,
+    "AML_INDICES": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "OTHER_AML_INDICES": [
+      0,
+      1,
+      4
+    ],
+    "ROOT": ".",
+    "DEFAULT_AML_DIR": "archive/aml_data",
+    "DEFAULT_MLL23_DIR": "archive/mll23",
+    "DEFAULT_JHH_ROOT": "external/DeepAPL/Data",
+    "DEFAULT_E6_FEATURES": "experiment6_output/features/facebook_dinov2-base",
+    "DEFAULT_E14_DIR": "experiment14_output",
+    "DEFAULT_E14_FEATURES": "experiment14_output/features/facebook_dinov2-base_mll23-adapted",
+    "DEFAULT_E14_BACKBONE": "experiment14_output/mll23_adaptation/best_backbone.pt",
+    "DEFAULT_E22_DIR": "experiment22_output",
+    "DEFAULT_E23_DIR": "experiment23_output",
+    "DEFAULT_OUTPUT_DIR": "experiment30_output",
+    "BASE_SEED": 220222,
+    "REPEAT_PRIME": 49979687,
+    "OUTER_FOLDS": 5,
+    "DEFAULT_REPEATS": 5,
+    "E7_SEED_OFFSET": 100,
+    "CELLS_PER_FIT_PATIENT": 80,
+    "C_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "E23_BASE_SEED": 230323,
+    "CV_SEED": 230324,
+    "FINAL_SEED": 230325,
+    "SEED_STRIDE": 7919,
+    "CV_FOLDS": 5,
+    "FINAL_SEED_COUNT": 5,
+    "SELECTION_KEYS": [
+      "f1_macro",
+      "balanced_accuracy",
+      "f1_weighted",
+      "accuracy"
+    ],
+    "POOLING_RULES": [
+      "mean_prob",
+      "vote",
+      "median_logit",
+      "trimmed_mean",
+      "top20_mean"
+    ],
+    "TEST_CELL_GRID": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      40,
+      80,
+      160,
+      320
+    ],
+    "TEST_CELL_DRAWS": 20,
+    "TRAIN_CELL_GRID": [
+      5,
+      10,
+      20,
+      40,
+      160,
+      320
+    ],
+    "PATIENT_FRACTIONS": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "EXTERNAL_PATIENT_DRAWS": 3,
+    "TRIM_FRACTION": 0.1,
+    "TOP_FRACTION": 0.2,
+    "TC_SEED": 300030,
+    "PFRAC_SEED": 300031,
+    "DINO_MODEL_NAME": "facebook/dinov2-base",
+    "E14_SEED": 141421,
+    "MLL23_VAL_FRACTION": 0.1,
+    "UNFREEZE_LAST_BLOCKS": 2,
+    "MAX_ADAPT_EPOCHS": 20,
+    "ADAPT_PATIENCE": 5,
+    "BACKBONE_LR": 1e-05,
+    "HEAD_LR": 0.0005,
+    "WEIGHT_DECAY": 0.0001,
+    "GRAD_CLIP": 5.0,
+    "DEFAULT_TRAIN_BATCH_SIZE": 64,
+    "DEFAULT_FEATURE_BATCH_SIZE": 64,
+    "DEFAULT_NUM_WORKERS": 8,
+    "BLOCK_GRID": [
+      0,
+      1,
+      2,
+      4,
+      12
+    ],
+    "DATA_FRACTIONS": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "SEED_REPLICATES": 2,
+    "DATA_SUBSAMPLE_SEED": 300032,
+    "PARITY_LOGIT_TOL": 0.001,
+    "PARITY_COSINE_MIN": 0.99,
+    "EXPECTED_E22_PRIMARY": {
+      "f1_macro": 0.83074,
+      "accuracy": 0.84656
+    },
+    "EXPECTED_E23_PRIMARY_AUROC": 0.932,
+    "METRICS": [
+      "accuracy",
+      "balanced_accuracy",
+      "f1_weighted",
+      "f1_macro"
+    ],
+    "BOOTSTRAP_RESAMPLES": 2000,
+    "IMAGE_EXTENSIONS": [
+      ".bmp",
+      ".jpeg",
+      ".jpg",
+      ".png",
+      ".tif",
+      ".tiff"
+    ],
+    "IMAGENET_MEAN": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "IMAGENET_STD": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "E6_CACHE_NAME": "facebook_dinov2-base",
+    "E14_CACHE_NAME": "facebook_dinov2-base_mll23-adapted",
+    "GROUP_ORDER": [
+      "reference",
+      "pooling",
+      "test_cells",
+      "train_cells",
+      "classifier",
+      "patient_level",
+      "train_patients",
+      "encoder_depth",
+      "encoder_data",
+      "encoder_seed",
+      "encoder_readout"
+    ],
+    "GROUP_TITLES": {
+      "reference": "Primary pipeline",
+      "pooling": "Patient-level pooling rule (same fitted models)",
+      "test_cells": "Cells read per test patient (same fitted models)",
+      "train_cells": "Cells per training patient (refit)",
+      "classifier": "Linear-rule settings (refit)",
+      "patient_level": "Training unit (refit)",
+      "train_patients": "Fraction of training patients (refit)",
+      "encoder_depth": "Encoder adaptation depth (adapted blocks)",
+      "encoder_data": "MLL23 images used for adaptation",
+      "encoder_seed": "Adaptation seed replicates (noise floor)",
+      "encoder_readout": "Embedding read-out of the adapted encoder"
+    },
+    "BASE_CFG": {
+      "unit": "cell",
+      "k_train": 80,
+      "scaler": true,
+      "class_weight": "balanced",
+      "fixed_C": null,
+      "patient_frac": 1.0
+    },
+    "SMOKE_CELL_TYPES": [
+      "Blast, no lineage spec",
+      "Promyelocyte"
+    ],
+    "SMOKE_AML_PATIENTS_PER_CLASS": 8,
+    "SMOKE_JHH_PATIENTS": 12
+  }
+}

@@ -1,0 +1,37 @@
+# data, models and third-party code (see data/README.txt), folders or links
+/archive
+/external
+*.zip
+
+# everything the experiments write
+/experiment*_output
+/logs
+/tables
+/figures
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# model weights and feature caches, wherever they end up
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+*.h5
+
+# editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# secrets, in case someone adds them locally
+.env
+kaggle.json

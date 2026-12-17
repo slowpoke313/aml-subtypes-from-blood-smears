@@ -1,0 +1,7 @@
+encoder,description,original_cache,original_status,original_cells_compared,original_min_cosine,original_mean_cosine,original_max_abs_difference,training_cache,status
+DINOv2_Base,transformers facebook/dinov2-base,experiment6_output/features/facebook_dinov2-base,OK,100,0.9999998807907104,1.0,0.0,experiment6_output/features/facebook_dinov2-base,OK
+E14_MLL23_Adapted,transformers facebook/dinov2-base + best_backbone.pt,experiment14_output/features/facebook_dinov2-base_mll23-adapted,OK,100,0.9999998807907104,1.0,0.0,experiment14_output/features/facebook_dinov2-base_mll23-adapted,OK
+DinoBloom_S,timm 1aurent/vit_small_patch14_224.dinobloom (port of Zenodo weights),experiment22_output/features/dinobloom-s,OK,100,0.9999998807907104,1.0,0.0,experiment22_output/features/dinobloom-s,OK
+DinoBloom_B,timm 1aurent/vit_base_patch14_224.dinobloom (port of Zenodo weights),experiment22_output/features/dinobloom-b,OK,100,0.9999998807907104,1.0,0.0,experiment22_output/features/dinobloom-b,OK
+DinoBloom_L,timm 1aurent/vit_large_patch14_224.dinobloom (port of Zenodo weights),experiment22_output/features/dinobloom-l,OK,100,0.9999984502792358,0.9999997019767761,0.009765625,experiment22_output/features/dinobloom-l,OK
+DinoBloom_G,timm 1aurent/vit_giant_patch14_224.dinobloom (port of Zenodo weights),experiment22_output/features/dinobloom-g,OK,100,0.9999996423721313,1.0,0.0048828125,experiment22_output/features/dinobloom-g,OK

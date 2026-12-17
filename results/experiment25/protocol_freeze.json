@@ -1,0 +1,186 @@
+{
+  "frozen_at": "2026-10-15 01:11:46",
+  "script_sha256": "93ed3b3273844f760c2aa0ef0ec087724448c096d37cf27e8fa685a6db70de88",
+  "config": {
+    "conditions": [
+      "full",
+      "cell_only_smear_norm",
+      "cell_smear_rbcscale",
+      "cell_smear_sizefree"
+    ],
+    "condition_notes": {
+      "full": "E23 primary: whole 24.9-um field (JHH: scale crop + cohort colour transfer); models, features and predictions reused from E23",
+      "cell_only_smear_norm": "cell_only after per-smear colour normalisation (the morphology-only condition)",
+      "cell_smear_rbcscale": "cell_only_smear_norm, then each smear zoomed so that its median red-cell diameter equals the AML-Hehr reference (cell size judged against the smear's own red cells)",
+      "cell_smear_sizefree": "cell_only_smear_norm, then every cell centred on its mask and zoomed to a fixed equivalent diameter (absolute cell size removed; shape, texture, granules and colour kept)"
+    },
+    "encoders": [
+      "E14_MLL23_Adapted",
+      "DinoBloom_G"
+    ],
+    "aggregators": [
+      "E7",
+      "SCEMILA",
+      "ABMIL"
+    ],
+    "probe_encoders": [
+      "E14_MLL23_Adapted"
+    ],
+    "primary_method": "E14_MLL23_Adapted+E7",
+    "primary_condition": "cell_smear_rbcscale",
+    "comparator_condition": "cell_only_smear_norm",
+    "reference_condition": "full",
+    "primary_rule_negative_control": "lymphocytes-only score of E14_MLL23_Adapted+E7, all JHH patients with >= min_group_cells lymphocytes: CLEAN if its 95% CI contains 0.5. EXPLAINED BY SMEAR SCALE if clean under cell_smear_rbcscale; EXPLAINED BY CELL SIZE if clean under cell_smear_sizefree only; NOT EXPLAINED BY SIZE if clean under neither",
+    "primary_rule_retention": "paired DeLong dAUROC (condition - cell_only_smear_norm), E14_MLL23_Adapted+E7, all JHH patients: MORPHOLOGY RETAINED if the lower 95% bound > -0.1 and the condition's AUROC lower bound > 0.5; SCALE CONTRIBUTES (size-free: CELL SIZE CONTRIBUTES) if the upper bound < 0 otherwise; else INCONCLUSIVE",
+    "secondary_rule_sizefree": "cell_smear_sizefree, E14_MLL23_Adapted+E7: APL MORPHOLOGY BEYOND CELL SIZE if the AUROC's lower 95% bound > 0.5",
+    "secondary_rule_training_cohort": "AML-Hehr smear red-cell diameter, APL vs other AML: cue present if the AUROC's 95% CI excludes 0.5",
+    "non_inferiority_margin": 0.1,
+    "scale": {
+      "version": "v1 2026-10-14: E23 Hough detector (pass 2 at the cohort's E23 resize factor) on uncropped images; smear scale = median red-cell diameter in um of the 24.9-um field; zoom = AML-Hehr reference / smear, clipped 0.75-1.33 (zoom 1 if < 30 circles); size-free zoom = AML-Hehr median equivalent cell diameter / the cell's, clipped 0.5-2.0, about the mask centroid",
+      "rbc_images_per_smear": 300,
+      "rbc_min_circles": 30,
+      "rbc_zoom_clip": [
+        0.75,
+        1.33
+      ],
+      "sizefree_zoom_clip": [
+        0.5,
+        2.0
+      ]
+    },
+    "cell_groups": {
+      "blasts_promyelocytes": [
+        "Blast, no lineage spec",
+        "Promyelocyte"
+      ],
+      "lymphocytes": [
+        "Lymphocyte",
+        "Lymphocyte, variant",
+        "Prolymphocyte"
+      ],
+      "neutrophils": [
+        "Band neutrophils",
+        "Segmented neutrophils"
+      ],
+      "monocytes": [
+        "Monocyte"
+      ],
+      "smudge": [
+        "Smudge cells"
+      ]
+    },
+    "min_group_cells": 5,
+    "segmentation": "v1 2026-10-12: nucleus (Otsu, B-R > 20) within 5 um of the centre seeds GrabCut on a 112-px grid; red cells (Hough) and empty slide are definite background; red-cell-coloured pixels away from the nucleus removed; fallbacks: nucleus hull + 3 um, tight disc, 7-um disc",
+    "smear_normalisation": "Lab shift per smear: L by the median empty-slide L, a/b by the mean context a/b, onto the cohort median; then E23's cohort transfer (JHH)",
+    "operating_rules": [
+      "argmax",
+      "dev_youden",
+      "dev_sens90",
+      "bcts_em",
+      "gmm",
+      "local_k10",
+      "local_k20",
+      "local_k30"
+    ],
+    "primary_operating_rule": "dev_youden",
+    "local_repeats": 1000,
+    "bootstrap": 2000,
+    "final_seeds": [
+      230325,
+      238244,
+      246163,
+      254082,
+      262001
+    ],
+    "cv_seed": 230324,
+    "probe_seed": 230327,
+    "probe_repeats": 5,
+    "mil_hyperparameters": {
+      "ABMIL": {
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "max_epochs": 100,
+        "patience": 15,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      },
+      "SCEMILA": {
+        "lr": 5e-05,
+        "wd": 0.0,
+        "max_epochs": 150,
+        "patience": 20,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      }
+    },
+    "mil_overrides": {
+      "max_epochs": null,
+      "patience": null
+    },
+    "alpha": 0.05
+  },
+  "smear_norm_fingerprint": "a1cc1be3cc311c8d8a88bf70c68dcfc0faaada172e5e9c8224b124f03ba66536",
+  "scale_fingerprints": {
+    "rbc": "010f8751a24ad89f3951ad79eed4560998140ccd589fce392737e2408aeb5657",
+    "cell": "dc13e8079d4e6ce43c4a8ee70f79fe6fe79606fdb61d50d0ca057549ecafe7df"
+  },
+  "scale_reference": {
+    "aml_reference_rbc_diameter_um": 6.916666666666666,
+    "sizefree_target_eqd_um": 13.553561769108494
+  },
+  "mask_totals": {
+    "aml": {
+      "smears": 189,
+      "cells": 81214,
+      "grabcut": 77269,
+      "hull_fallback": 265,
+      "tight_disc_fallback": 3426,
+      "no_nucleus_disc": 254,
+      "error_disc": 0,
+      "grabcut_fraction": 0.951424631221218,
+      "median_area_um2": 144.27688598632812
+    },
+    "jhh": {
+      "smears": 106,
+      "cells": 15340,
+      "grabcut": 14358,
+      "hull_fallback": 137,
+      "tight_disc_fallback": 360,
+      "no_nucleus_disc": 485,
+      "error_disc": 0,
+      "grabcut_fraction": 0.9359843546284224,
+      "median_area_um2": 153.02542114257812
+    }
+  },
+  "final_hyperparameters": {
+    "cell_only_smear_norm|DinoBloom_G+ABMIL": 6,
+    "cell_only_smear_norm|DinoBloom_G+E7": 1.0,
+    "cell_only_smear_norm|DinoBloom_G+SCEMILA": 10,
+    "cell_only_smear_norm|E14_MLL23_Adapted+ABMIL": 12,
+    "cell_only_smear_norm|E14_MLL23_Adapted+E7": 1.0,
+    "cell_only_smear_norm|E14_MLL23_Adapted+SCEMILA": 15,
+    "cell_smear_rbcscale|DinoBloom_G+ABMIL": 6,
+    "cell_smear_rbcscale|DinoBloom_G+E7": 10.0,
+    "cell_smear_rbcscale|DinoBloom_G+SCEMILA": 12,
+    "cell_smear_rbcscale|E14_MLL23_Adapted+ABMIL": 12,
+    "cell_smear_rbcscale|E14_MLL23_Adapted+E7": 0.01,
+    "cell_smear_rbcscale|E14_MLL23_Adapted+SCEMILA": 24,
+    "cell_smear_sizefree|DinoBloom_G+ABMIL": 5,
+    "cell_smear_sizefree|DinoBloom_G+E7": 1.0,
+    "cell_smear_sizefree|DinoBloom_G+SCEMILA": 12,
+    "cell_smear_sizefree|E14_MLL23_Adapted+ABMIL": 11,
+    "cell_smear_sizefree|E14_MLL23_Adapted+E7": 10.0,
+    "cell_smear_sizefree|E14_MLL23_Adapted+SCEMILA": 14,
+    "full|DinoBloom_G+ABMIL": 9,
+    "full|DinoBloom_G+E7": 0.1,
+    "full|DinoBloom_G+SCEMILA": 32,
+    "full|E14_MLL23_Adapted+ABMIL": 10,
+    "full|E14_MLL23_Adapted+E7": 10.0,
+    "full|E14_MLL23_Adapted+SCEMILA": 33
+  },
+  "predictions_sha256": "62ab434e2a5447c4546cca0ad04c81751ba7e83b45c68a6419d5ed05169037f6",
+  "prediction_files": 24,
+  "prediction_files_from_e24": 12
+}

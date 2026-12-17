@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+type: software
+title: "Code and results for: Patient-level prediction of acute myeloid leukemia genetic subtypes from peripheral blood smears: matched benchmarking, external validation and confound analysis"
+authors:
+  - name: "The LeukemiaCellNet authors"
+version: 1.0.0
+license: MIT
+keywords:
+  - acute myeloid leukemia
+  - blood smear
+  - single-cell images
+  - multiple instance learning
+  - external validation

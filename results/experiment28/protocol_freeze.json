@@ -1,0 +1,79 @@
+{
+  "frozen_at": "2026-10-16 23:47:13",
+  "script_sha256": "0ad0f196ffeb84a8d132ee07be6cec887b703f7e3ee95834c736490dcf7eed11",
+  "config": {
+    "base_seed": 280228,
+    "repeats": 5,
+    "outer_folds": 5,
+    "methods": [
+      "E14_MLL23_Adapted+E7",
+      "E14_MLL23_Adapted+SCEMILA",
+      "E14_MLL23_Adapted+ABMIL",
+      "HandCrafted+LR"
+    ],
+    "selection_rule": "PRIMARY = E14_MLL23_Adapted+SCEMILA if the lower 95% bound of d macro-F1 (head - E7) > -2 pp AND the upper 95% bound of d NLL < 0 (Nadeau-Bengio, 25 paired folds); otherwise E14_MLL23_Adapted+E7",
+    "ni_margin_macro_f1": 0.02,
+    "mil_hyperparameters": {
+      "ABMIL": {
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "max_epochs": 100,
+        "patience": 15,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      },
+      "SCEMILA": {
+        "lr": 5e-05,
+        "wd": 0.0,
+        "max_epochs": 150,
+        "patience": 20,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      }
+    },
+    "mil_overrides": [
+      null,
+      null
+    ],
+    "c_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "hand_crafted_features": [
+      "area_um2_mean",
+      "area_um2_sd",
+      "area_um2_q10",
+      "area_um2_q50",
+      "area_um2_q90",
+      "extent_um_mean",
+      "extent_um_sd",
+      "extent_um_q10",
+      "extent_um_q50",
+      "extent_um_q90",
+      "rel_L_mean",
+      "rel_L_sd",
+      "rel_L_q10",
+      "rel_L_q50",
+      "rel_L_q90",
+      "rel_a_mean",
+      "rel_a_sd",
+      "rel_a_q10",
+      "rel_a_q50",
+      "rel_a_q90",
+      "rel_b_mean",
+      "rel_b_sd",
+      "rel_b_q10",
+      "rel_b_q50",
+      "rel_b_q90",
+      "fallback_fraction"
+    ],
+    "age_cut": 60
+  },
+  "locked_protocol_sha256": "6c99044dd0753a21cf39e92dee70c0212d567123b074618ee1c31ae2f8577d53",
+  "internal_fold_results_sha256": "716989b36df4dda2f787febaf58a2f4b2708e71d2dd3cf7a4591aa91ef69ec57"
+}

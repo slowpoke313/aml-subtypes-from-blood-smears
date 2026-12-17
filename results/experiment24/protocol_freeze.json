@@ -1,0 +1,224 @@
+{
+  "frozen_at": "2026-10-14 14:39:52",
+  "script_sha256": "0e09c1fd2af1f772fc0800b27d6189241f1853509438b4a39cc1cbe220232f7c",
+  "config": {
+    "conditions": [
+      "full",
+      "cell_only",
+      "smear_norm",
+      "cell_only_smear_norm",
+      "context_only",
+      "silhouette_only"
+    ],
+    "condition_notes": {
+      "full": "E23 primary: whole 24.9-um field (JHH: scale crop + cohort colour transfer); models, features and predictions reused from E23",
+      "cell_only": "segmented central white cell on a constant background (red cells, platelets, neighbours and slide removed)",
+      "smear_norm": "whole field after per-smear colour normalisation",
+      "cell_only_smear_norm": "cell_only after per-smear colour normalisation (the morphology-only condition)",
+      "context_only": "the white cell (mask dilated 1 um) replaced by the background colour; its surroundings kept",
+      "silhouette_only": "the cell mask as a uniform grey shape on the background colour (shape and size only): the control for the hole that context_only leaves"
+    },
+    "encoders": [
+      "DINOv2_Base",
+      "E14_MLL23_Adapted",
+      "DinoBloom_S",
+      "DinoBloom_B",
+      "DinoBloom_L",
+      "DinoBloom_G"
+    ],
+    "aggregators": [
+      "E7",
+      "SCEMILA",
+      "ABMIL"
+    ],
+    "probe_encoders": [
+      "E14_MLL23_Adapted",
+      "DinoBloom_G"
+    ],
+    "primary_method": "E14_MLL23_Adapted+E7",
+    "primary_condition": "cell_only_smear_norm",
+    "reference_condition": "full",
+    "primary_rule": "paired DeLong dAUROC (cell_only_smear_norm - full), all JHH patients: MORPHOLOGY SUFFICES if the lower 95% bound > -0.1 and the cell_only_smear_norm AUROC's lower bound > 0.5; CONTEXT/COLOUR CONTRIBUTE if the upper bound < 0 otherwise; else INCONCLUSIVE",
+    "non_inferiority_margin": 0.1,
+    "negative_control": "lymphocytes-only score of E14_MLL23_Adapted+E7 under cell_only_smear_norm: CLEAN if its 95% CI contains 0.5",
+    "cell_groups": {
+      "blasts_promyelocytes": [
+        "Blast, no lineage spec",
+        "Promyelocyte"
+      ],
+      "lymphocytes": [
+        "Lymphocyte",
+        "Lymphocyte, variant",
+        "Prolymphocyte"
+      ],
+      "neutrophils": [
+        "Band neutrophils",
+        "Segmented neutrophils"
+      ],
+      "monocytes": [
+        "Monocyte"
+      ],
+      "smudge": [
+        "Smudge cells"
+      ]
+    },
+    "min_group_cells": 5,
+    "segmentation": "v1 2026-10-12: nucleus (Otsu, B-R > 20) within 5 um of the centre seeds GrabCut on a 112-px grid; red cells (Hough) and empty slide are definite background; red-cell-coloured pixels away from the nucleus removed; fallbacks: nucleus hull + 3 um, tight disc, 7-um disc",
+    "smear_normalisation": "Lab shift per smear: L by the median empty-slide L, a/b by the mean context a/b, onto the cohort median; then E23's cohort transfer (JHH)",
+    "operating_rules": [
+      "argmax",
+      "dev_youden",
+      "dev_sens90",
+      "bcts_em",
+      "gmm",
+      "local_k10",
+      "local_k20",
+      "local_k30"
+    ],
+    "primary_operating_rule": "dev_youden",
+    "local_repeats": 1000,
+    "bootstrap": 2000,
+    "final_seeds": [
+      230325,
+      238244,
+      246163,
+      254082,
+      262001
+    ],
+    "cv_seed": 230324,
+    "probe_seed": 230327,
+    "probe_repeats": 5,
+    "mil_hyperparameters": {
+      "ABMIL": {
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "max_epochs": 100,
+        "patience": 15,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      },
+      "SCEMILA": {
+        "lr": 5e-05,
+        "wd": 0.0,
+        "max_epochs": 150,
+        "patience": 20,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      }
+    },
+    "mil_overrides": {
+      "max_epochs": null,
+      "patience": null
+    },
+    "alpha": 0.05
+  },
+  "smear_norm_fingerprint": "a1cc1be3cc311c8d8a88bf70c68dcfc0faaada172e5e9c8224b124f03ba66536",
+  "mask_totals": {
+    "aml": {
+      "smears": 189,
+      "cells": 81214,
+      "grabcut": 77269,
+      "hull_fallback": 265,
+      "tight_disc_fallback": 3426,
+      "no_nucleus_disc": 254,
+      "error_disc": 0,
+      "grabcut_fraction": 0.951424631221218,
+      "median_area_um2": 144.27688598632812
+    },
+    "jhh": {
+      "smears": 106,
+      "cells": 15340,
+      "grabcut": 14358,
+      "hull_fallback": 137,
+      "tight_disc_fallback": 360,
+      "no_nucleus_disc": 485,
+      "error_disc": 0,
+      "grabcut_fraction": 0.9359843546284224,
+      "median_area_um2": 153.02542114257812
+    }
+  },
+  "final_hyperparameters": {
+    "cell_only|DINOv2_Base+ABMIL": 11,
+    "cell_only|DINOv2_Base+E7": 0.1,
+    "cell_only|DINOv2_Base+SCEMILA": 20,
+    "cell_only|DinoBloom_B+ABMIL": 8,
+    "cell_only|DinoBloom_B+E7": 0.1,
+    "cell_only|DinoBloom_B+SCEMILA": 15,
+    "cell_only|DinoBloom_G+ABMIL": 8,
+    "cell_only|DinoBloom_G+E7": 1.0,
+    "cell_only|DinoBloom_G+SCEMILA": 13,
+    "cell_only|DinoBloom_L+ABMIL": 8,
+    "cell_only|DinoBloom_L+E7": 0.1,
+    "cell_only|DinoBloom_L+SCEMILA": 15,
+    "cell_only|DinoBloom_S+ABMIL": 11,
+    "cell_only|DinoBloom_S+E7": 10.0,
+    "cell_only|DinoBloom_S+SCEMILA": 20,
+    "cell_only|E14_MLL23_Adapted+ABMIL": 12,
+    "cell_only|E14_MLL23_Adapted+E7": 1.0,
+    "cell_only|E14_MLL23_Adapted+SCEMILA": 18,
+    "cell_only_smear_norm|DINOv2_Base+ABMIL": 11,
+    "cell_only_smear_norm|DINOv2_Base+E7": 10.0,
+    "cell_only_smear_norm|DINOv2_Base+SCEMILA": 20,
+    "cell_only_smear_norm|DinoBloom_B+ABMIL": 8,
+    "cell_only_smear_norm|DinoBloom_B+E7": 0.1,
+    "cell_only_smear_norm|DinoBloom_B+SCEMILA": 15,
+    "cell_only_smear_norm|DinoBloom_G+ABMIL": 6,
+    "cell_only_smear_norm|DinoBloom_G+E7": 1.0,
+    "cell_only_smear_norm|DinoBloom_G+SCEMILA": 10,
+    "cell_only_smear_norm|DinoBloom_L+ABMIL": 8,
+    "cell_only_smear_norm|DinoBloom_L+E7": 0.1,
+    "cell_only_smear_norm|DinoBloom_L+SCEMILA": 15,
+    "cell_only_smear_norm|DinoBloom_S+ABMIL": 11,
+    "cell_only_smear_norm|DinoBloom_S+E7": 10.0,
+    "cell_only_smear_norm|DinoBloom_S+SCEMILA": 20,
+    "cell_only_smear_norm|E14_MLL23_Adapted+ABMIL": 12,
+    "cell_only_smear_norm|E14_MLL23_Adapted+E7": 1.0,
+    "cell_only_smear_norm|E14_MLL23_Adapted+SCEMILA": 15,
+    "context_only|E14_MLL23_Adapted+ABMIL": 12,
+    "context_only|E14_MLL23_Adapted+E7": 10.0,
+    "context_only|E14_MLL23_Adapted+SCEMILA": 16,
+    "full|DINOv2_Base+ABMIL": 11,
+    "full|DINOv2_Base+E7": 1.0,
+    "full|DINOv2_Base+SCEMILA": 21,
+    "full|DinoBloom_B+ABMIL": 8,
+    "full|DinoBloom_B+E7": 1.0,
+    "full|DinoBloom_B+SCEMILA": 18,
+    "full|DinoBloom_G+ABMIL": 9,
+    "full|DinoBloom_G+E7": 0.1,
+    "full|DinoBloom_G+SCEMILA": 32,
+    "full|DinoBloom_L+ABMIL": 8,
+    "full|DinoBloom_L+E7": 0.1,
+    "full|DinoBloom_L+SCEMILA": 15,
+    "full|DinoBloom_S+ABMIL": 9,
+    "full|DinoBloom_S+E7": 10.0,
+    "full|DinoBloom_S+SCEMILA": 28,
+    "full|E14_MLL23_Adapted+ABMIL": 10,
+    "full|E14_MLL23_Adapted+E7": 10.0,
+    "full|E14_MLL23_Adapted+SCEMILA": 33,
+    "silhouette_only|E14_MLL23_Adapted+ABMIL": 14,
+    "silhouette_only|E14_MLL23_Adapted+E7": 0.001,
+    "silhouette_only|E14_MLL23_Adapted+SCEMILA": 28,
+    "smear_norm|DINOv2_Base+ABMIL": 12,
+    "smear_norm|DINOv2_Base+E7": 1.0,
+    "smear_norm|DINOv2_Base+SCEMILA": 21,
+    "smear_norm|DinoBloom_B+ABMIL": 8,
+    "smear_norm|DinoBloom_B+E7": 1.0,
+    "smear_norm|DinoBloom_B+SCEMILA": 33,
+    "smear_norm|DinoBloom_G+ABMIL": 9,
+    "smear_norm|DinoBloom_G+E7": 0.001,
+    "smear_norm|DinoBloom_G+SCEMILA": 32,
+    "smear_norm|DinoBloom_L+ABMIL": 8,
+    "smear_norm|DinoBloom_L+E7": 10.0,
+    "smear_norm|DinoBloom_L+SCEMILA": 15,
+    "smear_norm|DinoBloom_S+ABMIL": 9,
+    "smear_norm|DinoBloom_S+E7": 10.0,
+    "smear_norm|DinoBloom_S+SCEMILA": 28,
+    "smear_norm|E14_MLL23_Adapted+ABMIL": 11,
+    "smear_norm|E14_MLL23_Adapted+E7": 0.01,
+    "smear_norm|E14_MLL23_Adapted+SCEMILA": 44
+  },
+  "predictions_sha256": "3af2e16ed6961971ead06285187d9e39dbddf5c815cbb2b6fb21421f6faeba8d",
+  "prediction_files": 78
+}

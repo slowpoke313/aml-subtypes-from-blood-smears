@@ -1,0 +1,8 @@
+check,status,detail,max_abs_logit_diff,folds,prediction_mismatches,selected_C_mismatches,got_f1_macro,got_accuracy,min_cosine
+primary vs E22 E14_MLL23_Adapted+E7 (25 folds),FAILED,"25 folds, 945 patient predictions: 1 prediction and 0 selected-C mismatches; max |logit difference| = 3.48e-02",0.03478139956792159,25,1,0,,,
+"primary headline vs E22 (macro-F1 83.074%, accuracy 84.656%)",DIFFERENT,"macro-F1 82.958%, accuracy 84.550%",,,,,0.829577795245033,0.8455026455026454,
+enc_generic vs E22 DINOv2_Base+E7 (25 folds),FAILED,"25 folds, 945 patient predictions: 0 prediction and 0 selected-C mismatches; max |logit difference| = 1.15e-01",0.11473159123234566,25,0,0,,,
+primary JHH logits vs E23 predictions/primary,FAILED,106 patients x 5 seeds: max |logit difference| = 2.05e-02; AUROC 0.9322 vs E23 0.9322,0.02048044194227927,,,,,,
+MLL23 split vs E14 training_summary.json,OK,"37,458 train / 4,163 validation images (E14: 37458 / 4163); E14 best epoch 15, val macro-F1 0.8471",,,,,,,
+AML-Hehr re-extraction (E14 backbone) vs E14 feature cache,OK,"100 cells: min cosine 1.00000, mean 1.00000",,,,,,,0.9999998807907104
+JHH harmonisation + extraction (E14 backbone) vs E23 JHH cache,OK,"100 cells of 5 patients: min cosine 1.00000, mean 1.00000",,,,,,,0.9999998807907104

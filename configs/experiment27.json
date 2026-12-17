@@ -1,0 +1,783 @@
+{
+  "script": "experiments/experiment27.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--aml-dir",
+      "default": "archive/aml_data"
+    },
+    {
+      "option": "--jhh-root",
+      "default": "external/DeepAPL/Data"
+    },
+    {
+      "option": "--e23-dir",
+      "default": "experiment23_output"
+    },
+    {
+      "option": "--e24-dir",
+      "default": "experiment24_output",
+      "help": "E24 outputs to reuse (read-only)"
+    },
+    {
+      "option": "--e25-dir",
+      "default": "experiment25_output",
+      "help": "E25 outputs to reuse (read-only)"
+    },
+    {
+      "option": "--no-reuse",
+      "default": false,
+      "help": "recompute everything instead of reusing E24/E25"
+    },
+    {
+      "option": "--e14-backbone",
+      "default": "experiment14_output/mll23_adaptation/best_backbone.pt"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment27_output"
+    },
+    {
+      "option": "--mode",
+      "default": "all",
+      "choices": [
+        "all",
+        "scale",
+        "extract",
+        "predict"
+      ]
+    },
+    {
+      "option": "--encoders",
+      "default": [
+        "E14_MLL23_Adapted",
+        "DinoBloom_G"
+      ],
+      "choices": [
+        "DINOv2_Base",
+        "E14_MLL23_Adapted",
+        "DinoBloom_S",
+        "DinoBloom_B",
+        "DinoBloom_L",
+        "DinoBloom_G"
+      ]
+    },
+    {
+      "option": "--aggregators",
+      "default": [
+        "E7",
+        "SCEMILA",
+        "ABMIL"
+      ],
+      "choices": [
+        "E7",
+        "SCEMILA",
+        "ABMIL"
+      ]
+    },
+    {
+      "option": "--conditions",
+      "default": [
+        "cell_only_smear_norm",
+        "cell_smear_sizefree",
+        "cell_smear_gray",
+        "cell_smear_gray_cellnorm",
+        "cell_smear_sizefree_gray_cellnorm"
+      ],
+      "choices": [
+        "cell_only_smear_norm",
+        "cell_smear_sizefree",
+        "cell_smear_gray",
+        "cell_smear_gray_cellnorm",
+        "cell_smear_sizefree_gray_cellnorm"
+      ],
+      "help": "conditions besides 'full' (always included)"
+    },
+    {
+      "option": "--probe-encoders",
+      "default": [
+        "E14_MLL23_Adapted"
+      ],
+      "choices": [
+        "DINOv2_Base",
+        "E14_MLL23_Adapted",
+        "DinoBloom_S",
+        "DinoBloom_B",
+        "DinoBloom_L",
+        "DinoBloom_G"
+      ]
+    },
+    {
+      "option": "--final-seeds",
+      "default": 5
+    },
+    {
+      "option": "--probe-repeats",
+      "default": 5
+    },
+    {
+      "option": "--skip-in-domain",
+      "default": false
+    },
+    {
+      "option": "--local-repeats",
+      "default": 1000
+    },
+    {
+      "option": "--bootstrap",
+      "default": 2000
+    },
+    {
+      "option": "--min-group-cells",
+      "default": 5
+    },
+    {
+      "option": "--rbc-min-circles",
+      "default": 30
+    },
+    {
+      "option": "--dinobloom-source",
+      "default": "hf",
+      "choices": [
+        "hf",
+        "zenodo"
+      ]
+    },
+    {
+      "option": "--dinobloom-dir",
+      "default": null
+    },
+    {
+      "option": "--feature-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--num-workers",
+      "default": 8
+    },
+    {
+      "option": "--mask-workers",
+      "default": 8,
+      "help": "processes for segmentation / red cells (CPU)"
+    },
+    {
+      "option": "--units-per-batch",
+      "default": 64,
+      "help": "smears per extraction loader"
+    },
+    {
+      "option": "--n-jobs",
+      "default": 5,
+      "help": "parallel LR fits"
+    },
+    {
+      "option": "--mil-max-epochs",
+      "default": null
+    },
+    {
+      "option": "--mil-patience",
+      "default": null
+    },
+    {
+      "option": "--device",
+      "default": null
+    },
+    {
+      "option": "--smoke-test",
+      "default": false
+    },
+    {
+      "option": "--smoke-fixture",
+      "default": null
+    }
+  ],
+  "constants": {
+    "CLASS_NAMES": [
+      "CBFB_MYH11",
+      "NPM1",
+      "control",
+      "PML_RARA",
+      "RUNX1_RUNX1T1"
+    ],
+    "CLASS_TO_LABEL": {
+      "CBFB_MYH11": 0,
+      "NPM1": 1,
+      "control": 2,
+      "PML_RARA": 3,
+      "RUNX1_RUNX1T1": 4
+    },
+    "NUM_CLASSES": 5,
+    "PML_INDEX": 3,
+    "CONTROL_INDEX": 2,
+    "AML_INDICES": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "OTHER_AML_INDICES": [
+      0,
+      1,
+      4
+    ],
+    "ROOT": ".",
+    "DEFAULT_AML_DIR": "archive/aml_data",
+    "DEFAULT_JHH_ROOT": "external/DeepAPL/Data",
+    "DEFAULT_E14_BACKBONE": "experiment14_output/mll23_adaptation/best_backbone.pt",
+    "DEFAULT_E23_DIR": "experiment23_output",
+    "DEFAULT_E24_DIR": "experiment24_output",
+    "DEFAULT_E25_DIR": "experiment25_output",
+    "SCRIPT_STEM": "experiment27",
+    "DEFAULT_OUTPUT_DIR": "experiment27_output",
+    "BASE_SEED": 230323,
+    "CV_SEED": 230324,
+    "FINAL_SEED": 230325,
+    "PROBE_SEED": 230327,
+    "PROBE_REPEAT_PRIME": 86028121,
+    "SEED_STRIDE": 7919,
+    "E24_SEED": 240324,
+    "E25_SEED": 250324,
+    "E27_SEED": 270324,
+    "CV_FOLDS": 5,
+    "DEFAULT_FINAL_SEEDS": 5,
+    "DEFAULT_PROBE_REPEATS": 5,
+    "CELLS_PER_FIT_PATIENT": 80,
+    "C_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "DINO_MODEL_NAME": "facebook/dinov2-base",
+    "ENCODERS": {
+      "DINOv2_Base": {
+        "kind": "hf",
+        "cache_name": "facebook_dinov2-base",
+        "ssl_exposed_to_aml_hehr": false
+      },
+      "E14_MLL23_Adapted": {
+        "kind": "e14",
+        "cache_name": "facebook_dinov2-base_mll23-adapted",
+        "ssl_exposed_to_aml_hehr": false
+      },
+      "DinoBloom_S": {
+        "kind": "dinobloom",
+        "cache_name": "dinobloom-s",
+        "timm": "1aurent/vit_small_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vits14",
+          "S"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_B": {
+        "kind": "dinobloom",
+        "cache_name": "dinobloom-b",
+        "timm": "1aurent/vit_base_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitb14",
+          "B"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_L": {
+        "kind": "dinobloom",
+        "cache_name": "dinobloom-l",
+        "timm": "1aurent/vit_large_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitl14",
+          "L"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      },
+      "DinoBloom_G": {
+        "kind": "dinobloom",
+        "cache_name": "dinobloom-g",
+        "timm": "1aurent/vit_giant_patch14_224.dinobloom",
+        "hub": [
+          "dinov2_vitg14",
+          "G"
+        ],
+        "ssl_exposed_to_aml_hehr": true
+      }
+    },
+    "AGGREGATORS": [
+      "E7",
+      "SCEMILA",
+      "ABMIL"
+    ],
+    "REFERENCE_ENCODER": "E14_MLL23_Adapted",
+    "PRIMARY_METHOD": "E14_MLL23_Adapted+E7",
+    "MIL_HP": {
+      "ABMIL": {
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "max_epochs": 100,
+        "patience": 15,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      },
+      "SCEMILA": {
+        "lr": 5e-05,
+        "wd": 0.0,
+        "max_epochs": 150,
+        "patience": 20,
+        "hidden": 256,
+        "att": 128,
+        "dropout": 0.25
+      }
+    },
+    "CONDITIONS": {
+      "full": {
+        "region": "full",
+        "colour": "cohort",
+        "note": "E23 primary: whole 24.9-um field (JHH: scale crop + cohort colour transfer); models, features and predictions reused from E23"
+      },
+      "cell_only": {
+        "region": "cell",
+        "colour": "cohort",
+        "note": "segmented central white cell on a constant background (red cells, platelets, neighbours and slide removed)"
+      },
+      "smear_norm": {
+        "region": "full",
+        "colour": "smear",
+        "note": "whole field after per-smear colour normalisation"
+      },
+      "cell_only_smear_norm": {
+        "region": "cell",
+        "colour": "smear",
+        "note": "cell_only after per-smear colour normalisation (the morphology-only condition)"
+      },
+      "context_only": {
+        "region": "context",
+        "colour": "cohort",
+        "note": "the white cell (mask dilated 1 um) replaced by the background colour; its surroundings kept"
+      },
+      "silhouette_only": {
+        "region": "silhouette",
+        "colour": "none",
+        "note": "the cell mask as a uniform grey shape on the background colour (shape and size only)"
+      },
+      "cell_smear_rbcscale": {
+        "region": "cell",
+        "colour": "smear",
+        "scale": "rbc",
+        "note": "cell_only_smear_norm, then each smear zoomed so that its median red-cell diameter equals the AML-Hehr reference (cell size judged against the smear's own red cells)"
+      },
+      "cell_smear_sizefree": {
+        "region": "cell",
+        "colour": "smear",
+        "scale": "cell",
+        "note": "cell_only_smear_norm, then every cell centred on its mask and zoomed to a fixed equivalent diameter (absolute cell size removed; shape, texture, granules and colour kept)"
+      },
+      "cell_smear_gray": {
+        "region": "cell",
+        "colour": "smear",
+        "gray": true,
+        "note": "cell_only_smear_norm rendered as luminance only (hue and saturation removed; shape, size, texture and granularity kept)"
+      },
+      "cell_smear_gray_cellnorm": {
+        "region": "cell",
+        "colour": "smear",
+        "gray": true,
+        "cellnorm": true,
+        "note": "cell_smear_gray with each cell's luminance standardised to a fixed mean and SD inside its mask (stain hue and stain intensity removed; size, shape and texture pattern kept)"
+      },
+      "cell_smear_sizefree_gray_cellnorm": {
+        "region": "cell",
+        "colour": "smear",
+        "scale": "cell",
+        "gray": true,
+        "cellnorm": true,
+        "note": "cell_smear_gray_cellnorm after the size-free zoom (shape and texture pattern alone)"
+      }
+    },
+    "CONDITION_ORDER": [
+      "full",
+      "cell_only_smear_norm",
+      "cell_smear_sizefree",
+      "cell_smear_gray",
+      "cell_smear_gray_cellnorm",
+      "cell_smear_sizefree_gray_cellnorm"
+    ],
+    "NEW_CONDITIONS": [
+      "cell_only_smear_norm",
+      "cell_smear_sizefree",
+      "cell_smear_gray",
+      "cell_smear_gray_cellnorm",
+      "cell_smear_sizefree_gray_cellnorm"
+    ],
+    "REFERENCE_CONDITION": "full",
+    "COMPARATOR_CONDITION": "cell_only_smear_norm",
+    "SIZEFREE_CONDITION": "cell_smear_sizefree",
+    "PRIMARY_CONDITION": "cell_smear_gray",
+    "CELLNORM_CONDITION": "cell_smear_gray_cellnorm",
+    "GRAY_SIZEFREE_CONDITION": "cell_smear_sizefree_gray_cellnorm",
+    "CELLNORM_MEAN": 128.0,
+    "CELLNORM_SD": 40.0,
+    "CELLNORM_SLIDE_RAMP": [
+      3.0,
+      15.0
+    ],
+    "CELLNORM_VERSION": "v2 2026-10-16: stained-pixel ramp (slide excluded)",
+    "PAIRED_VERSUS": {
+      "cell_only_smear_norm": [
+        "full"
+      ],
+      "cell_smear_sizefree": [
+        "full",
+        "cell_only_smear_norm"
+      ],
+      "cell_smear_gray": [
+        "full",
+        "cell_only_smear_norm"
+      ],
+      "cell_smear_gray_cellnorm": [
+        "full",
+        "cell_only_smear_norm",
+        "cell_smear_gray"
+      ],
+      "cell_smear_sizefree_gray_cellnorm": [
+        "full",
+        "cell_only_smear_norm",
+        "cell_smear_sizefree",
+        "cell_smear_gray_cellnorm"
+      ]
+    },
+    "REUSED_CONDITIONS": [
+      "cell_only_smear_norm",
+      "cell_smear_sizefree"
+    ],
+    "SHORT_NAMES": {
+      "full": "full",
+      "cell_only": "cell",
+      "smear_norm": "smear",
+      "cell_only_smear_norm": "cell+smear",
+      "context_only": "context",
+      "silhouette_only": "silhouette",
+      "cell_smear_rbcscale": "rbc-scale",
+      "cell_smear_sizefree": "size-free",
+      "cell_smear_gray": "gray",
+      "cell_smear_gray_cellnorm": "gray-norm",
+      "cell_smear_sizefree_gray_cellnorm": "sf-gray-norm"
+    },
+    "CONTEXT_CONDITIONS": [
+      "context_only",
+      "silhouette_only"
+    ],
+    "DEFAULT_CONTEXT_ENCODERS": [
+      "E14_MLL23_Adapted"
+    ],
+    "DEFAULT_ENCODERS": [
+      "E14_MLL23_Adapted",
+      "DinoBloom_G"
+    ],
+    "DEFAULT_PROBE_ENCODERS": [
+      "E14_MLL23_Adapted"
+    ],
+    "RBC_IMAGES_PER_SMEAR": 300,
+    "RBC_MIN_CIRCLES": 30,
+    "RBC_PURPLE_MAX": 0.05,
+    "RBC_DARKER_THAN_BG": 8,
+    "RBC_MIN_VISIBLE": 0.6,
+    "RBC_WORKING_DIAMETER": 40.0,
+    "RBC_ZOOM_CLIP": [
+      0.75,
+      1.33
+    ],
+    "SIZEFREE_ZOOM_CLIP": [
+      0.5,
+      2.0
+    ],
+    "SCALE_VERSION": "v1 2026-10-14: E23 Hough detector (pass 2 at the cohort's E23 resize factor) on uncropped images; smear scale = median red-cell diameter in um of the 24.9-um field; zoom = AML-Hehr reference / smear, clipped 0.75-1.33 (zoom 1 if < 30 circles); size-free zoom = AML-Hehr median equivalent cell diameter / the cell's, clipped 0.5-2.0, about the mask centroid",
+    "NI_MARGIN": 0.1,
+    "ALPHA": 0.05,
+    "SEG_FIELD_UM": 24.9,
+    "SEG_PX": 112,
+    "SEG_PX_PER_UM": 4.497991967871486,
+    "SEG_NUCLEUS_SEARCH_UM": 5.0,
+    "SEG_MIN_NUCLEUS_UM2": 4.0,
+    "SEG_MARGIN_UM": 3.0,
+    "SEG_BAND_UM": 2.0,
+    "SEG_MAX_RADIUS_UM": 12.0,
+    "SEG_FALLBACK_UM": 7.0,
+    "SEG_RBC_UM": 6.9,
+    "SEG_RBC_GRID": 224,
+    "SEG_MAX_AREA_UM2": 450.0,
+    "SEG_MAX_BORDER_FRACTION": 0.25,
+    "SEG_GRABCUT_ITERS": 4,
+    "SEG_RBC_DELTA_E": 9.0,
+    "SEGMENTATION_VERSION": "v1 2026-10-12: nucleus (Otsu, B-R > 20) within 5 um of the centre seeds GrabCut on a 112-px grid; red cells (Hough) and empty slide are definite background; red-cell-coloured pixels away from the nucleus removed; fallbacks: nucleus hull + 3 um, tight disc, 7-um disc",
+    "MASK_METHODS": [
+      "grabcut",
+      "hull_fallback",
+      "tight_disc_fallback",
+      "no_nucleus_disc",
+      "error_disc"
+    ],
+    "CONTEXT_DILATE_UM": 1.0,
+    "SILHOUETTE_RGB": [
+      128,
+      128,
+      128
+    ],
+    "COLOUR_DILATE_UM": 1.5,
+    "PURPLE_DELTA": 15,
+    "BACKGROUND_DELTA": 3,
+    "RBC_DARKER": 15,
+    "SMEAR_NORM_METHOD": "Lab shift per smear: L by the median empty-slide L, a/b by the mean context a/b, onto the cohort median; then E23's cohort transfer (JHH)",
+    "COLOUR_RECORD": [
+      "whole_n",
+      "whole_sum_L",
+      "whole_sum_a",
+      "whole_sum_b",
+      "whole_sq_L",
+      "whole_sq_a",
+      "whole_sq_b",
+      "context_n",
+      "context_sum_L",
+      "context_sum_a",
+      "context_sum_b",
+      "context_sq_L",
+      "context_sq_a",
+      "context_sq_b",
+      "cell_n",
+      "cell_sum_L",
+      "cell_sum_a",
+      "cell_sum_b",
+      "cell_sq_L",
+      "cell_sq_a",
+      "cell_sq_b",
+      "background_n",
+      "background_median_L",
+      "background_median_a",
+      "background_median_b",
+      "rbc_n",
+      "rbc_median_L",
+      "rbc_median_a",
+      "rbc_median_b",
+      "background_rgb_R",
+      "background_rgb_G",
+      "background_rgb_B"
+    ],
+    "REC": {
+      "whole_n": 0,
+      "whole_sum_L": 1,
+      "whole_sum_a": 2,
+      "whole_sum_b": 3,
+      "whole_sq_L": 4,
+      "whole_sq_a": 5,
+      "whole_sq_b": 6,
+      "context_n": 7,
+      "context_sum_L": 8,
+      "context_sum_a": 9,
+      "context_sum_b": 10,
+      "context_sq_L": 11,
+      "context_sq_a": 12,
+      "context_sq_b": 13,
+      "cell_n": 14,
+      "cell_sum_L": 15,
+      "cell_sum_a": 16,
+      "cell_sum_b": 17,
+      "cell_sq_L": 18,
+      "cell_sq_a": 19,
+      "cell_sq_b": 20,
+      "background_n": 21,
+      "background_median_L": 22,
+      "background_median_a": 23,
+      "background_median_b": 24,
+      "rbc_n": 25,
+      "rbc_median_L": 26,
+      "rbc_median_a": 27,
+      "rbc_median_b": 28,
+      "background_rgb_R": 29,
+      "background_rgb_G": 30,
+      "background_rgb_B": 31
+    },
+    "CELL_GROUPS": {
+      "blasts_promyelocytes": [
+        "Blast, no lineage spec",
+        "Promyelocyte"
+      ],
+      "lymphocytes": [
+        "Lymphocyte",
+        "Lymphocyte, variant",
+        "Prolymphocyte"
+      ],
+      "neutrophils": [
+        "Band neutrophils",
+        "Segmented neutrophils"
+      ],
+      "monocytes": [
+        "Monocyte"
+      ],
+      "smudge": [
+        "Smudge cells"
+      ]
+    },
+    "GROUP_NAMES": [
+      "blasts_promyelocytes",
+      "lymphocytes",
+      "neutrophils",
+      "monocytes",
+      "smudge",
+      "other"
+    ],
+    "NEGATIVE_CONTROL_GROUP": "lymphocytes",
+    "DEFAULT_MIN_GROUP_CELLS": 5,
+    "EXCLUDED_CELL_TYPES": [
+      "Arifact",
+      "Giant thrombocyte",
+      "Thrombocyte aggregation",
+      "Unidentified"
+    ],
+    "FILTER_NUMERATOR_TYPES": [
+      "Blast, no lineage spec",
+      "Myelocyte",
+      "Promyelocyte"
+    ],
+    "DIFFERENTIAL_EXCLUDED_TYPES": [
+      "Arifact",
+      "Erythroblast",
+      "Giant thrombocyte",
+      "Smudge cells",
+      "Thrombocyte aggregation",
+      "Unidentified",
+      "unclassified"
+    ],
+    "FILTER_THRESHOLD": 0.2,
+    "SUBSETS": [
+      "all",
+      "Discovery",
+      "Validation",
+      "filter_pass",
+      "filter_fail"
+    ],
+    "MAX_CELL_SIDE": 600,
+    "PARITY_PATIENTS_PER_CLASS": 2,
+    "PARITY_IMAGES_PER_PATIENT": 10,
+    "PARITY_JHH_PATIENTS": 4,
+    "PARITY_MIN_COSINE": 0.99,
+    "LOCAL_K": [
+      10,
+      20,
+      30
+    ],
+    "OPERATING_RULES": [
+      "argmax",
+      "dev_youden",
+      "dev_sens90",
+      "bcts_em",
+      "gmm"
+    ],
+    "PRIMARY_RULE": "dev_youden",
+    "IMAGE_EXTENSIONS": [
+      ".bmp",
+      ".jpeg",
+      ".jpg",
+      ".png",
+      ".tif",
+      ".tiff"
+    ],
+    "IMAGENET_MEAN": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "IMAGENET_STD": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "SELECTION_KEYS": [
+      "f1_macro",
+      "balanced_accuracy",
+      "f1_weighted",
+      "accuracy"
+    ],
+    "MASK_BYTES": 1568,
+    "SCALE_FEATURES": [
+      "rbc_diameter_um",
+      "rbc_per_field",
+      "cell_eqd_median_um",
+      "lymphocyte_eqd_median_um",
+      "lymphocyte_cell_L_norm",
+      "lymphocyte_cell_a_norm",
+      "lymphocyte_cell_b_norm",
+      "neutrophil_cell_a_norm",
+      "all_cells_a_norm"
+    ],
+    "COLOUR_PROBE_FEATURES": [
+      "whole_mean_L",
+      "whole_mean_b",
+      "background_lab_L",
+      "context_mean_a",
+      "context_mean_b"
+    ],
+    "SMEAR_FEATURE_SETS": {
+      "rbc_scale": [
+        "rbc_diameter_um",
+        "rbc_per_field"
+      ],
+      "rbc_diameter": [
+        "rbc_diameter_um"
+      ],
+      "white_cell_size": [
+        "cell_eqd_median_um"
+      ],
+      "rbc_scale_and_white_cell_size": [
+        "rbc_diameter_um",
+        "rbc_per_field",
+        "cell_eqd_median_um"
+      ],
+      "white_cell_stain": [
+        "all_cells_L_norm",
+        "all_cells_a_norm",
+        "all_cells_b_norm"
+      ],
+      "colour_smear_reference": [
+        "background_lab_L",
+        "context_mean_a",
+        "context_mean_b"
+      ],
+      "colour_whole_field": [
+        "whole_mean_L",
+        "whole_mean_a",
+        "whole_mean_b"
+      ],
+      "colour_white_cells": [
+        "cell_mean_L",
+        "cell_mean_a",
+        "cell_mean_b"
+      ]
+    },
+    "UNIVARIATE_FEATURES": [
+      "rbc_diameter_um",
+      "rbc_per_field",
+      "cell_eqd_median_um",
+      "lymphocyte_eqd_median_um",
+      "lymphocyte_cell_L_norm",
+      "lymphocyte_cell_a_norm",
+      "lymphocyte_cell_b_norm",
+      "neutrophil_cell_L_norm",
+      "neutrophil_cell_a_norm",
+      "neutrophil_cell_b_norm",
+      "all_cells_L_norm",
+      "all_cells_a_norm",
+      "all_cells_b_norm",
+      "background_lab_L",
+      "context_mean_a",
+      "context_mean_b",
+      "whole_mean_L",
+      "whole_mean_b"
+    ],
+    "STAIN_FEATURES": [
+      "lymphocyte_cell_a_norm",
+      "neutrophil_cell_a_norm",
+      "lymphocyte_cell_L_norm",
+      "all_cells_a_norm"
+    ]
+  }
+}

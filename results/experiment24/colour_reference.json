@@ -1,0 +1,32 @@
+{
+  "method": "Lab shift per smear: L by the median empty-slide L, a/b by the mean context a/b, onto the cohort median; then E23's cohort transfer (JHH)",
+  "aml_reference": {
+    "background_L": 253.0,
+    "context_a": 132.60265331141565,
+    "context_b": 125.54373716976718
+  },
+  "jhh_reference": {
+    "background_L": 235.0,
+    "context_a": 139.05230738907443,
+    "context_b": 136.72045224420896
+  },
+  "jhh_cohort_transfer": {
+    "scale": [
+      1.016102820992783,
+      1.0769039243076282,
+      0.9143697846362805
+    ],
+    "offset": [
+      16.438683798547174,
+      -13.710398348622903,
+      -1.2401940889984076
+    ]
+  },
+  "fill_rgb": [
+    254,
+    251,
+    255
+  ],
+  "fill_source": "median empty-slide RGB of AML-Hehr images",
+  "fingerprint": "a1cc1be3cc311c8d8a88bf70c68dcfc0faaada172e5e9c8224b124f03ba66536"
+}

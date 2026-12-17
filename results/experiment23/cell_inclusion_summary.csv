@@ -1,0 +1,41 @@
+source,cell_type,status,files
+other_smear,,not_selected_smear,115
+signed,Arifact,excluded_cell_type,25
+signed,Band neutrophils,included,169
+signed,Basophil,included,53
+signed,"Blast, no lineage spec",duplicate,1
+signed,"Blast, no lineage spec",included,3296
+signed,"Blast, no lineage spec",unreadable,3
+signed,Eosinophils,included,108
+signed,Erythroblast,duplicate,1
+signed,Erythroblast,included,517
+signed,Giant thrombocyte,excluded_cell_type,66
+signed,Lymphocyte,duplicate,1
+signed,Lymphocyte,included,3404
+signed,Lymphocyte,unreadable,1
+signed,"Lymphocyte, variant",duplicate,1
+signed,"Lymphocyte, variant",included,469
+signed,Metamyelocyte,duplicate,2
+signed,Metamyelocyte,included,76
+signed,Monocyte,duplicate,10
+signed,Monocyte,included,1299
+signed,Myelocyte,duplicate,1
+signed,Myelocyte,included,172
+signed,Plasma cells,included,58
+signed,Prolymphocyte,included,1
+signed,Promonocyte,duplicate,1
+signed,Promonocyte,included,70
+signed,Promyelocyte,duplicate,3
+signed,Promyelocyte,included,671
+signed,Segmented neutrophils,duplicate,10
+signed,Segmented neutrophils,included,2068
+signed,Smudge cells,duplicate,2
+signed,Smudge cells,included,2909
+signed,Smudge cells,unreadable,3
+signed,Thrombocyte aggregation,excluded_cell_type,22
+signed,Unidentified,excluded_cell_type,24
+unsigned,unclassified,duplicate,1
+unsigned,unclassified,duplicate_of_signed,7795
+unsigned,unclassified,included,2239
+unsigned,unclassified,slide_overview,54
+unsigned,unclassified,unreadable,3

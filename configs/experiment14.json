@@ -1,0 +1,111 @@
+{
+  "script": "experiments/experiment14.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--aml-dir",
+      "default": "archive/aml_data"
+    },
+    {
+      "option": "--mll23-dir",
+      "default": "archive/mll23"
+    },
+    {
+      "option": "--e6-dir",
+      "default": "experiment6_output"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment14_output"
+    },
+    {
+      "option": "--repeats",
+      "default": 5
+    },
+    {
+      "option": "--train-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--feature-batch-size",
+      "default": 64
+    },
+    {
+      "option": "--num-workers",
+      "default": 8
+    },
+    {
+      "option": "--mode",
+      "default": "all",
+      "choices": [
+        "all",
+        "train",
+        "extract",
+        "evaluate"
+      ]
+    }
+  ],
+  "constants": {
+    "AML_CLASS_NAMES": [
+      "CBFB_MYH11",
+      "NPM1",
+      "control",
+      "PML_RARA",
+      "RUNX1_RUNX1T1"
+    ],
+    "AML_CLASS_TO_LABEL": {
+      "CBFB_MYH11": 0,
+      "NPM1": 1,
+      "control": 2,
+      "PML_RARA": 3,
+      "RUNX1_RUNX1T1": 4
+    },
+    "NUM_AML_CLASSES": 5,
+    "DINO_MODEL_NAME": "facebook/dinov2-base",
+    "BASELINE_CACHE_NAME": "facebook_dinov2-base",
+    "ADAPTED_CACHE_NAME": "facebook_dinov2-base_mll23-adapted",
+    "DEFAULT_AML_DIR": "archive/aml_data",
+    "DEFAULT_MLL23_DIR": "archive/mll23",
+    "DEFAULT_E6_DIR": "experiment6_output",
+    "DEFAULT_OUTPUT_DIR": "experiment14_output",
+    "BASE_SEED": 141421,
+    "OUTER_FOLDS": 5,
+    "DEFAULT_REPEATS": 5,
+    "CELLS_PER_FIT_PATIENT": 80,
+    "C_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "MLL23_VAL_FRACTION": 0.1,
+    "UNFREEZE_LAST_BLOCKS": 2,
+    "MAX_ADAPT_EPOCHS": 20,
+    "ADAPT_PATIENCE": 5,
+    "BACKBONE_LR": 1e-05,
+    "HEAD_LR": 0.0005,
+    "WEIGHT_DECAY": 0.0001,
+    "DEFAULT_TRAIN_BATCH_SIZE": 64,
+    "DEFAULT_FEATURE_BATCH_SIZE": 64,
+    "DEFAULT_NUM_WORKERS": 8,
+    "IMAGE_EXTENSIONS": [
+      ".bmp",
+      ".jpeg",
+      ".jpg",
+      ".png",
+      ".tif",
+      ".tiff"
+    ],
+    "IMAGENET_MEAN": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "IMAGENET_STD": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  }
+}

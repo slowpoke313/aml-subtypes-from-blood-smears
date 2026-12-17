@@ -1,0 +1,115 @@
+{
+  "script": "experiments/experiment26.py",
+  "note": "Exported from the script by tools/export_settings.py. The script does not read this file.",
+  "options": [
+    {
+      "option": "--aml-dir",
+      "default": "archive/aml_data"
+    },
+    {
+      "option": "--jhh-root",
+      "default": "external/DeepAPL/Data"
+    },
+    {
+      "option": "--e23-dir",
+      "default": "experiment23_output"
+    },
+    {
+      "option": "--e24-dir",
+      "default": "experiment24_output"
+    },
+    {
+      "option": "--e25-dir",
+      "default": "experiment25_output"
+    },
+    {
+      "option": "--output-dir",
+      "default": "experiment26_output"
+    },
+    {
+      "option": "--encoders",
+      "default": [
+        "E14_MLL23_Adapted",
+        "DinoBloom_G"
+      ],
+      "choices": [
+        "DINOv2_Base",
+        "E14_MLL23_Adapted",
+        "DinoBloom_S",
+        "DinoBloom_B",
+        "DinoBloom_L",
+        "DinoBloom_G"
+      ]
+    },
+    {
+      "option": "--min-lymphocytes",
+      "default": 5
+    },
+    {
+      "option": "--smoke-test",
+      "default": false
+    },
+    {
+      "option": "--smoke-fixture",
+      "default": null
+    }
+  ],
+  "constants": {
+    "ROOT": ".",
+    "SCRIPT_STEM": "experiment26",
+    "DEFAULT_OUTPUT_DIR": "experiment26_output",
+    "DEFAULT_E25_DIR": "experiment25_output",
+    "E26_SEED": 260324,
+    "PRIMARY_METHOD": "E14_MLL23_Adapted+E7",
+    "REFERENCE": "full",
+    "MORPHOLOGY": "cell_only_smear_norm",
+    "CONDITIONS": [
+      "full",
+      "cell_only_smear_norm",
+      "cell_smear_rbcscale",
+      "cell_smear_sizefree"
+    ],
+    "MORPHOLOGY_CONDITIONS": [
+      "cell_only_smear_norm",
+      "cell_smear_rbcscale",
+      "cell_smear_sizefree"
+    ],
+    "SHORT": {
+      "full": "full",
+      "cell_only_smear_norm": "cell+smear",
+      "cell_smear_rbcscale": "rbc-scale",
+      "cell_smear_sizefree": "size-free"
+    },
+    "ENCODERS": [
+      "E14_MLL23_Adapted",
+      "DinoBloom_G"
+    ],
+    "AGGREGATORS": [
+      "E7",
+      "SCEMILA",
+      "ABMIL"
+    ],
+    "STANDARDISATIONS": [
+      "within_cohort",
+      "aml_statistics"
+    ],
+    "PRIMARY_STANDARDISATION": "within_cohort",
+    "QUANTILES": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "TRIM_TOP": 0.2,
+    "LYMPHOCYTE_GROUP": "lymphocytes",
+    "LEUKAEMIC_GROUP": "blasts_promyelocytes",
+    "SUBSETS": [
+      "all",
+      "Discovery",
+      "Validation"
+    ],
+    "GALLERY_PER_SET": 24,
+    "GALLERY_MAX_PER_PATIENT": 3
+  }
+}

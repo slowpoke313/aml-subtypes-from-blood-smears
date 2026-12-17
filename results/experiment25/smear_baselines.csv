@@ -1,0 +1,29 @@
+baseline,features,auroc,auroc_std,n_patients,note,auroc_ci_low,auroc_ci_high
+in_domain_jhh,rbc_scale,0.8332516339869279,0.00814641221619922,106,5-fold CV x repeats on JHH (uses JHH labels); raw colour,,
+jhh_discovery_to_validation,rbc_scale,0.7569444444444445,,24,,0.5452091379465771,0.968679750942312
+in_domain_aml_hehr,rbc_scale,0.751031746031746,0.015070486107764213,129,APL vs other AML among AML-Hehr AML patients; 5-fold CV x repeats,,
+zero_shot_aml_to_jhh,rbc_scale,0.852124183006536,,106,"trained on AML-Hehr smears, applied to JHH (colour after E23's cohort transfer; scale in field units)",0.7679066637986526,0.9363417022144195
+in_domain_jhh,rbc_diameter,0.8329248366013072,0.004596722808385195,106,5-fold CV x repeats on JHH (uses JHH labels); raw colour,,
+jhh_discovery_to_validation,rbc_diameter,0.7569444444444445,,24,,0.5512611243964347,0.9626277644924544
+in_domain_aml_hehr,rbc_diameter,0.7721825396825397,0.006858022338514613,129,APL vs other AML among AML-Hehr AML patients; 5-fold CV x repeats,,
+zero_shot_aml_to_jhh,rbc_diameter,0.8435457516339868,,106,"trained on AML-Hehr smears, applied to JHH (colour after E23's cohort transfer; scale in field units)",0.7562482821841493,0.9308432210838243
+in_domain_jhh,white_cell_size,0.6468954248366015,0.004433648219351336,106,5-fold CV x repeats on JHH (uses JHH labels); raw colour,,
+jhh_discovery_to_validation,white_cell_size,0.42361111111111116,,24,,0.17744977763728054,0.6697724445849418
+in_domain_aml_hehr,white_cell_size,0.5113492063492064,0.060394817771108826,129,APL vs other AML among AML-Hehr AML patients; 5-fold CV x repeats,,
+zero_shot_aml_to_jhh,white_cell_size,0.34967320261437906,,106,"trained on AML-Hehr smears, applied to JHH (colour after E23's cohort transfer; scale in field units)",0.2334513538760875,0.4658950513526706
+in_domain_jhh,rbc_scale_and_white_cell_size,0.8359477124183006,0.013354782184119266,106,5-fold CV x repeats on JHH (uses JHH labels); raw colour,,
+jhh_discovery_to_validation,rbc_scale_and_white_cell_size,0.6319444444444445,,24,,0.39498607425404053,0.8689028146348485
+in_domain_aml_hehr,rbc_scale_and_white_cell_size,0.7319047619047618,0.018003369551079722,129,APL vs other AML among AML-Hehr AML patients; 5-fold CV x repeats,,
+zero_shot_aml_to_jhh,rbc_scale_and_white_cell_size,0.8558006535947713,,106,"trained on AML-Hehr smears, applied to JHH (colour after E23's cohort transfer; scale in field units)",0.7705393601399928,0.9410619470495498
+in_domain_jhh,colour_smear_reference,0.4162581699346405,0.06415674942627325,106,5-fold CV x repeats on JHH (uses JHH labels); raw colour,,
+jhh_discovery_to_validation,colour_smear_reference,0.4305555555555556,,24,,0.18624844181595146,0.6748626692951597
+in_domain_aml_hehr,colour_smear_reference,0.6365873015873016,0.02965642684669175,129,APL vs other AML among AML-Hehr AML patients; 5-fold CV x repeats,,
+zero_shot_aml_to_jhh,colour_smear_reference,0.5008169934640523,,106,"trained on AML-Hehr smears, applied to JHH (colour after E23's cohort transfer; scale in field units)",0.3730600196559055,0.628573967272199
+in_domain_jhh,colour_whole_field,0.6147058823529412,0.024750991947296876,106,5-fold CV x repeats on JHH (uses JHH labels); raw colour,,
+jhh_discovery_to_validation,colour_whole_field,0.4097222222222222,,24,,0.16686706683185543,0.6525773776125889
+in_domain_aml_hehr,colour_whole_field,0.4965873015873015,0.050531472422792295,129,APL vs other AML among AML-Hehr AML patients; 5-fold CV x repeats,,
+zero_shot_aml_to_jhh,colour_whole_field,0.446078431372549,,106,"trained on AML-Hehr smears, applied to JHH (colour after E23's cohort transfer; scale in field units)",0.32605003606548116,0.5661068266796168
+in_domain_jhh,colour_white_cells,0.7125,0.03147731731926176,106,5-fold CV x repeats on JHH (uses JHH labels); raw colour,,
+jhh_discovery_to_validation,colour_white_cells,0.5833333333333334,,24,,0.3387506333654007,0.8279160333012661
+in_domain_aml_hehr,colour_white_cells,0.5153174603174603,0.044026700309426466,129,APL vs other AML among AML-Hehr AML patients; 5-fold CV x repeats,,
+zero_shot_aml_to_jhh,colour_white_cells,0.4922385620915032,,106,"trained on AML-Hehr smears, applied to JHH (colour after E23's cohort transfer; scale in field units)",0.36257557535735385,0.6219015488256525

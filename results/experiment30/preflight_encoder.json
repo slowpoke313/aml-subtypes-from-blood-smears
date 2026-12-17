@@ -1,0 +1,19 @@
+[
+  {
+    "check": "MLL23 split vs E14 training_summary.json",
+    "status": "OK",
+    "detail": "37,458 train / 4,163 validation images (E14: 37458 / 4163); E14 best epoch 15, val macro-F1 0.8471"
+  },
+  {
+    "check": "AML-Hehr re-extraction (E14 backbone) vs E14 feature cache",
+    "status": "OK",
+    "detail": "100 cells: min cosine 1.00000, mean 1.00000",
+    "min_cosine": 0.9999998807907104
+  },
+  {
+    "check": "JHH harmonisation + extraction (E14 backbone) vs E23 JHH cache",
+    "status": "OK",
+    "detail": "100 cells of 5 patients: min cosine 1.00000, mean 1.00000",
+    "min_cosine": 0.9999998807907104
+  }
+]

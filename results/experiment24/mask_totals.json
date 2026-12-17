@@ -1,0 +1,24 @@
+{
+  "aml": {
+    "smears": 189,
+    "cells": 81214,
+    "grabcut": 77269,
+    "hull_fallback": 265,
+    "tight_disc_fallback": 3426,
+    "no_nucleus_disc": 254,
+    "error_disc": 0,
+    "grabcut_fraction": 0.951424631221218,
+    "median_area_um2": 144.27688598632812
+  },
+  "jhh": {
+    "smears": 106,
+    "cells": 15340,
+    "grabcut": 14358,
+    "hull_fallback": 137,
+    "tight_disc_fallback": 360,
+    "no_nucleus_disc": 485,
+    "error_disc": 0,
+    "grabcut_fraction": 0.9359843546284224,
+    "median_area_um2": 153.02542114257812
+  }
+}

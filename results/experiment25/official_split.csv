@@ -1,0 +1,5 @@
+condition,encoder,selected_C,discovery_oof_auroc,validation_patients,validation_apl,validation_auroc,validation_auroc_ci_low,validation_auroc_ci_high
+full,E14_MLL23_Adapted,10.0,0.9181818181818183,24,12,0.8958333333333334,0.7731295324314383,1.0
+cell_only_smear_norm,E14_MLL23_Adapted,0.001,0.9431818181818181,24,12,0.9027777777777778,0.762525256321375,1.0
+cell_smear_rbcscale,E14_MLL23_Adapted,0.01,0.9643939393939394,24,12,0.9027777777777778,0.7861250397789568,1.0
+cell_smear_sizefree,E14_MLL23_Adapted,0.01,0.9530303030303031,24,12,0.923611111111111,0.8173861311836492,1.0
